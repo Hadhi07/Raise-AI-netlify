@@ -335,6 +335,16 @@
       width: 67%;
       border-radius: 99px;
       background: var(--raise-blue);
+      transition: width .25s ease, background-color .25s ease;
+    }
+
+    body.is-seats-full .w-seats-txt b {
+      color: #D92033;
+    }
+
+    body.is-seats-full .w-seats-bar i {
+      width: 100%;
+      background: #FF2A40;
     }
 
     .w-offer-seats {
@@ -1485,7 +1495,7 @@
   <!-- Urgency strip -->
   <div class="w-top">
     <span class="live">Snap With AI · Live</span>
-    <span>Registration closes <span class="js-sun-short">29 Nov</span>, 8:30 PM IST</span>
+    <span id="topStatus">Registration closes <span class="js-sun-short">29 Nov</span>, 8:30 PM IST</span>
     <span class="js-flash" hidden>&middot; ₹99 offer ends in <span class="t js-timer">05:00</span></span>
   </div>
 
@@ -1496,7 +1506,7 @@
       </a>
       <div class="hdr-r">
         <span class="w-timer hdr-timer js-flash" hidden><span class="hdr-tlbl">Ends in</span><b class="js-timer">05:00</b></span>
-        <a class="hdr-cta js-cta" href="/webinar/payment/"><span class="js-btn-text" data-flash="Join for ₹99">Join for
+        <a class="hdr-cta js-cta" href="/webinar/payment/"><span class="js-btn-text" data-flash="Join for ₹99" data-full-flash="Next Sunday ₹99">Join for
             ₹199</span></a>
       </div>
     </div>
@@ -1505,10 +1515,10 @@
   <!-- Info marquee strip -->
   <div class="w-cred" role="note" aria-label="30-member limit, 20 already joined, zero paid subscriptions required">
     <div class="row" aria-hidden="true">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c.6-3.6 3.2-6 6.5-6s5.9 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.7.8 2.7 2.8 3 5.6" /></svg>30-member limit &middot; 20 already joined (10 left)</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c.6-3.6 3.2-6 6.5-6s5.9 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.7.8 2.7 2.8 3 5.6" /></svg><span class="js-cred-seats">30-member limit &middot; 20 already joined (10 left)</span></span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></svg>Zero paid subscriptions required</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg>Learn the Snap Method live</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c.6-3.6 3.2-6 6.5-6s5.9 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.7.8 2.7 2.8 3 5.6" /></svg>30-member limit &middot; 20 already joined (10 left)</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c.6-3.6 3.2-6 6.5-6s5.9 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.7.8 2.7 2.8 3 5.6" /></svg><span class="js-cred-seats">30-member limit &middot; 20 already joined (10 left)</span></span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></svg>Zero paid subscriptions required</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 3" /></svg>Live only &middot; No recording available</span>
     </div>
@@ -1542,11 +1552,11 @@
 
         <div class="w-ticket" id="register">
           <div class="w-when">
-            <b><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00–10:30 PM IST</b>
-            <span>Live on Google Meet &middot; <strong>No recording available</strong></span>
-            <div class="w-seats">
-              <div class="w-seats-txt"><span><b>20 joined</b> &middot; 30-member limit</span><span>10 seats left</span></div>
-              <span class="w-seats-bar" aria-hidden="true"><i></i></span>
+            <b id="ticketWhenMain"><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00–10:30 PM IST</b>
+            <span id="ticketWhenSub">Live on Google Meet &middot; <strong>No recording available</strong></span>
+            <div class="w-seats" id="heroSeats">
+              <div class="w-seats-txt"><span id="heroSeatsLeft"><b>20 joined</b> &middot; 30-member limit</span><span id="heroSeatsRight">10 seats left</span></div>
+              <span class="w-seats-bar" id="heroSeatsBar" aria-hidden="true"><i></i></span>
             </div>
           </div>
           <div class="w-price">
@@ -1557,7 +1567,7 @@
             <span class="w-timer js-flash" hidden>Ends in <b class="js-timer">05:00</b></span>
           </div>
           <a class="btn js-cta" href="/webinar/payment/" id="heroCta">
-            <span class="js-btn-text" data-flash="Register now for ₹99">Register for live session</span>
+            <span class="js-btn-text" data-flash="Register now for ₹99" data-full-flash="Register for Next Sunday (₹99)">Register for live session</span>
             <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
           </a>
           <p class="w-trust">
@@ -1744,11 +1754,11 @@
             <span class="w-lbl js-price-label">Standard admission</span>
             <p class="w-amt js-price">₹199</p>
             <span class="w-timer js-flash" hidden>Special offer ends in <b class="js-timer">05:00</b></span>
-            <span class="w-offer-seats">Limited to 30 members &middot; <b>20 already joined</b> (10 seats left)</span>
+            <span class="w-offer-seats" id="offerSeats">Limited to 30 members &middot; <b>20 already joined</b> (10 seats left)</span>
           </div>
           <div>
             <a class="btn js-cta" href="/webinar/payment/">
-              <span class="js-btn-text" data-flash="Register now for ₹99">Register now for ₹199</span>
+              <span class="js-btn-text" data-flash="Register now for ₹99" data-full-flash="Register for Next Sunday (₹99)">Register now for ₹199</span>
               <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
             </a>
             <p class="w-trust">
@@ -1793,7 +1803,7 @@
         <div class="faq">
           <details open>
             <summary>When is the Snap With AI webinar, and is a recording available?</summary>
-            <p>The session is live on <strong class="js-sun-full">Sunday, 29 Nov 2026</strong> at <strong>9:00 PM – 10:30 PM IST</strong> on Google Meet, capped at <strong>30 members</strong> (<strong>20 have already joined</strong>, 10 seats left). <strong>Recorded video is not available</strong> — please join live on time so you don't miss the demos and Q&amp;A.</p>
+            <p>The session is live on <strong class="js-sun-full">Sunday, 29 Nov 2026</strong> at <strong>9:00 PM – 10:30 PM IST</strong> on Google Meet, capped at <strong>30 members</strong><span id="faqSeatNote"> (<strong>20 have already joined</strong>, 10 seats left)</span>. <strong>Recorded video is not available</strong> — please join live on time so you don't miss the demos and Q&amp;A.</p>
           </details>
           <details>
             <summary>Why is this ₹99, and do I have to join the full course?</summary>
@@ -1861,7 +1871,7 @@
   <div class="bar" id="mobileBar">
     <div class="w-barp"><small class="js-price-label">Admission</small><b class="js-price">₹199</b></div>
     <a class="btn js-cta" href="/webinar/payment/">
-      <span class="js-btn-text" data-flash="Join for ₹99">Join for ₹199</span>
+      <span class="js-btn-text" data-flash="Join for ₹99" data-full-flash="Next Sunday · ₹99">Join for ₹199</span>
       <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
     </a>
   </div>
@@ -1873,14 +1883,17 @@
   </div>
 
   <script>
-    // Pass ad parameters (utm_*, fbclid, ...) on to the payment page
+    // Pass ad parameters (utm_*, fbclid, ...) on to checkout / next-week page
     (function () {
       var q = window.location.search;
       if (!q) return;
-      document.querySelectorAll('a[href="/webinar/payment/"]').forEach(function (a) { a.href = '/webinar/payment/' + q; });
+      document.querySelectorAll('a.js-cta').forEach(function (a) {
+        var base = a.getAttribute('href').split('?')[0];
+        a.href = base + q;
+      });
     })();
 
-    // Payment CTAs: track the click and show a loading state (stops double taps)
+    // Payment / Next-week CTAs: track the click and show a loading state (stops double taps)
     (function () {
       function reset(a) {
         a.classList.remove('is-loading');
@@ -1893,11 +1906,11 @@
         if (!a) return;
         if (a.dataset.busy) { e.preventDefault(); return; }
         trackCheckoutClick();
-        try { if (window.clarity) window.clarity('event', 'architects_webinar_checkout_click'); } catch (err) { }
+        try { if (window.clarity) window.clarity('event', document.body.classList.contains('is-seats-full') ? 'architects_webinar_seats_full_next_click' : 'architects_webinar_checkout_click'); } catch (err) { }
         var t = a.querySelector('.js-btn-text');
         a.dataset.busy = '1';
         a.classList.add('is-loading');
-        if (t) { a.dataset.txt = t.textContent; t.textContent = 'Loading checkout…'; }
+        if (t) { a.dataset.txt = t.textContent; t.textContent = document.body.classList.contains('is-seats-full') ? 'Opening next week…' : 'Loading checkout…'; }
         setTimeout(function () { reset(a); }, 3000);
       });
       window.addEventListener('pageshow', function () { document.querySelectorAll('a.js-cta').forEach(reset); });
@@ -1993,30 +2006,103 @@
       });
     })();
 
-    // Auto-rolling Sunday 9:00 - 10:30 PM IST schedule (flips to next Sunday at 8:30 PM IST)
+    // Auto-rolling Sunday 9:00 - 10:30 PM IST schedule (at 8:30 PM IST on Sunday: shows 30/30 full & routes to /webinar/next/)
     (function () {
       var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
       var IST_OFFSET = 5.5 * 3600 * 1000;
-      function getNextSundayIST(nowMs) {
-        var ist = new Date((typeof nowMs === 'number' ? nowMs : Date.now()) + IST_OFFSET);
+      var NOV29_CUTOFF_MS = Date.parse('2026-11-29T20:30:00+05:30');
+      function resolveNowMs(explicitMs) {
+        if (typeof explicitMs === 'number') return explicitMs;
+        try {
+          var tn = new URLSearchParams(window.location.search).get('test_now');
+          if (tn) { var p = Date.parse(tn); if (!isNaN(p)) return p; }
+        } catch (e) { }
+        return Date.now();
+      }
+      function fmtSun(utcMidnight) {
+        var d = utcMidnight.getUTCDate(), m = MONTHS[utcMidnight.getUTCMonth()], y = utcMidnight.getUTCFullYear();
+        return { shortDate: d + ' ' + m, dayDate: 'Sunday, ' + d + ' ' + m, fullDate: 'Sunday, ' + d + ' ' + m + ' ' + y };
+      }
+      function getSchedule(explicitMs) {
+        var nowMs = resolveNowMs(explicitMs);
+        var ist = new Date(nowMs + IST_OFFSET);
         var dow = ist.getUTCDay();
         var mins = ist.getUTCHours() * 60 + ist.getUTCMinutes();
-        var addDays = (7 - dow) % 7;
-        if (dow === 0 && mins >= (20 * 60 + 30)) addDays = 7;
+        var isCutoff = (dow === 0 && mins >= (20 * 60 + 30));
+        var addDays = isCutoff ? 7 : (7 - dow) % 7;
         var sun = new Date(Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate() + addDays));
-        var d = sun.getUTCDate(), m = MONTHS[sun.getUTCMonth()], y = sun.getUTCFullYear();
+        var todayUtc = new Date(Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate()));
         return {
-          shortDate: d + ' ' + m,
-          dayDate: 'Sunday, ' + d + ' ' + m,
-          fullDate: 'Sunday, ' + d + ' ' + m + ' ' + y
+          nowMs: nowMs,
+          isCutoff: isCutoff,
+          isNov29Open: nowMs < NOV29_CUTOFF_MS,
+          next: fmtSun(sun),
+          today: fmtSun(todayUtc)
         };
       }
-      function applyDates(nowMs) {
-        var info = getNextSundayIST(nowMs);
+      function applyDates(explicitMs) {
+        var s = getSchedule(explicitMs);
+        var info = s.next;
+        var q = window.location.search || '';
+        document.body.classList.toggle('is-seats-full', s.isCutoff);
+
         document.querySelectorAll('.js-sun-short').forEach(function (el) { el.textContent = info.shortDate; });
         document.querySelectorAll('.js-sun-day').forEach(function (el) { el.textContent = info.dayDate; });
         document.querySelectorAll('.js-sun-full').forEach(function (el) { el.textContent = info.fullDate; });
-        document.title = 'Snap With AI Webinar | Learn the Snap Method for Architects (Sun, ' + info.shortDate + ', 9:00 - 10:30 PM) | Raise AI';
+
+        var targetBase = s.isCutoff ? '/webinar/next/' : '/webinar/payment/';
+        document.querySelectorAll('a.js-cta').forEach(function (a) {
+          a.href = targetBase + q;
+          var t = a.querySelector('.js-btn-text');
+          if (t && !a.dataset.busy) {
+            var nextLabel = s.isCutoff ? t.getAttribute('data-full-flash') : t.getAttribute('data-flash');
+            if (nextLabel) t.textContent = nextLabel;
+          }
+        });
+
+        var topStatus = document.getElementById('topStatus');
+        var whenMain = document.getElementById('ticketWhenMain');
+        var whenSub = document.getElementById('ticketWhenSub');
+        var seatsLeft = document.getElementById('heroSeatsLeft');
+        var seatsRight = document.getElementById('heroSeatsRight');
+        var seatsBar = document.getElementById('heroSeatsBar');
+        var offerSeats = document.getElementById('offerSeats');
+        var faqNote = document.getElementById('faqSeatNote');
+
+        if (s.isCutoff) {
+          if (topStatus) topStatus.textContent = 'Tonight (' + s.today.shortDate + ') 30/30 full · Next: Sun, ' + info.shortDate;
+          document.querySelectorAll('.js-cred-seats').forEach(function (el) { el.textContent = 'Tonight’s 30 seats are full · Next Sunday batch open'; });
+          if (whenMain) whenMain.textContent = 'Tonight Full · Next: ' + info.dayDate;
+          if (whenSub) whenSub.innerHTML = '9:00–10:30 PM IST · Google Meet · <strong>No recording</strong>';
+          if (seatsLeft) seatsLeft.innerHTML = '<b>30 / 30 joined</b> · Tonight’s batch full';
+          if (seatsRight) seatsRight.textContent = '0 seats left';
+          if (seatsBar) seatsBar.hidden = false;
+          if (offerSeats) offerSeats.innerHTML = '<b style="color:#FF6B7A">Tonight’s 30/30 seats full</b> · Next batch: <b>' + info.dayDate + '</b>';
+          if (faqNote) faqNote.innerHTML = ' (tonight’s batch is <strong>30/30 full</strong> — registering now for <strong>' + info.fullDate + '</strong>)';
+          document.title = 'Seats Full (' + s.today.shortDate + ') — Register for ' + info.dayDate + ' | Snap With AI Webinar | Raise AI';
+        } else if (s.isNov29Open) {
+          if (topStatus) topStatus.textContent = 'Registration closes ' + info.shortDate + ', 8:30 PM IST';
+          document.querySelectorAll('.js-cred-seats').forEach(function (el) { el.textContent = '30-member limit · 20 already joined (10 left)'; });
+          if (whenMain) whenMain.textContent = info.dayDate + ' · 9:00–10:30 PM IST';
+          if (whenSub) whenSub.innerHTML = 'Live on Google Meet · <strong>No recording available</strong>';
+          if (seatsLeft) seatsLeft.innerHTML = '<b>20 joined</b> · 30-member limit';
+          if (seatsRight) seatsRight.textContent = '10 seats left';
+          if (seatsBar) seatsBar.hidden = false;
+          if (offerSeats) offerSeats.innerHTML = 'Limited to 30 members · <b>20 already joined</b> (10 seats left)';
+          if (faqNote) faqNote.innerHTML = ' (<strong>20 have already joined</strong>, 10 seats left)';
+          document.title = 'Snap With AI Webinar | Learn the Snap Method for Architects (Sun, ' + info.shortDate + ', 9:00 - 10:30 PM) | Raise AI';
+        } else {
+          if (topStatus) topStatus.textContent = 'Registration closes ' + info.shortDate + ', 8:30 PM IST';
+          document.querySelectorAll('.js-cred-seats').forEach(function (el) { el.textContent = '30-member limit · Live interactive Sunday batch'; });
+          if (whenMain) whenMain.textContent = info.dayDate + ' · 9:00–10:30 PM IST';
+          if (whenSub) whenSub.innerHTML = 'Live on Google Meet · <strong>No recording available</strong>';
+          if (seatsLeft) seatsLeft.innerHTML = '<b>30-member limit</b> · Small live batch';
+          if (seatsRight) seatsRight.textContent = 'Seats open';
+          if (seatsBar) seatsBar.hidden = true;
+          if (offerSeats) offerSeats.innerHTML = 'Limited to 30 members · <b>Early registration open</b>';
+          if (faqNote) faqNote.innerHTML = '';
+          document.title = 'Snap With AI Webinar | Learn the Snap Method for Architects (Sun, ' + info.shortDate + ', 9:00 - 10:30 PM) | Raise AI';
+        }
       }
       window.applyWebinarSundayDate = applyDates;
       applyDates();
