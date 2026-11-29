@@ -1496,7 +1496,7 @@
   <div class="w-top">
     <span class="live">Snap With AI · Live</span>
     <span id="topStatus">Registration closes <span class="js-sun-short">29 Nov</span>, 8:30 PM IST</span>
-    <span class="js-flash" hidden>&middot; ₹99 offer ends in <span class="t js-timer">05:00</span></span>
+    <span class="js-flash" hidden>&middot; ₹99 offer ends in <span class="t js-timer">07:00</span></span>
   </div>
 
   <header class="hdr">
@@ -1505,7 +1505,7 @@
         <img src="/assets/images/logo/logo-light.webp?v=3" alt="Raise AI" width="132" height="88">
       </a>
       <div class="hdr-r">
-        <span class="w-timer hdr-timer js-flash" hidden><span class="hdr-tlbl">Ends in</span><b class="js-timer">05:00</b></span>
+        <span class="w-timer hdr-timer js-flash" hidden><span class="hdr-tlbl">Ends in</span><b class="js-timer">07:00</b></span>
         <a class="hdr-cta js-cta" href="/webinar/payment/"><span class="js-btn-text" data-flash="Join for ₹99" data-full-flash="Next Sunday ₹99">Join for
             ₹199</span></a>
       </div>
@@ -1564,7 +1564,7 @@
               <span class="w-lbl js-price-label">Standard admission</span>
               <p class="w-amt js-price">₹199</p>
             </div>
-            <span class="w-timer js-flash" hidden>Ends in <b class="js-timer">05:00</b></span>
+            <span class="w-timer js-flash" hidden>Ends in <b class="js-timer">07:00</b></span>
           </div>
           <a class="btn js-cta" href="/webinar/payment/" id="heroCta">
             <span class="js-btn-text" data-flash="Register now for ₹99" data-full-flash="Register for Next Sunday (₹99)">Register for live session</span>
@@ -1753,7 +1753,7 @@
             <p class="tot">Total combined value <s>₹2,798</s></p>
             <span class="w-lbl js-price-label">Standard admission</span>
             <p class="w-amt js-price">₹199</p>
-            <span class="w-timer js-flash" hidden>Special offer ends in <b class="js-timer">05:00</b></span>
+            <span class="w-timer js-flash" hidden>Special offer ends in <b class="js-timer">07:00</b></span>
             <span class="w-offer-seats" id="offerSeats">Limited to 30 members &middot; <b>20 already joined</b> (10 seats left)</span>
           </div>
           <div>
@@ -1879,7 +1879,7 @@
   <!-- Flash price toast (shows for 5 seconds) -->
   <div class="w-toast" id="flashToast" role="status" aria-live="polite">
     <span class="ic" aria-hidden="true">🎉</span>
-    <p><b>Flash discount unlocked</b>Price dropped to ₹99 for the next <span class="t js-timer">05:00</span></p>
+    <p><b>Flash discount unlocked</b>Price dropped to ₹99 for the next <span class="t js-timer">07:00</span></p>
   </div>
 
   <script>
@@ -1916,19 +1916,19 @@
       window.addEventListener('pageshow', function () { document.querySelectorAll('a.js-cta').forEach(reset); });
     })();
 
-    // Flash price: ₹199 -> ₹99 with a 5-minute countdown that restarts when it runs out
+    // Flash price: ₹199 -> ₹99 with a 7-minute countdown that restarts when it runs out
     (function () {
-      var FIVE = 5 * 60 * 1000, KEY = 'raise_arch_offer_end_time', end;
+      var SEVEN = 7 * 60 * 1000, KEY = 'raise_arch_offer_end_time_7m', end;
       var reduce = false;
       try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { }
       function save(v) { try { localStorage.setItem(KEY, v); } catch (e) { } }
-      try { var s = parseInt(localStorage.getItem(KEY), 10); if (s > Date.now() && s <= Date.now() + FIVE) end = s; } catch (e) { }
-      if (!end) { end = Date.now() + FIVE; save(end); }
+      try { var s = parseInt(localStorage.getItem(KEY), 10); if (s > Date.now() && s <= Date.now() + SEVEN) end = s; } catch (e) { }
+      if (!end) { end = Date.now() + SEVEN; save(end); }
 
       var timers = document.querySelectorAll('.js-timer');
       function tick() {
         var r = end - Date.now();
-        if (r <= 0) { end = Date.now() + FIVE; save(end); r = FIVE; }
+        if (r <= 0) { end = Date.now() + SEVEN; save(end); r = SEVEN; }
         var sec = Math.floor(r / 1000);
         var txt = String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0');
         timers.forEach(function (el) { el.textContent = txt; });

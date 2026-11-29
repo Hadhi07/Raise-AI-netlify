@@ -139,7 +139,7 @@ fbq('track', 'PageView');
     </ul>
     <div class="n-price">
       <div><small>Flash price</small><p class="n-amt"><s>₹199</s>₹99</p></div>
-      <span class="n-timer">Reserved for <b id="urgency-timer">05:00</b></span>
+      <span class="n-timer">Reserved for <b id="urgency-timer">07:00</b></span>
     </div>
   </section>
 
@@ -160,16 +160,16 @@ fbq('track', 'PageView');
 </main>
 
 <script>
-// Shared 5-minute offer timer (synced with /webinar/architects/ and /webinar/payment/)
+// Shared 7-minute offer timer (synced with /webinar/architects/ and /webinar/payment/)
 (function() {
-    var FIVE = 5 * 60 * 1000, KEY = 'raise_arch_offer_end_time', end;
-    try { var s = parseInt(localStorage.getItem(KEY), 10); if (s > Date.now() && s <= Date.now() + FIVE) end = s; } catch (e) {}
-    if (!end) { end = Date.now() + FIVE; try { localStorage.setItem(KEY, end); } catch (e) {} }
+    var SEVEN = 7 * 60 * 1000, KEY = 'raise_arch_offer_end_time_7m', end;
+    try { var s = parseInt(localStorage.getItem(KEY), 10); if (s > Date.now() && s <= Date.now() + SEVEN) end = s; } catch (e) {}
+    if (!end) { end = Date.now() + SEVEN; try { localStorage.setItem(KEY, end); } catch (e) {} }
     var el = document.getElementById('urgency-timer');
     if (!el) return;
     function tick() {
         var r = end - Date.now();
-        if (r <= 0) { end = Date.now() + FIVE; try { localStorage.setItem(KEY, end); } catch (e) {} r = FIVE; }
+        if (r <= 0) { end = Date.now() + SEVEN; try { localStorage.setItem(KEY, end); } catch (e) {} r = SEVEN; }
         var sec = Math.floor(r / 1000);
         el.textContent = String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0');
     }
