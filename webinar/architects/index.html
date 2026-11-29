@@ -299,6 +299,55 @@
       color: #17191C;
     }
 
+    .w-seats {
+      margin-top: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(0, 0, 0, .16);
+      display: grid;
+      gap: 5px;
+    }
+
+    .w-seats-txt {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font: 600 12.5px/1.2 var(--body);
+      color: #000;
+    }
+
+    .w-seats-txt b {
+      font: 700 12.5px/1.2 var(--display);
+      color: var(--raise-blue);
+    }
+
+    .w-seats-bar {
+      display: block;
+      height: 5px;
+      border-radius: 99px;
+      background: rgba(0, 0, 0, .12);
+      overflow: hidden;
+    }
+
+    .w-seats-bar i {
+      display: block;
+      height: 100%;
+      width: 40%;
+      border-radius: 99px;
+      background: var(--raise-blue);
+    }
+
+    .w-offer-seats {
+      display: inline-block;
+      margin-top: 12px;
+      font: 600 13px/1.3 var(--body);
+      color: var(--d-ink-soft);
+    }
+
+    .w-offer-seats b {
+      color: var(--volt-lime);
+    }
+
     .w-price {
       display: flex;
       align-items: flex-end;
@@ -1272,48 +1321,52 @@
 
     @media (max-width: 480px) {
       .w-hero {
-        padding: 18px 0 36px;
+        padding: 14px 0 32px;
       }
 
       .w-hero .wrap {
-        gap: 16px;
+        gap: 12px;
       }
 
       .w-hero h1 {
-        margin-top: 12px;
-        font-size: clamp(26px, 7.2vw, 33px);
+        margin-top: 10px;
+        font-size: clamp(25px, 7vw, 31px);
       }
 
       .w-hero h1 .swap {
-        margin: 10px 0 2px;
+        margin: 8px 0 2px;
       }
 
       .w-hero .lead {
-        font-size: 15.5px;
-        line-height: 1.48;
-        margin-top: 12px;
+        font-size: 15px;
+        line-height: 1.44;
+        margin-top: 10px;
       }
 
       .w-host {
-        margin-top: 12px;
-        gap: 6px 8px;
-        font-size: 12.5px;
+        margin-top: 10px;
+        gap: 6px;
+        font-size: 12px;
       }
 
       .w-host span {
-        padding: 5px 10px;
+        padding: 5px 9px;
       }
 
       .w-ticket {
-        padding: 16px;
+        padding: 14px;
+      }
+
+      .w-when {
+        padding: 10px 12px;
       }
 
       .w-price {
-        margin: 12px 2px;
+        margin: 10px 2px;
       }
 
       .w-amt {
-        font-size: 40px;
+        font-size: 38px;
       }
 
       .w-top {
@@ -1450,13 +1503,13 @@
   </header>
 
   <!-- Info marquee strip -->
-  <div class="w-cred" role="note" aria-label="Live Snap Method training with zero paid subscriptions">
+  <div class="w-cred" role="note" aria-label="30-member limit, 12 already joined, zero paid subscriptions required">
     <div class="row" aria-hidden="true">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c.6-3.6 3.2-6 6.5-6s5.9 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.7.8 2.7 2.8 3 5.6" /></svg>30-member limit &middot; 12 already joined (18 left)</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></svg>Zero paid subscriptions required</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg>Learn the Snap Method live</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 3" /></svg>Live only &middot; No recording available</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c.6-3.6 3.2-6 6.5-6s5.9 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.7.8 2.7 2.8 3 5.6" /></svg>30-member limit &middot; 12 already joined (18 left)</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></svg>Zero paid subscriptions required</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg>Learn the Snap Method live</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 3" /></svg>Live only &middot; No recording available</span>
     </div>
   </div>
@@ -1488,7 +1541,14 @@
         </div>
 
         <div class="w-ticket" id="register">
-          <p class="w-when"><b><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00–10:30 PM IST</b><span>Live on Google Meet &middot; <strong>No recording available</strong></span></p>
+          <div class="w-when">
+            <b><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00–10:30 PM IST</b>
+            <span>Live on Google Meet &middot; <strong>No recording available</strong></span>
+            <div class="w-seats">
+              <div class="w-seats-txt"><span><b>12 joined</b> &middot; 30-member limit</span><span>18 seats left</span></div>
+              <span class="w-seats-bar" aria-hidden="true"><i></i></span>
+            </div>
+          </div>
           <div class="w-price">
             <div>
               <span class="w-lbl js-price-label">Standard admission</span>
@@ -1529,7 +1589,7 @@
             <span class="js-btn-text" data-flash="Learn this for ₹99">Learn this for ₹199</span>
             <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
           </a>
-          <span class="note"><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00 - 10:30 PM IST &middot; Live only (no recording)</span>
+          <span class="note"><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00 - 10:30 PM IST &middot; 30-member limit (12 joined, 18 left)</span>
         </div>
       </div>
     </section>
@@ -1646,7 +1706,7 @@
             <span class="js-btn-text" data-flash="Learn the Snap Method for ₹99">Learn the Snap Method for ₹199</span>
             <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
           </a>
-          <span class="note"><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00 - 10:30 PM IST &middot; Live only (no recording)</span>
+          <span class="note"><span class="js-sun-day">Sunday, 29 Nov</span> &middot; 9:00 - 10:30 PM IST &middot; 30-member limit (12 joined, 18 left)</span>
         </div>
       </div>
     </section>
@@ -1684,6 +1744,7 @@
             <span class="w-lbl js-price-label">Standard admission</span>
             <p class="w-amt js-price">₹199</p>
             <span class="w-timer js-flash" hidden>Special offer ends in <b class="js-timer">05:00</b></span>
+            <span class="w-offer-seats">Limited to 30 members &middot; <b>12 already joined</b> (18 seats left)</span>
           </div>
           <div>
             <a class="btn js-cta" href="/webinar/payment/">
@@ -1732,7 +1793,7 @@
         <div class="faq">
           <details open>
             <summary>When is the Snap With AI webinar, and is a recording available?</summary>
-            <p>The session is live on <strong class="js-sun-full">Sunday, 29 Nov 2026</strong> at <strong>9:00 PM – 10:30 PM IST</strong> on Google Meet. <strong>Recorded video is not available</strong> — please join the live session on time so you don't miss the demos and Q&amp;A.</p>
+            <p>The session is live on <strong class="js-sun-full">Sunday, 29 Nov 2026</strong> at <strong>9:00 PM – 10:30 PM IST</strong> on Google Meet, capped at <strong>30 members</strong> (<strong>12 have already joined</strong>, 18 seats left). <strong>Recorded video is not available</strong> — please join live on time so you don't miss the demos and Q&amp;A.</p>
           </details>
           <details>
             <summary>Why is this ₹99, and do I have to join the full course?</summary>
