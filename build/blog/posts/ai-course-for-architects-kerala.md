@@ -7,7 +7,7 @@ crumb: AI course for architects in Kerala
 slug: ai-course-for-architects-kerala
 category: ai-for-architects
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-11-30
 keywords: ai course for architects in kerala | ai course for architects | ai course for interior designers | ai for civil engineers course | ai training for architects india | learn ai for architecture
 audience: Architects, interior designers and civil engineers in Kerala and India
 cta: aec
@@ -81,17 +81,15 @@ Self-learning works for people who practise every week. A live course mainly buy
 
 Raise AI is an AI upskilling institute based at KINFRA Advanced Technology Park, Kozhikode, Kerala. It teaches working professionals to use AI in their own job, in live online classes.
 
-For architects and interior designers, Raise AI runs a hands-on cohort called **AI for Architects: From Empty Site to Finished Space**. According to the [architects page](/architects/):
+For architects, interior designers and civil engineers, Raise AI runs a 10-day course. According to the [AI Architect Course page](/brochure/architects/), whose founding batch started on 29 November 2026, it has five modules:
 
-- **Format:** a 10-day hands-on cohort with live Q&A on alternate days.
-- **Module 1, pitching and site visualisation:** show a client their finished home standing on a photo of the empty plot, with the same look from every camera angle.
-- **Module 2, image to video:** turn your own 3D render into a short cinematic walkthrough in about 10 minutes.
-- **Module 3, multi-engine work:** Google Flow, Kling AI and Seedance, with a prompt bot that writes the prompt for each tool.
-- **Module 4, material control:** change tiles, glass, ceilings, facades and finishes on images and on real site video.
-- **Module 5, studio growth:** house films, talking-head design reels and marketing for your studio.
-- **Refund:** a full refund if you cancel before class 3.
+- **Module 1, pitch the dream:** take a photo of the client's empty plot and show their finished home standing on it, with one look across every angle.
+- **Module 2, plan to 3D:** turn a floor plan, a hand sketch or a described idea into a 3D house the client walks through from a link, with editable files for SketchUp, Revit or AutoCAD.
+- **Module 3, image to video in any engine:** Google Flow, Kling and Seedance, with a co-director bot that writes the prompt for each, in Malayalam or English.
+- **Module 4, snap and control:** put your own designed interior into a real empty room, in a photo or a video, with the exact tile, glass or ceiling you chose.
+- **Module 5, studio marketing:** house films and reels that bring enquiries.
 
-The page also has a free recorded session showing the workflow, so you can watch the teaching before you decide. Seats, price and the current offer are on the [architects page](/architects/), and you can message the team on WhatsApp with questions. New to AI and want a smaller first step? The 2-hour [live AI workshop](/webinar/) is a beginner class on making AI video with free tools.
+The [architects page](/architects/) also has a free recorded session showing the workflow, so you can watch the teaching before you decide. Seats, price and the current offer are on the [architects page](/architects/), and you can message the team on WhatsApp with questions. New to AI and want a smaller first step? The 2-hour [live AI workshop](/webinar/) is a beginner class on making AI video with free tools.
 
 ## What can AI not do for an architect?
 
@@ -104,7 +102,7 @@ A course that is honest about these limits is worth more than one that promises 
 
 :::faq
 ### Which is the best AI course for architects in Kerala?
-The best AI course for an architect is one that is live, built for design practice, and makes you produce real work on your own project. Raise AI in Kozhikode runs a 10-day hands-on cohort for architects and interior designers, with a free recorded session you can watch first. Use the 7-point checklist above to compare any option.
+The best AI course for an architect is one that is live, built for design practice, and makes you produce real work on your own project. Raise AI in Kozhikode runs a 10-day course for architects, interior designers and civil engineers, and a live 90-minute Snap With AI session every Sunday as a first step. Use the 7-point checklist above to compare any option.
 
 ### Do architects need coding to learn AI?
 No. Everything in this guide is done by typing plain instructions into tools such as ChatGPT, Gemini and Google Flow. If you can write a clear brief for a junior, you can prompt an AI.

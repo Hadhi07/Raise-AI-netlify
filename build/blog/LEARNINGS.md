@@ -6,24 +6,29 @@ has shown, and what changed because of it. Keep it short and factual.
 
 ## Site and audience (from the weekly website scan)
 
-Last scan: 24 Nov 2026 (origin/main at 6c34d54).
+Last scan: 30 Nov 2026 (origin/main at 4a59aad).
 
 - **Main audience for the blog:** architects, interior designers, civil and site
   engineers, builders, mostly Kerala and India. Many already use ChatGPT and Gemini.
-- **Offers on the site now:**
-  - `/architects/`: "AI for Architects: From Empty Site to Finished Space". A free
-    recorded session plus a 10-day hands-on cohort in 5 modules (plot photo to finished
-    project, render to walkthrough video, Google Flow / Kling / Seedance, material
-    control, studio marketing). Full refund before class 3. Added 23 Nov 2026.
-    **Blog CTA for AEC and news posts points here.**
-  - `/webinar/aec/`: the older invite-only co-creation page. The homepage card and
-    footer still link here. Blog no longer links to it.
-  - `/webinar/`: 2-hour live beginner workshop on AI video with free tools.
-  - AI Ad Video Production Masterclass (14 days, 7 modules) for creators and editors.
+- **The architects funnel now has three steps:**
+  1. `/webinar/architects/`: "Snap With AI", a live 90-minute session on Google Meet,
+     every Sunday 9 to 10:30 PM IST, 30 seats, live only (no recording), Google Flow
+     and Erasio with no paid subscriptions. Price shown on the page varies (offer
+     countdown), so never quote it. **Blog CTA for AEC and news posts points here
+     (since 30 Nov).**
+  2. `/brochure/architects/`: the 10-day AI Architect Course, founding batch from
+     29 Nov 2026, ₹1,000 to hold a seat. Modules: pitch the dream (plot photo),
+     plan to 3D walkthrough, image to video in Flow / Kling / Seedance with a
+     co-director bot, snap and control, studio marketing. Lists Shafeeq's HiLite
+     project result.
+  3. `/architects/`: free recorded session plus the earlier module list.
+  - `/webinar/aec/` (old invite-only page): homepage card and footer still link here.
+- **Other offers:** `/webinar/` (2-hour beginner AI video workshop), AI Ad Video
+  Production Masterclass for creators and editors.
 - **Proof numbers on the homepage:** 25+ course students, 500+ webinar attendees,
-  ₹1,00,000+ earned by students. `PROOF` in `build.js` matches.
-- **Tools the cohort teaches:** Google Flow, Kling AI, Seedance, Gemini, ChatGPT.
-  News about these tools is the most useful for this audience.
+  ₹1,00,000+ earned by students (unchanged 30 Nov). `PROOF` in `build.js` matches.
+- **Tools the course teaches:** Google Flow, Erasio, Kling AI, Seedance, Gemini,
+  ChatGPT, and floor plan to 3D. News about these is the most useful for this audience.
 
 ## Rules learned (keep until data says otherwise)
 
@@ -33,14 +38,18 @@ Last scan: 24 Nov 2026 (origin/main at 6c34d54).
 - Facts about plans and availability change weekly: always cite the official page
   and the date checked.
 - Do not repeat a topic in back-to-back posts (for example two Kerala-house posts).
+- Trending on X is not verification. Community tools (skills, add-ons) need an official
+  project page or repository before they can be news.
 
 ## Data so far
 
-- 24 Nov 2026: all 10 posts live and passing the live check (200, correct title,
-  BlogPosting and FAQ schema, in sitemap and llms.txt).
-- Clarity: not connected yet (waiting for Hadhi's data-export token).
-- Search checks: first round recorded 24 Nov (see `performance/search-checks.json`).
-  Posts are 1 to 7 days old, so not being found yet is expected.
+- Live check: 12/12 posts live on 30 Nov. The 404 fix (PR #5, merged by Hadhi) works:
+  unknown URLs now return HTTP 404.
+- Clarity: still not connected (waiting for Hadhi's data-export token). No traffic data.
+- Search checks (US web index): 0 of 6 keywords checked find raiseai.in yet, including
+  the brand search. Posts are 6 to 13 days old. The pages that rank are prompt lists
+  (ClickUp, DEV Community, MeltFlex, Archgyan) and tool vendors (Dreamina, Krea,
+  ReRender). Next lever: indexing (Google Search Console sitemap submission by Hadhi).
 
 ## Log
 
@@ -50,3 +59,10 @@ Last scan: 24 Nov 2026 (origin/main at 6c34d54).
   the prompts-for-architects FAQ and the llms.txt course line now point to it and
   match its facts. Built the feedback loop (`feedback.js`, snapshots, search checks,
   decision rules). No traffic data yet.
+- **30 Nov 2026** (weekly run). Site scan: new `/webinar/architects/` (live Snap With AI
+  session) and `/brochure/architects/` (10-day course, founding batch 29 Nov). Blog CTA
+  moved to the live session; the course post now lists the brochure's 5 modules; the
+  student results post adds Shafeeq's HiLite project result from the brochure. Data:
+  12/12 live, 404 fix confirmed, 3 more search checks (none found yet), no Clarity.
+  News: only 2 items passed the gate (Claude Plugins page with the SketchUp connector,
+  GPT-6.2 in ChatGPT chat); "blueprint" floor-plan tool left out as unverified.
