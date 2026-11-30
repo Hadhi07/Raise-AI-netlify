@@ -1507,7 +1507,7 @@
                 <span>Ask a question on WhatsApp</span>
               </a>
             </div>
-            <p class="pill"><i></i>Founding batch · Classes start Sunday, 29 Nov 2026</p>
+            <p class="pill"><i></i>Founding batch · Classes start <span class="js-start">Sunday, 6 Dec 2026</span></p>
           </div>
 
           <div class="hero-media">
@@ -1968,7 +1968,7 @@
     <section class="sec" id="join" aria-labelledby="join-h" style="scroll-margin-top:76px">
       <div class="wrap">
         <div class="sec-head">
-          <p class="pill"><i></i>Only 10 founding seats · Classes start Sunday, 29 Nov 2026</p>
+          <p class="pill"><i></i>Only 10 founding seats · Classes start <span class="js-start">Sunday, 6 Dec 2026</span></p>
           <h2 id="join-h">Hold your <span class="kw">seat</span> with ₹1,000.</h2>
           <p class="lead">Pay ₹1,000 today to lock your founding seat. Pay the balance within 7 days.</p>
         </div>
@@ -1984,7 +1984,7 @@
           </li>
           <li>
             <span class="num">03</span>
-            <div><b>Classes start Sunday, 29 Nov 2026</b></div>
+            <div><b>Classes start <span class="js-start">Sunday, 6 Dec 2026</span></b></div>
           </li>
         </ol>
 
@@ -2119,7 +2119,7 @@
               <span>When does the batch start?</span>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
             </button>
-            <div class="faq-a" hidden>Sunday, 29 Nov 2026. Limited to 10 seats for the founding batch.</div>
+            <div class="faq-a" hidden><span class="js-start">Sunday, 6 Dec 2026</span>. Limited to 10 seats for the founding batch.</div>
           </div>
         </div>
       </div>
@@ -2133,7 +2133,7 @@
           <h2 id="replay-h">Watch the <span class="kw">webinar replay</span>.</h2>
           <p class="lead">Missed the live Snap With AI webinar for architects or want to review the workflow step by step? Watch the full recording on our dedicated replay page.</p>
           <div class="actions">
-            <a class="btn" href="/replay/architects/webinar.html">
+            <a class="btn" href="/replay/architects/webinar">
               <span>Watch Webinar Replay</span>
               <span class="arr" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -2265,6 +2265,14 @@
           try { navigator.clipboard.writeText(id).then(done, fallback); } catch (err) { fallback(); }
         });
       }
+
+      // Dynamic next Sunday batch start date (rolls after 9:00 PM IST Sunday)
+      var n = new Date(Date.now() + 330 * 60000);
+      var add = (7 - n.getUTCDay()) % 7;
+      if (add === 0 && n.getUTCHours() >= 21) add = 7;
+      var d = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate() + add));
+      var formatted = 'Sunday, ' + d.getUTCDate() + ' ' + d.toLocaleString('en-IN', { month: 'short', timeZone: 'UTC' }) + ' ' + d.getUTCFullYear();
+      document.querySelectorAll('.js-start').forEach(function (el) { el.textContent = formatted; });
     })();
   </script>
 </body>
