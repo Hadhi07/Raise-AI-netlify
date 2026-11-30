@@ -7,6 +7,7 @@ crumb: Raise AI student results
 slug: raise-ai-student-results
 category: raise-ai-stories
 date: 2026-11-17
+updated: 2026-11-30
 keywords: best ai course in kerala | ai upskilling institute kerala | ai course with real student results | raise ai review | best ai training institute in kozhikode | ai course kerala results
 audience: Working professionals in Kerala choosing an AI course
 cta: webinar
@@ -49,6 +50,7 @@ These are Raise AI's own published numbers and pages. Everything here can be che
 | ₹1,00,000+ earned by students using the skills taught | [Homepage](/) |
 | 10 AI ads made by course students for businesses: a toothpaste brand, a dress shop, a jewellery shop, a kids' school, a second-hand car shop and more | [Student Results](/results/) |
 | Voice-note reviews from 6 course students and many webinar attendees | [Testimonials](/testimonials/) |
+| An interior designer student won a HiLite residence project from one AI video made on Google Flow | [AI Architect Course page](/brochure/architects/) |
 
 What students said, in their own words on the [students page](/students/):
 
@@ -63,6 +65,8 @@ What students said, in their own words on the [students page](/students/):
 :::figure /assets/images/results/yt_aysha_jewellery.webp | 450x800 | Frame from a jewellery shop ad made with AI by a Raise AI course student
 A jewellery shop ad made by a course student. Watch it and nine others on the [Student Results](/results/) page.
 :::
+
+**A new result from Batch 2:** according to the [AI Architect Course page](/brochure/architects/), Shafeeq, an interior designer, posted one AI talking-head video as an Instagram story. Someone at HiLite saw it, and he got a residence project. The video was made on Google Flow at no cost.
 
 The students are not only video people. Batch 2 included creators, editors, a designer and an interior designer. That is the point of Raise AI: you keep your profession and add AI to it.
 
@@ -147,5 +151,6 @@ Yes. Every class is live on Google Meet, so you can join from anywhere, and you 
 - [Raise AI student results](/results/) - AI ads made by course students, by category.
 - [Raise AI students](/students/) - named students from batch 1 and batch 2 with their quotes.
 - [Raise AI testimonials](/testimonials/) - voice-note reviews from course students and webinar attendees.
+- [AI Architect Course](/brochure/architects/) - the interior designer's HiLite project result.
 - [Raise AI refund policy](/refund/) - refund terms for courses and classes.
 :::
