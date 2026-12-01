@@ -184,24 +184,15 @@
     }
 
     .w-hero h1 {
-      font-size: clamp(30px, 8vw, 40px);
+      font-size: clamp(31px, 8.4vw, 40px);
       line-height: 1.08;
-      margin-top: 16px;
-      max-width: 14em;
-    }
-
-    .w-hero .lead {
-      margin-top: 16px;
-    }
-
-    .w-hero .lead b {
-      color: var(--charcoal);
-      font-weight: 600;
+      margin-top: 18px;
+      max-width: 13em;
     }
 
     /* Rotating benefit pill (site.css .swap: 6 pills, 12s loop) */
     .w-hero h1 .swap {
-      font-size: clamp(20px, 5.4vw, 26px);
+      font-size: clamp(20px, 5.6vw, 26px);
       margin: 14px 0 4px;
     }
 
@@ -211,7 +202,7 @@
 
     /* Compact hero mentor/info chips */
     .w-host {
-      margin-top: 18px;
+      margin-top: 16px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -412,27 +403,41 @@
       pointer-events: none;
     }
 
-    /* Real Results Showcase (2 vertical Snap Method videos) */
+    /* Real Results Showcase (3 vertical Snap Method videos) */
     .w-show .frames {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      display: flex;
       gap: 12px;
-      margin: 32px 0 0;
-      padding: 6px 0;
-      overflow: visible;
+      margin: 32px calc(var(--pad) * -1) 0;
+      padding: 6px var(--pad);
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .w-show .frames::-webkit-scrollbar {
+      display: none;
     }
 
     .w-show .frame {
-      width: 100%;
-      max-width: 280px;
+      flex: none;
+      width: 58%;
+      max-width: 250px;
     }
 
     @media (min-width: 640px) {
       .w-show .frames {
-        grid-template-columns: repeat(2, 260px);
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 260px));
         justify-content: start;
         gap: 20px;
-        margin-top: 40px;
+        margin: 40px 0 0;
+        padding: 6px 0;
+        overflow: visible;
+      }
+
+      .w-show .frame {
+        width: 100%;
+        max-width: 260px;
       }
     }
 
@@ -1203,12 +1208,17 @@
         gap: 56px;
       }
 
+      .w-a.lt,
+      .w-hv {
+        max-width: 460px;
+      }
+
       .w-hero h1 {
         font-size: 54px;
       }
 
       .w-hero h1 .swap {
-        font-size: 40px;
+        font-size: clamp(28px, 3.4vw, 40px);
         margin-top: 18px;
       }
 
@@ -1270,32 +1280,466 @@
       }
     }
 
+    /* Attendee voice notes */
+    .w-aud {
+      display: grid;
+      gap: 12px;
+      margin-top: 36px;
+    }
+
+    .w-a {
+      background: #17191C;
+      border: 1px solid var(--d-divider);
+      border-radius: 22px;
+      padding: 14px 16px 14px 14px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      transition: border-color .2s ease;
+    }
+
+    .w-a.on {
+      border-color: var(--volt-lime);
+    }
+
+    .w-a .av {
+      flex: none;
+      position: relative;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font: 600 16px/1 var(--pill);
+      transition: box-shadow .2s ease;
+    }
+
+    .w-a .av i {
+      position: absolute;
+      right: -4px;
+      bottom: -4px;
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 0 2px #17191C;
+    }
+
+    .w-a .av i svg {
+      width: 11px;
+      height: 11px;
+    }
+
+    .w-a .av-b {
+      background: var(--signature-gradient);
+      color: #fff;
+    }
+
+    .w-a .av-g {
+      background: linear-gradient(135deg, #D1FE17, #08B8F5);
+      color: #000;
+    }
+
+    .w-a.on .av {
+      box-shadow: 0 0 0 3px var(--volt-lime);
+    }
+
+    .w-a .meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .w-a .who {
+      font: 700 15.5px/1.2 var(--display);
+      color: #fff;
+    }
+
+    .w-a .who small {
+      display: block;
+      font: 500 12px/1.3 var(--body);
+      color: var(--d-ink-muted);
+      margin-top: 3px;
+    }
+
+    .w-a .rail {
+      position: relative;
+      height: 6px;
+      border-radius: 6px;
+      background: var(--d-divider);
+      margin-top: 10px;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .w-a .fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 0;
+      background: var(--volt-lime);
+      border-radius: 6px;
+    }
+
+    .w-a .tm {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 7px;
+      font: 600 11px/1 var(--body);
+      color: var(--d-ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .w-a .pb {
+      flex: none;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--volt-lime);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform .15s ease;
+    }
+
+    .w-a .pb:active {
+      transform: scale(.94);
+    }
+
+    .w-a .pb svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .w-a .pb .ip {
+      display: none;
+    }
+
+    .w-a.on .pb .ip {
+      display: block;
+    }
+
+    .w-a.on .pb .iy {
+      display: none;
+    }
+
+    .w-a .av.num {
+      font-size: 13px;
+      letter-spacing: -.04em;
+    }
+
+    .w-a .av {
+      order: 0;
+    }
+
+    .w-a .meta {
+      order: 1;
+    }
+
+    .w-a .pb {
+      order: 2;
+    }
+
+    .w-a .who small b {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    /* Light voice-note card (used inside hero switcher) */
+    .w-a.lt {
+      margin-top: 22px;
+      background: var(--soft-white);
+      border-color: var(--divider);
+      position: relative;
+    }
+
+    .w-a.lt .who {
+      color: var(--charcoal);
+      font-size: 15px;
+    }
+
+    .w-a.lt .who small {
+      color: var(--ink-muted);
+    }
+
+    .w-a.lt .who small b {
+      color: var(--charcoal);
+    }
+
+    .w-a.lt .who a {
+      color: var(--raise-blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .w-a.lt .rail {
+      background: var(--divider);
+    }
+
+    .w-a.lt .fill {
+      background: var(--raise-blue);
+    }
+
+    .w-a.lt .tm {
+      color: var(--ink-muted);
+    }
+
+    .w-a.lt.on {
+      border-color: var(--raise-blue);
+    }
+
+    .w-a.lt .av i {
+      box-shadow: 0 0 0 2px var(--soft-white);
+    }
+
+    .w-a.lt.on .av {
+      box-shadow: 0 0 0 3px var(--raise-blue);
+    }
+
+    /* Hero voice notes: stacked light cards with auto-advance until played */
+    .w-hv {
+      margin-top: 20px;
+      animation: hvpop .7s cubic-bezier(.2, .8, .2, 1) .5s both;
+    }
+
+    .hv-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .hv-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font: 700 11px/1 var(--body);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--raise-blue);
+      white-space: nowrap;
+      margin-right: auto;
+    }
+
+    .hv-n {
+      font: 600 12px/1 var(--pill);
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hv-n b {
+      display: inline-block;
+      color: var(--charcoal);
+      font-weight: 600;
+    }
+
+    .hv-n b.tick {
+      animation: hvtick .45s cubic-bezier(.2, 1.4, .4, 1);
+    }
+
+    .hv-next {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--divider);
+      background: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background .2s ease, border-color .2s ease;
+    }
+
+    .hv-next:hover {
+      background: var(--volt-lime);
+      border-color: var(--volt-lime);
+    }
+
+    .hv-next svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .hv-track {
+      display: grid;
+      padding-bottom: 16px;
+    }
+
+    .hv-card {
+      grid-area: 1/1;
+      margin-top: 0 !important;
+      position: relative;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      z-index: 0;
+      transform: translateY(26px) scale(.86);
+      transform-origin: 50% 100%;
+      box-shadow: 0 22px 44px -30px rgba(21, 84, 255, .7);
+      transition: transform .7s cubic-bezier(.22, 1.25, .36, 1), opacity .5s ease, background-color .4s ease, visibility 0s linear .7s;
+    }
+
+    .hv-card>* {
+      transition: opacity .35s ease;
+    }
+
+    .hv-card.is-on,
+    .hv-card.p1,
+    .hv-card.p2 {
+      visibility: visible;
+      transition: transform .7s cubic-bezier(.22, 1.25, .36, 1), opacity .5s ease, background-color .4s ease, visibility 0s;
+    }
+
+    .hv-card.is-on {
+      opacity: 1;
+      z-index: 3;
+      transform: none;
+      pointer-events: auto;
+      border-color: rgba(21, 84, 255, .35);
+    }
+
+    .hv-card.p1 {
+      opacity: 1;
+      z-index: 2;
+      transform: translateY(13px) scale(.94);
+      background: #DCE6FF;
+      border-color: #C3D3FF;
+    }
+
+    .hv-card.p2 {
+      opacity: 1;
+      z-index: 1;
+      transform: translateY(26px) scale(.88);
+      background: #BCCFFF;
+      border-color: #A8C0FF;
+    }
+
+    .hv-card.p1>*,
+    .hv-card.p2>* {
+      opacity: 0;
+    }
+
+    .hv-card.is-out {
+      visibility: visible;
+      opacity: 0;
+      z-index: 4;
+      transform: translateX(-115%) rotate(-9deg);
+      transition: transform .6s cubic-bezier(.55, 0, .8, .4), opacity .6s ease-in, visibility 0s;
+    }
+
+    .hv-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 45%;
+      background: linear-gradient(100deg, transparent, rgba(209, 254, 23, .75), transparent);
+      transform: translateX(-130%) skewX(-18deg);
+      pointer-events: none;
+    }
+
+    .hv-card.flash::after {
+      animation: hvshine .9s ease-out .3s;
+    }
+
+    .hv-card.flash .av {
+      animation: hvpopav .6s cubic-bezier(.2, 1.5, .4, 1) .2s;
+    }
+
+    .hv-card .pb {
+      position: relative;
+    }
+
+    .hv-card.is-on:not(.on):not(.flash) .pb {
+      animation: hvring 1.8s ease-out infinite;
+    }
+
+    .hv-bar {
+      height: 3px;
+      border-radius: 3px;
+      background: var(--divider);
+      overflow: hidden;
+      margin: 0 14px;
+    }
+
+    .hv-bar i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: var(--raise-blue);
+      border-radius: 3px;
+    }
+
+    .w-hv.played .hv-bar {
+      visibility: hidden;
+    }
+
+    @keyframes hvring {
+      0% {
+        box-shadow: 0 0 0 0 rgba(21, 84, 255, .55);
+      }
+
+      70%,
+      100% {
+        box-shadow: 0 0 0 14px rgba(21, 84, 255, 0);
+      }
+    }
+
+    @keyframes hvshine {
+      to {
+        transform: translateX(330%) skewX(-18deg);
+      }
+    }
+
+    @keyframes hvpopav {
+      0% {
+        transform: scale(.6);
+      }
+
+      100% {
+        transform: none;
+      }
+    }
+
+    @keyframes hvtick {
+      0% {
+        transform: translateY(-8px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: none;
+        opacity: 1;
+      }
+    }
+
+    @keyframes hvpop {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(.97);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (min-width: 680px) {
+      .w-aud {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        max-width: 920px;
+      }
+    }
+
     @media (max-width: 480px) {
-      .w-hero {
-        padding: 14px 0 32px;
-      }
-
-      .w-hero .wrap {
-        gap: 12px;
-      }
-
-      .w-hero h1 {
-        margin-top: 10px;
-        font-size: clamp(25px, 7vw, 31px);
-      }
-
-      .w-hero h1 .swap {
-        margin: 8px 0 2px;
-      }
-
-      .w-hero .lead {
-        font-size: 15px;
-        line-height: 1.44;
-        margin-top: 10px;
-      }
-
       .w-host {
-        margin-top: 10px;
+        margin-top: 12px;
         gap: 6px;
         font-size: 12px;
       }
@@ -1304,20 +1748,12 @@
         padding: 5px 9px;
       }
 
-      .w-ticket {
-        padding: 14px;
+      .w-hv {
+        margin-top: 16px;
       }
 
-      .w-when {
-        padding: 10px 12px;
-      }
-
-      .w-price {
-        margin: 10px 2px;
-      }
-
-      .w-amt {
-        font-size: 38px;
+      .hv-top {
+        margin-bottom: 8px;
       }
 
       .w-top {
@@ -1483,11 +1919,43 @@
               <span>Live hands-on demo</span>
             </span>
           </h1>
-          <p class="lead">A live 90-minute upskilling session on Google Meet. Learn the <b>Snap Method</b> in Google Flow and export cleanly with Erasio — attend without any subscription and make your own AI video.</p>
 
           <div class="w-host">
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4" /><path d="M4 20c.8-4 4-6 8-6s7.2 2 8 6" /></svg>Hosted by Hadhi Muhammed P.</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg>Gemini Pro is optional</span>
+          </div>
+
+          <div class="w-hv" id="heroVoices" role="region" aria-roledescription="carousel" aria-label="Voice notes from attendees">
+            <div class="hv-top">
+              <span class="hv-live">Hear real attendees</span>
+              <span class="hv-n" aria-live="polite"><b>1</b>/2</span>
+              <button class="hv-next" type="button" aria-label="Next voice note"><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+            </div>
+            <div class="hv-track">
+              <div class="w-a lt hv-card is-on" data-audio-src="/assets/audio/yt_arch_1.mp3" role="group" aria-roledescription="slide" aria-label="1 of 2">
+                <span class="av av-g num" aria-hidden="true">01<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+                <div class="meta">
+                  <p class="who">Live Class Attendee<small>Built a Flow clip during the session</small></p>
+                  <div class="rail">
+                    <div class="fill"></div>
+                  </div>
+                  <div class="tm"><span class="cur">0:00</span><span class="dur">0:10</span></div>
+                </div>
+                <button class="pb" type="button" aria-label="Play voice note from Live Class Attendee (0:10)"><svg class="iy" viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z" fill="#000" /></svg><svg class="ip" viewBox="0 0 12 14"><path d="M1 0h3.5v14H1zM7.5 0H11v14H7.5z" fill="#000" /></svg></button>
+              </div>
+              <div class="w-a lt hv-card" data-audio-src="/assets/audio/yt_arch_2.mp3" role="group" aria-roledescription="slide" aria-label="2 of 2" inert aria-hidden="true">
+                <span class="av av-b num" aria-hidden="true">02<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+                <div class="meta">
+                  <p class="who">Session Attendee<small>First AI session &middot; start-to-end walkthrough</small></p>
+                  <div class="rail">
+                    <div class="fill"></div>
+                  </div>
+                  <div class="tm"><span class="cur">0:00</span><span class="dur">0:29</span></div>
+                </div>
+                <button class="pb" type="button" aria-label="Play voice note from Session Attendee (0:29)"><svg class="iy" viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z" fill="#000" /></svg><svg class="ip" viewBox="0 0 12 14"><path d="M1 0h3.5v14H1zM7.5 0H11v14H7.5z" fill="#000" /></svg></button>
+              </div>
+            </div>
+            <div class="hv-bar" aria-hidden="true"><i></i></div>
           </div>
         </div>
 
@@ -1525,6 +1993,10 @@
           </div>
           <div class="frame" data-yt-id="3TX92XtLIoQ" role="button" tabindex="0" aria-label="Play video: Snap Method result 2">
             <img src="https://i.ytimg.com/vi/3TX92XtLIoQ/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/3TX92XtLIoQ/hqdefault.jpg';" alt="Snap Method architectural AI video result 2" width="260" height="462" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="#000" /></svg></span>
+          </div>
+          <div class="frame" data-yt-id="RAcJYcG82Fo" role="button" tabindex="0" aria-label="Play video: Snap Method result 3">
+            <img src="https://i.ytimg.com/vi/RAcJYcG82Fo/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/RAcJYcG82Fo/hqdefault.jpg';" alt="Snap Method architectural AI video result 3" width="260" height="462" loading="lazy" decoding="async">
             <span class="play" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="#000" /></svg></span>
           </div>
         </div>
@@ -1728,7 +2200,53 @@
       </div>
     </section>
 
-    <!-- 6. FAQ -->
+    <!-- 6. ATTENDEE VOICE NOTES -->
+    <section class="sec sec-dark" id="voices">
+      <div class="wrap">
+        <span class="tag">Real feedback</span>
+        <h2 class="w-h2">Hear it from <span class="key">recent attendees.</span></h2>
+        <p class="lead">Real WhatsApp voice notes from participants right after trying the session live. Tap play to listen.</p>
+        <div class="w-aud">
+          <div class="w-a" data-audio-src="/assets/audio/yt_arch_1.mp3">
+            <span class="av av-g" aria-hidden="true">01<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+            <div class="meta">
+              <p class="who">Live Class Attendee<small>Built a Flow clip during the session</small></p>
+              <div class="rail">
+                <div class="fill"></div>
+              </div>
+              <div class="tm"><span class="cur">0:00</span><span class="dur">0:10</span></div>
+            </div>
+            <button class="pb" type="button" aria-label="Play voice note from Live Class Attendee (0:10)">
+              <svg class="iy" viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z" fill="#000" /></svg>
+              <svg class="ip" viewBox="0 0 12 14"><path d="M1 0h3.5v14H1zM7.5 0H11v14H7.5z" fill="#000" /></svg>
+            </button>
+          </div>
+          <div class="w-a" data-audio-src="/assets/audio/yt_arch_2.mp3">
+            <span class="av av-b" aria-hidden="true">02<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+            <div class="meta">
+              <p class="who">Session Attendee<small>First AI session &middot; start-to-end walkthrough</small></p>
+              <div class="rail">
+                <div class="fill"></div>
+              </div>
+              <div class="tm"><span class="cur">0:00</span><span class="dur">0:29</span></div>
+            </div>
+            <button class="pb" type="button" aria-label="Play voice note from Session Attendee (0:29)">
+              <svg class="iy" viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z" fill="#000" /></svg>
+              <svg class="ip" viewBox="0 0 12 14"><path d="M1 0h3.5v14H1zM7.5 0H11v14H7.5z" fill="#000" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="w-cta">
+          <a class="btn js-cta" href="/webinar/payment/">
+            <span class="js-btn-text" data-flash="Join Sunday session for ₹99">Join Sunday session for ₹199</span>
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
+          </a>
+          <span class="note"><span class="js-sun-day">Sunday, 6 Dec</span> &middot; 9:00 - 10:30 PM IST &middot; Live only (no recording)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
     <section class="sec sec-soft" id="faq">
       <div class="wrap">
         <span class="tag">Have questions?</span>
@@ -1913,6 +2431,7 @@
         var ytId = frame.getAttribute('data-yt-id');
         if (!ytId || frame.querySelector('iframe')) return;
         stopAll();
+        if (window.pauseVoiceNotes) window.pauseVoiceNotes();
         var label = frame.getAttribute('aria-label') || 'Video';
         frame.dataset.label = label;
         var iframe = document.createElement('iframe');
@@ -1934,6 +2453,197 @@
           if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); play(frame); }
         });
       });
+    })();
+
+    // Attendee voice notes: instant native HTML5 Audio playback
+    (function () {
+      var cards = document.querySelectorAll('.w-a[data-audio-src]');
+      var players = [];
+      function fmt(t) {
+        if (isNaN(t) || !isFinite(t)) return '0:00';
+        var m = Math.floor(t / 60), s = Math.floor(t % 60);
+        return m + ':' + (s < 10 ? '0' : '') + s;
+      }
+
+      window.pauseVoiceNotes = function () {
+        players.forEach(function (p) {
+          if (p.audio && !p.audio.paused) p.audio.pause();
+        });
+      };
+
+      cards.forEach(function (card) {
+        var audioSrc = card.getAttribute('data-audio-src');
+        var fill = card.querySelector('.fill');
+        var cur = card.querySelector('.cur');
+        var durEl = card.querySelector('.dur');
+        var btn = card.querySelector('.pb');
+        var rail = card.querySelector('.rail');
+        if (!btn || !audioSrc) return;
+
+        var a = new Audio();
+        a.src = audioSrc;
+        a.preload = 'metadata';
+        players.push({ card: card, audio: a });
+
+        a.addEventListener('loadedmetadata', function () {
+          if (a.duration && isFinite(a.duration) && durEl) durEl.textContent = fmt(a.duration);
+        });
+
+        a.addEventListener('timeupdate', function () {
+          if (a.duration && fill && cur) {
+            fill.style.width = (a.currentTime / a.duration * 100) + '%';
+            cur.textContent = fmt(a.currentTime);
+            if (durEl) durEl.textContent = fmt(a.duration);
+          }
+        });
+
+        a.addEventListener('play', function () {
+          card.classList.add('on');
+          btn.setAttribute('aria-label', (btn.getAttribute('aria-label') || '').replace(/^Play/, 'Pause'));
+        });
+
+        a.addEventListener('pause', function () {
+          card.classList.remove('on');
+          btn.setAttribute('aria-label', (btn.getAttribute('aria-label') || '').replace(/^Pause/, 'Play'));
+        });
+
+        a.addEventListener('ended', function () {
+          card.classList.remove('on');
+          if (fill) fill.style.width = '0%';
+          if (cur) cur.textContent = '0:00';
+          btn.setAttribute('aria-label', (btn.getAttribute('aria-label') || '').replace(/^Pause/, 'Play'));
+        });
+
+        a.addEventListener('error', function () {
+          card.classList.remove('on');
+          if (fill) fill.style.width = '0%';
+          if (cur) cur.textContent = '0:00';
+          btn.setAttribute('aria-label', (btn.getAttribute('aria-label') || '').replace(/^Pause/, 'Play'));
+        });
+
+        btn.addEventListener('click', function () {
+          if (!a.paused) { a.pause(); return; }
+          window.pauseVoiceNotes();
+          document.querySelectorAll('.frame iframe').forEach(function (f) {
+            var frame = f.closest('.frame');
+            f.remove();
+            if (frame) {
+              frame.setAttribute('role', 'button');
+              frame.setAttribute('tabindex', '0');
+              if (frame.dataset.label) frame.setAttribute('aria-label', frame.dataset.label);
+            }
+          });
+          a.play().catch(function (e) { console.error('Audio play error:', e); });
+          try { if (window.clarity) window.clarity('event', 'voice_note_play'); } catch (e) { }
+        });
+
+        if (rail) {
+          rail.addEventListener('click', function (e) {
+            var r = this.getBoundingClientRect();
+            if (a.duration && r.width) {
+              a.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * a.duration;
+            }
+          });
+        }
+      });
+    })();
+
+    // Hero voice notes: auto-slide every few seconds; once someone plays one it stops sliding
+    (function () {
+      var box = document.getElementById('heroVoices');
+      if (!box) return;
+      var cards = box.querySelectorAll('.hv-card');
+      var bar = box.querySelector('.hv-bar i');
+      var num = box.querySelector('.hv-n b');
+      var DUR = 4000, idx = 0, elapsed = 0, last = 0, flashT = null;
+      var played = false, hover = false, seen = true;
+
+      function place() {
+        cards.forEach(function (c, i) {
+          var d = (i - idx + cards.length) % cards.length;
+          c.classList.toggle('is-on', d === 0);
+          c.classList.toggle('p1', d === 1);
+          c.classList.toggle('p2', cards.length > 2 && d === 2);
+          if (d === 0) { c.removeAttribute('inert'); c.removeAttribute('aria-hidden'); }
+          else { c.setAttribute('inert', ''); c.setAttribute('aria-hidden', 'true'); }
+        });
+      }
+
+      function show(n) {
+        var prev = idx;
+        idx = (n + cards.length) % cards.length;
+        if (idx === prev) return;
+        if (cards[prev].classList.contains('on') && window.pauseVoiceNotes) window.pauseVoiceNotes();
+        var out = cards[prev];
+        clearTimeout(out._outT);
+        out.classList.add('is-out');
+        out._outT = setTimeout(function () {
+          out.style.transition = 'none';
+          out.classList.remove('is-out');
+          void out.offsetWidth;
+          out.style.transition = '';
+        }, 650);
+        place();
+        var front = cards[idx];
+        if (front.classList.contains('is-out')) {
+          clearTimeout(front._outT);
+          front.style.transition = 'none';
+          front.classList.remove('is-out');
+          void front.offsetWidth;
+          front.style.transition = '';
+        }
+        cards.forEach(function (c) { c.classList.remove('flash'); });
+        void front.offsetWidth;
+        front.classList.add('flash');
+        clearTimeout(flashT);
+        flashT = setTimeout(function () { front.classList.remove('flash'); }, 1300);
+        num.textContent = idx + 1;
+        num.classList.remove('tick');
+        void num.offsetWidth;
+        num.classList.add('tick');
+        elapsed = 0;
+        bar.style.width = '0%';
+      }
+
+      function frame(t) {
+        var dt = last ? Math.min(t - last, 100) : 0;
+        last = t;
+        if (!played && !hover && seen && !document.hidden) {
+          elapsed += dt;
+          if (elapsed >= DUR) show(idx + 1);
+          bar.style.width = (elapsed / DUR * 100) + '%';
+        }
+        if (!played) requestAnimationFrame(frame);
+      }
+
+      var mo = new MutationObserver(function () {
+        if (played || !box.querySelector('.hv-card.on')) return;
+        played = true;
+        box.classList.add('played');
+      });
+      cards.forEach(function (c) { mo.observe(c, { attributes: true, attributeFilter: ['class'] }); });
+
+      box.querySelector('.hv-next').addEventListener('click', function () { show(idx + 1); });
+
+      var x0 = null;
+      box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', function (e) {
+        if (x0 === null) return;
+        var dx = e.changedTouches[0].clientX - x0;
+        x0 = null;
+        if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1));
+      });
+
+      box.addEventListener('mouseenter', function () { hover = true; });
+      box.addEventListener('mouseleave', function () { hover = false; });
+      box.addEventListener('focusin', function () { hover = true; });
+      box.addEventListener('focusout', function () { hover = false; });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }).observe(box);
+      }
+
+      place();
+      requestAnimationFrame(frame);
     })();
 
     // Auto-rolling Sunday 9:00 - 10:30 PM IST schedule (flips to next Sunday at 8:30 PM IST)
