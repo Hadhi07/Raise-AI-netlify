@@ -14,18 +14,18 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>AI Architect Course | From floor plan to finished space | Raise AI</title>
+  <title>AI Architect Accelerator Program | From floor plan to finished space | Raise AI</title>
   <meta name="description"
-    content="A 10-day course for architects, interior designers and civil engineers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.">
+    content="A 10-day course for architects and interior designers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.">
   <link rel="canonical" href="https://raiseai.in/brochure/architects/">
   <link rel="icon" type="image/webp" href="/assets/images/logo/logo-dark.webp?v=3">
 
   <!-- Open Graph / WhatsApp link preview -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://raiseai.in/brochure/architects/">
-  <meta property="og:title" content="AI Architect Course · From floor plan to finished space">
+  <meta property="og:title" content="AI Architect Accelerator Program · From floor plan to finished space">
   <meta property="og:description"
-    content="A 10-day course for architects, interior designers and civil engineers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.">
+    content="A 10-day course for architects and interior designers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.">
   <meta property="og:image" content="https://raiseai.in/assets/images/brochure-architects/og-architects-brochure.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -1261,6 +1261,34 @@
       gap: 12px;
     }
 
+
+    /* Big, obvious Razorpay pay button (overrides Razorpay's small default) */
+    .rzp-box { border-width: 3px; box-shadow: 0 18px 48px rgba(21,84,255,.22); }
+    .rzp-box h3 { font-size: clamp(20px, 3.2vw, 26px); }
+    .rzp-modes { margin: -6px 0 0; font-size: 14px; font-weight: 600; color: #4a5160; }
+    .rzp-form { flex-direction: column; align-items: stretch; gap: 12px; }
+    .rzp-form form { width: 100%; margin: 0; }
+    .rzp-form form .PaymentButton {
+      display: flex !important; align-items: center !important; justify-content: center !important;
+      width: 100% !important; min-width: 0 !important; height: auto !important; min-height: 68px !important;
+      border-radius: var(--radius-pill) !important; border: 2px solid var(--ink) !important;
+      background: var(--blue) !important; color: #fff !important; font-style: normal !important;
+      box-shadow: 0 10px 0 var(--ink) !important; transition: transform .15s ease, box-shadow .15s ease !important;
+      animation: rzpPulse 2.4s ease-in-out infinite;
+    }
+    .rzp-form form .PaymentButton:hover { transform: translateY(-2px); }
+    .rzp-form form .PaymentButton:active { transform: translateY(6px); box-shadow: 0 4px 0 var(--ink) !important; }
+    .rzp-form form .PaymentButton::before { display: none !important; }
+    .rzp-form form .PaymentButton svg { position: static !important; margin: 0 10px 0 0 !important; width: 22px; height: 24px; }
+    .rzp-form form .PaymentButton svg path { fill: #fff !important; }
+    .rzp-form form .PaymentButton-contents { padding: 10px 0 !important; margin: 0 !important; text-align: left; }
+    .rzp-form form .PaymentButton-text { font-size: 20px !important; line-height: 24px !important; font-weight: 800 !important; color: #fff !important; }
+    .rzp-form form .PaymentButton-securedBy { font-size: 11px !important; line-height: 14px !important; opacity: .85 !important; color: #fff !important; }
+    @keyframes rzpPulse { 0%,100% { filter: none; } 50% { filter: brightness(1.12); } }
+    @media (prefers-reduced-motion: reduce) { .rzp-form form .PaymentButton { animation: none; } }
+    .btn-upi-alt { width: 100%; background: var(--white); min-height: 50px; font-size: 14px; }
+    .btn-upi-alt:hover { background: #f4f6fa; }
+
     /* FAQ Accordion */
     .faq-list {
       display: flex;
@@ -1477,7 +1505,7 @@
         <img src="/assets/images/logo/logo-dark.webp?v=3" alt="Raise AI logo" width="30" height="30">
         <span>Raise AI</span>
       </a>
-      <a class="top-cta" href="#join">Hold your seat · ₹1,000</a>
+      <a class="top-cta" href="#checkout">Hold your seat · ₹1,000</a>
     </div>
   </header>
 
@@ -1487,11 +1515,11 @@
       <div class="wrap">
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">RAISE AI · AI ARCHITECT COURSE</p>
+            <p class="eyebrow">RAISE AI · AI ARCHITECT ACCELERATOR PROGRAM</p>
             <h1 id="hero-h">From floor plan to finished space, <span class="kw">in days, not weeks</span>.</h1>
-            <p class="lead">A 10-day course for architects, interior designers and civil engineers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.</p>
+            <p class="lead">A 10-day course for architects and interior designers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.</p>
             <div class="actions">
-              <a class="btn" href="#join">
+              <a class="btn" href="#checkout">
                 <span>Hold your seat · ₹1,000</span>
                 <span class="arr" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -1499,14 +1527,14 @@
                   </svg>
                 </span>
               </a>
-              <a class="btn-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Course" target="_blank" rel="noopener">
+              <a class="btn-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
                   <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
                 </svg>
                 <span>Ask a question on WhatsApp</span>
               </a>
             </div>
-            <p class="pill"><i></i>Founding batch · Classes start Sunday, 29 Nov 2026</p>
+            <p class="pill"><i></i>Founding batch · Classes start Monday, 7 Dec 2026</p>
           </div>
 
           <div class="hero-media">
@@ -1533,21 +1561,16 @@
           <p class="eyebrow">WHO IT'S FOR</p>
           <h2 id="who-h">Built for working <span class="kw">design professionals</span>.</h2>
         </div>
-        <div class="grid-3">
+        <div class="grid-2">
           <article class="card">
             <span class="num">01</span>
             <h3>Architects</h3>
             <p>Pitch the finished project in the first meeting.</p>
           </article>
-          <article class="card">
+          <article class="card blue">
             <span class="num">02</span>
             <h3>Interior designers</h3>
             <p>Show your exact materials in the client's real room.</p>
-          </article>
-          <article class="card blue">
-            <span class="num">03</span>
-            <h3>Civil engineers</h3>
-            <p>Turn plans into visuals clients understand.</p>
           </article>
         </div>
       </div>
@@ -1718,14 +1741,14 @@
             </div>
 
             <div class="media-slot">
-              <div class="vframe wide" role="button" tabindex="0" data-yt="Va1dFHlPHjg" data-wide="1" aria-label="Play video: 3D house visual transformation">
-                <img src="/assets/images/brochure-architects/m3-walkthrough.webp" alt="Modern residence 3D house visual transformation" width="1080" height="608" loading="lazy" decoding="async">
+              <div class="vframe wide" role="button" tabindex="0" data-yt="j7bSWANj43I" data-wide="1" aria-label="Play video: Module 03 AI talking-head video">
+                <img src="https://i.ytimg.com/vi/j7bSWANj43I/maxresdefault.jpg" alt="AI talking-head video presented in a finished living room" width="1280" height="720" loading="lazy" decoding="async" style="object-fit:cover">
                 <span class="top-tag">Module 03 · 16:9</span>
                 <span class="play-badge">
                   <span class="play-ic" aria-hidden="true">
                     <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
                   </span>
-                  <span>Watch house film</span>
+                  <span>Watch the video</span>
                 </span>
               </div>
             </div>
@@ -1905,7 +1928,7 @@
             <div class="stack">
               <div class="srow"><span class="t">5 practical modules, plot to marketing</span><span class="v">₹22,000</span></div>
               <div class="srow"><span class="t">Co-director bot for every engine</span><span class="v">₹4,999</span></div>
-              <div class="srow"><span class="t">Flow Pro access for 1 month</span><span class="v">₹1,950</span></div>
+              <div class="srow"><span class="t">1 month Google AI Pro, paid by Raise AI</span><span class="v">₹1,950</span></div>
               <div class="srow"><span class="t">Live Q&amp;A and assignment reviews</span><span class="v">₹15,500</span></div>
               <div class="srow"><span class="t">Lifetime access to every recording</span><span class="v">₹2,500</span></div>
               <div class="srow"><span class="t">Founding-member community access</span><span class="v">₹2,500</span></div>
@@ -1925,7 +1948,7 @@
     <section class="sec" aria-labelledby="price-h">
       <div class="wrap narrow">
         <div class="price-card">
-          <p class="pill" style="align-self:center">Founding batch · Limited to 10 seats</p>
+          <p class="pill" style="align-self:center">Founding batch · 9 of 10 seats left</p>
           <h2 id="price-h">Join as a <span class="kw">founding member</span></h2>
           <p class="was">₹49,449</p>
           <div class="now-row">
@@ -1933,7 +1956,8 @@
             <span class="off-badge">70% off</span>
           </div>
           <p class="lead" style="max-width:46ch">Everything in the full course, plus direct access to Hadhi in a small batch, and a say in shaping what comes next.</p>
-          <a class="btn" href="#join">
+          <p class="small-note" style="text-align:center;margin:-4px 0 0">1 month Google AI Pro is paid by Raise AI. It is not added to your ₹14,449.</p>
+          <a class="btn" href="#checkout">
             <span>Hold your seat · ₹1,000</span>
             <span class="arr" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -1951,7 +1975,7 @@
         <p class="eyebrow" style="margin-bottom:-10px">ZERO RISK FOR YOU</p>
         <div class="refund">
           <p class="q">Don't like it? Can't keep up? Any issue at all?</p>
-          <h2 id="risk-h" class="head">Full refund up to Class 2. <span class="hl">No questions asked.</span></h2>
+          <h2 id="risk-h" class="head">Try Class 1. Not for you? <span class="hl">Full refund, no questions asked.</span></h2>
           <p class="terms">
             <span>Terms apply:</span>
             <a href="/terms/">Terms &amp; Conditions</a>
@@ -1959,7 +1983,7 @@
             <a href="/refund/">Refund Policy</a>
           </p>
         </div>
-        <p class="lead">You decide after you've seen the classes for yourself. <strong>All the risk is on us.</strong></p>
+        <p class="lead">Watch Class 1. If it's not for you, tell us before Class 2 and get your full money back. <strong>All the risk is on us.</strong></p>
       </div>
     </section>
 
@@ -1967,9 +1991,9 @@
     <section class="sec" id="join" aria-labelledby="join-h" style="scroll-margin-top:76px">
       <div class="wrap">
         <div class="sec-head">
-          <p class="pill"><i></i>Only 10 founding seats · Classes start Sunday, 29 Nov 2026</p>
+          <p class="pill"><i></i>Only 9 of 10 founding seats left · Classes start Monday, 7 Dec 2026</p>
           <h2 id="join-h">Hold your <span class="kw">seat</span> with ₹1,000.</h2>
-          <p class="lead">Pay ₹1,000 today to lock your founding seat. Pay the balance within 7 days.</p>
+          <p class="lead">Pay ₹1,000 today to lock your founding seat. Pay the balance before your Day 2 class.</p>
         </div>
 
         <ol class="steps">
@@ -1979,11 +2003,11 @@
           </li>
           <li>
             <span class="num">02</span>
-            <div><b>Pay the balance (₹13,449) within 7 days</b></div>
+            <div><b>Pay the balance (₹13,449) before Day 2 (Tue, 8 Dec)</b></div>
           </li>
           <li>
             <span class="num">03</span>
-            <div><b>Classes start Sunday, 29 Nov 2026</b></div>
+            <div><b>Classes start Monday, 7 Dec 2026</b></div>
           </li>
         </ol>
 
@@ -1995,23 +2019,24 @@
           </article>
           <article class="card">
             <p class="big-num">₹0 risk</p>
-            <h3>Refund up to Class 2</h3>
-            <p>See the first two classes yourself. Not for you? Full refund, no questions asked.</p>
+            <h3>Try Class 1 first</h3>
+            <p>Watch Class 1. Not for you? Tell us before Class 2 for a full refund, no questions asked.</p>
           </article>
           <article class="card tint">
             <p class="big-num">₹1,950+</p>
-            <h3>Flow Pro included</h3>
-            <p>1 month of Flow Pro plus your Co-director prompt bot included with the founding batch.</p>
+            <h3>1 month Google AI Pro, paid by Raise AI</h3>
+            <p>1 month Google AI Pro, paid by Raise AI, plus your Co-director prompt bot, included with the founding batch.</p>
           </article>
         </div>
 
         <div class="rzp-box" id="checkout">
-          <p class="eyebrow">OPTION 1 · INSTANT RAZORPAY CHECKOUT (UPI, CARDS, NETBANKING)</p>
-          <h3>Pay ₹1,000 advance online</h3>
+          <p class="eyebrow">STEP 1 · PAY ₹1,000 TO HOLD YOUR SEAT</p>
+          <h3>Tap the blue button to pay ₹1,000 online</h3>
+          <p class="rzp-modes">UPI · Google Pay · PhonePe · Cards · Netbanking</p>
           <div class="rzp-form">
             <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_U5VxDJFVQPMdaO" async> </script> </form>
-            <a class="btn-upi" href="upi://pay?pa=hadhip6252@sbi&pn=Hadhi%20Muhammed%20P&am=1000&cu=INR&tn=AI%20Architect%20Course%20Advance">
-              Pay ₹1,000 via GPay / PhonePe / UPI
+            <a class="btn-upi btn-upi-alt" href="upi://pay?pa=hadhip6252@sbi&pn=Hadhi%20Muhammed%20P&am=1000&cu=INR&tn=AI%20Architect%20Accelerator%20Program%20Advance">
+              Or pay directly in your UPI app
             </a>
           </div>
           <p class="small-note">100% secure payment processed by Razorpay. Or scan the UPI QR directly below.</p>
@@ -2034,7 +2059,7 @@
             </div>
             <p>Paid? Send the screenshot on WhatsApp and we'll confirm your seat immediately.</p>
             <div class="actions">
-              <a class="btn" href="https://wa.me/917356003301?text=Hi%2C%20I%20paid%20the%20%E2%82%B91%2C000%20advance%20for%20the%20AI%20Architect%20Course" target="_blank" rel="noopener">
+              <a class="btn" href="https://wa.me/917356003301?text=Hi%2C%20I%20paid%20the%20%E2%82%B91%2C000%20advance%20for%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">
                 <span>Send screenshot on WhatsApp</span>
                 <span class="arr" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -2078,7 +2103,7 @@
               <span>Do I need to pay for AI tools?</span>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
             </button>
-            <div class="faq-a" hidden>Flow Pro is included for 1 month. Many tools we use have free plans, and we show you which paid ones are actually worth it for your workflow.</div>
+            <div class="faq-a" hidden>1 month Google AI Pro is included, paid by Raise AI. Many tools we use have free plans, and we show you which paid ones are actually worth it for your workflow.</div>
           </div>
 
           <div class="faq-item">
@@ -2110,7 +2135,7 @@
               <span>What if it's not for me?</span>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
             </button>
-            <div class="faq-a" hidden>Full refund up to Class 2, no questions asked (terms apply).</div>
+            <div class="faq-a" hidden>Watch Class 1. If it's not for you, tell us before Class 2 and get a full refund, no questions asked (terms apply).</div>
           </div>
 
           <div class="faq-item">
@@ -2118,7 +2143,7 @@
               <span>When does the batch start?</span>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
             </button>
-            <div class="faq-a" hidden>Sunday, 29 Nov 2026. Limited to 10 seats for the founding batch.</div>
+            <div class="faq-a" hidden>Monday, 7 Dec 2026. 9 of 10 founding seats are left.</div>
           </div>
         </div>
       </div>
@@ -2130,7 +2155,7 @@
     <div class="wrap foot-wrap">
       <p style="font-weight:700;color:var(--ink)">Raise AI · AI upskilling for working professionals</p>
       <p>
-        <a href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Course" target="_blank" rel="noopener">WhatsApp +91 73560 03301</a> (9 AM–10 PM, all days) ·
+        <a href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">WhatsApp +91 73560 03301</a> (9 AM–10 PM, all days) ·
         <a href="mailto:hadhi@raiseai.in">hadhi@raiseai.in</a> ·
         Instagram <a href="https://instagram.com/raise_ai" target="_blank" rel="noopener">@raise_ai</a> ·
         <a href="https://raiseai.in/">raiseai.in</a>
@@ -2141,8 +2166,8 @@
 
   <!-- Mobile Sticky Bottom Bar -->
   <div class="sticky-bar" role="region" aria-label="Quick seat booking">
-    <a class="s-btn" href="#join">Hold your seat · ₹1,000</a>
-    <a class="s-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Course" target="_blank" rel="noopener" aria-label="Ask on WhatsApp">
+    <a class="s-btn" href="#checkout">Hold your seat · ₹1,000</a>
+    <a class="s-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener" aria-label="Ask on WhatsApp">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
       </svg>
@@ -2162,7 +2187,7 @@
 
       function openVid(id, isWide) {
         lbBox.className = isWide ? 'box wide' : 'box';
-        lbBox.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&playsinline=1&rel=0" title="AI Architect Course video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+        lbBox.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&playsinline=1&rel=0" title="AI Architect Accelerator Program video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
         lb.hidden = false;
         document.body.style.overflow = 'hidden';
       }
