@@ -1268,6 +1268,7 @@
     .rzp-modes { margin: -6px 0 0; font-size: 14px; font-weight: 600; color: #4a5160; }
     .rzp-form { flex-direction: column; align-items: stretch; gap: 12px; }
     .rzp-form form { width: 100%; margin: 0; }
+    .rzp-form form *:has(.PaymentButton) { display: block !important; width: 100% !important; }
     .rzp-form form .PaymentButton {
       display: flex !important; align-items: center !important; justify-content: center !important;
       width: 100% !important; min-width: 0 !important; height: auto !important; min-height: 68px !important;
@@ -1281,7 +1282,7 @@
     .rzp-form form .PaymentButton::before { display: none !important; }
     .rzp-form form .PaymentButton svg { position: static !important; margin: 0 10px 0 0 !important; width: 22px; height: 24px; }
     .rzp-form form .PaymentButton svg path { fill: #fff !important; }
-    .rzp-form form .PaymentButton-contents { padding: 10px 0 !important; margin: 0 !important; text-align: left; }
+    .rzp-form form .PaymentButton-contents { padding: 10px 24px 10px 0 !important; margin: 0 !important; text-align: left; overflow: visible !important; }
     .rzp-form form .PaymentButton-text { font-size: 20px !important; line-height: 24px !important; font-weight: 800 !important; color: #fff !important; }
     .rzp-form form .PaymentButton-securedBy { font-size: 11px !important; line-height: 14px !important; opacity: .85 !important; color: #fff !important; }
     @keyframes rzpPulse { 0%,100% { filter: none; } 50% { filter: brightness(1.12); } }
