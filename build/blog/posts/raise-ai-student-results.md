@@ -50,7 +50,7 @@ These are Raise AI's own published numbers and pages. Everything here can be che
 | ₹1,00,000+ earned by students using the skills taught | [Homepage](/) |
 | 10 AI ads made by course students for businesses: a toothpaste brand, a dress shop, a jewellery shop, a kids' school, a second-hand car shop and more | [Student Results](/results/) |
 | Voice-note reviews from 6 course students and many webinar attendees | [Testimonials](/testimonials/) |
-| An interior designer student won a HiLite residence project from one AI video made on Google Flow | [AI Architect Course page](/brochure/architects/) |
+| An interior designer student won a HiLite residence project from one AI video made on Google Flow | [AI Architect Accelerator Program page](/brochure/architects/) |
 
 What students said, in their own words on the [students page](/students/):
 
@@ -66,7 +66,7 @@ What students said, in their own words on the [students page](/students/):
 A jewellery shop ad made by a course student. Watch it and nine others on the [Student Results](/results/) page.
 :::
 
-**A new result from Batch 2:** according to the [AI Architect Course page](/brochure/architects/), Shafeeq, an interior designer, posted one AI talking-head video as an Instagram story. Someone at HiLite saw it, and he got a residence project. The video was made on Google Flow at no cost.
+**A new result from Batch 2:** according to the [AI Architect Accelerator Program page](/brochure/architects/), Shafeeq, an interior designer, posted one AI talking-head video as an Instagram story. Someone at HiLite saw it, and he got a residence project. The video was made on Google Flow at no cost.
 
 The students are not only video people. Batch 2 included creators, editors, a designer and an interior designer. That is the point of Raise AI: you keep your profession and add AI to it.
 
@@ -126,7 +126,7 @@ It is a good fit if you are a working professional who wants to use AI in your o
 Two ways to start:
 
 - **The 2-hour live AI workshop.** A beginner class where you make your first AI video with free tools. It is the low-risk way to see how Raise AI teaches. See the [live AI workshop](/webinar/).
-- **The architects cohort.** For architects, interior designers and civil engineers. See [AI for architects and interior designers](/architects/), or read [how to choose an AI course for architects](/blog/ai-course-for-architects-kerala/).
+- **The AI Architect Accelerator Program.** For architects, interior designers and civil engineers. See [AI Architect Accelerator Program](/architects/), or read [how to choose an AI course for architects](/blog/ai-course-for-architects-kerala/).
 
 To see the kind of thing you will make, start with our free guide on [how to make an AI video ad](/blog/how-to-make-an-ai-video-ad-for-free/).
 
@@ -151,6 +151,6 @@ Yes. Every class is live on Google Meet, so you can join from anywhere, and you 
 - [Raise AI student results](/results/) - AI ads made by course students, by category.
 - [Raise AI students](/students/) - named students from batch 1 and batch 2 with their quotes.
 - [Raise AI testimonials](/testimonials/) - voice-note reviews from course students and webinar attendees.
-- [AI Architect Course](/brochure/architects/) - the interior designer's HiLite project result.
+- [AI Architect Accelerator Program](/brochure/architects/) - the interior designer's HiLite project result.
 - [Raise AI refund policy](/refund/) - refund terms for courses and classes.
 :::

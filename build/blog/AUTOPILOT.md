@@ -12,7 +12,7 @@ construction professional asks how to use AI in their work.
 - **Reader:** architects, interior designers, civil and site engineers, builders.
   Mostly Kerala and India. Many already use ChatGPT and Gemini Pro and search for
   ready-made prompts.
-- **Business goal:** bring these readers to the architects cohort (`/webinar/aec/`)
+- **Business goal:** bring these readers to the AI Architect Accelerator Program (`/webinar/aec/`; course name is "AI Architect Accelerator Program", never "AI Architect Course" or "architects cohort")
   and the live AI workshop (`/webinar/`).
 - **Voice:** Hadhi Muhammed P., an AI video creator who teaches working professionals.
   Simple words, real work, honest about limits.

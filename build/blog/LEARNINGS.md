@@ -16,7 +16,7 @@ Last scan: 30 Nov 2026 (origin/main at 4a59aad).
      and Erasio with no paid subscriptions. Price shown on the page varies (offer
      countdown), so never quote it. **Blog CTA for AEC and news posts points here
      (since 30 Nov).**
-  2. `/brochure/architects/`: the 10-day AI Architect Course, founding batch from
+  2. `/brochure/architects/`: the 10-day AI Architect Accelerator Program, founding batch from
      29 Nov 2026, ₹1,000 to hold a seat. Modules: pitch the dream (plot photo),
      plan to 3D walkthrough, image to video in Flow / Kling / Seedance with a
      co-director bot, snap and control, studio marketing. Lists Shafeeq's HiLite

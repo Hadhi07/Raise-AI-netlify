@@ -81,7 +81,7 @@ Self-learning works for people who practise every week. A live course mainly buy
 
 Raise AI is an AI upskilling institute based at KINFRA Advanced Technology Park, Kozhikode, Kerala. It teaches working professionals to use AI in their own job, in live online classes.
 
-For architects, interior designers and civil engineers, Raise AI runs a 10-day course. According to the [AI Architect Course page](/brochure/architects/), whose founding batch started on 29 November 2026, it has five modules:
+For architects, interior designers and civil engineers, Raise AI runs a 10-day course. According to the [AI Architect Accelerator Program page](/brochure/architects/), whose founding batch started on 29 November 2026, it has five modules:
 
 - **Module 1, pitch the dream:** take a photo of the client's empty plot and show their finished home standing on it, with one look across every angle.
 - **Module 2, plan to 3D:** turn a floor plan, a hand sketch or a described idea into a 3D house the client walks through from a link, with editable files for SketchUp, Revit or AutoCAD.
@@ -107,7 +107,7 @@ The best AI course for an architect is one that is live, built for design practi
 ### Do architects need coding to learn AI?
 No. Everything in this guide is done by typing plain instructions into tools such as ChatGPT, Gemini and Google Flow. If you can write a clear brief for a junior, you can prompt an AI.
 
-### Is the Raise AI architects cohort online or offline?
+### Is the AI Architect Accelerator Program online or offline?
 It is online, so you can join from anywhere in Kerala, the rest of India or the Gulf. The [architects page](/architects/) has a free recorded session, the five modules and the current batch details.
 
 ### How long does it take to learn AI for architecture?
