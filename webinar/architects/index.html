@@ -221,6 +221,18 @@
       padding: 7px 13px;
     }
 
+    .w-host span.w-rec-chip {
+      background: #000;
+      border-color: #000;
+      color: var(--volt-lime);
+      font-weight: 700;
+      box-shadow: 0 8px 20px -8px rgba(21, 84, 255, .45), 0 0 0 2px rgba(209, 254, 23, .85);
+    }
+
+    .w-host span.w-rec-chip svg {
+      color: var(--volt-lime);
+    }
+
     .w-host svg {
       width: 15px;
       height: 15px;
@@ -288,6 +300,35 @@
     .w-when span {
       font-size: 13.5px;
       color: #17191C;
+    }
+
+    .w-when-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 8px;
+      margin-top: 2px;
+    }
+
+    .w-when span.w-rec-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #000;
+      color: var(--volt-lime);
+      font: 700 12px/1 var(--display);
+      letter-spacing: .01em;
+      padding: 5px 10px;
+      border-radius: 99px;
+      box-shadow: 0 4px 12px -4px rgba(0, 0, 0, .45);
+    }
+
+    .w-when span.w-rec-pill::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--volt-lime);
     }
 
     .w-price {
@@ -1773,8 +1814,9 @@
           </h1>
 
           <div class="w-host">
+            <span class="w-rec-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="3" /><path d="M16 10l5-3v10l-5-3z" /></svg>Recording available</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg>No subscription needed</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4" /><path d="M4 20c.8-4 4-6 8-6s7.2 2 8 6" /></svg>Hosted by Hadhi Muhammed P.</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg>Gemini Pro is optional</span>
           </div>
 
           <div class="w-hv" id="heroVoices" role="region" aria-roledescription="carousel" aria-label="Voice notes from attendees">
@@ -1811,7 +1853,10 @@
         </div>
 
         <div class="w-ticket" id="register">
-          <p class="w-when"><b><span class="js-sun-day">Sunday, 6 Dec</span> &middot; 9:00–10:30 PM IST</b><span>Live on Google Meet &middot; <strong>Recording available</strong></span></p>
+          <div class="w-when">
+            <b><span class="js-sun-day">Sunday, 6 Dec</span> &middot; 9:00–10:30 PM IST</b>
+            <span class="w-when-row"><span>Live on Google Meet</span><span class="w-rec-pill">Recording available</span></span>
+          </div>
           <div class="w-price">
             <div>
               <span class="w-lbl js-price-label">Standard admission</span>
@@ -1922,7 +1967,7 @@
           <article class="w-val hl">
             <span class="kick">No subscription needed</span>
             <h3>Make AI videos at ₹0 tool cost</h3>
-            <p>Attend and build your own AI video without buying any paid software. Google Flow gives 50 free daily credits, and Gemini Pro is completely optional.</p>
+            <p>Attend and build your own AI video without buying any paid software. Google Flow gives 50 free daily credits — no subscription needed.</p>
             <div class="v">Subscription needed <b>None (₹0)</b></div>
           </article>
           <article class="w-val">
@@ -1961,19 +2006,19 @@
           <span class="tag">Total cost of AI tools taught</span>
           <span class="w-zero" aria-hidden="true">₹0</span>
           <h2 class="sr-only">Total cost of AI tools taught: ₹0</h2>
-          <p class="lead">You can attend without any subscription and still make videos. No credit card needed — Gemini Pro is completely optional.</p>
+          <p class="lead">You can attend without any subscription and still make videos. No credit card needed — everything runs free.</p>
         </div>
         <div>
           <ul class="w-tools">
             <li><span class="lg lg-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M10 9.5v5l4.5-2.5z" fill="#D1FE17" stroke="#D1FE17" /></svg></span><b>Google Flow (Free Plan)</b><span>50 free credits every day (Omni 1.1, up to 15s clips) on laptop or phone app</span><em>₹0</em></li>
             <li><span class="lg lg-lime" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4.2-3 7.5-8 8-5-.5-8-3.8-8-8V7l8-4z" /><path d="M9 12l2 2 4-4" /></svg></span><b>Erasio</b><span>Removes watermarks cleanly, fixes tracking, and downloads client-ready MP4s</span><em>₹0</em></li>
             <li><span class="lg lg-dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D1FE17" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 4l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z" /><path d="M9 21V13h6v8" /></svg></span><b>Your Phone Camera / Room Clip</b><span>Shoot any steady under-15s room or empty-site clip directly on your phone</span><em>₹0</em></li>
-            <li><span class="lg lg-sig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z" /></svg></span><b>Google Gemini / ChatGPT (Free)</b><span>Free prompt helpers for material &amp; camera wording (Gemini Pro is optional)</span><em>₹0</em></li>
+            <li><span class="lg lg-sig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z" /></svg></span><b>Google Gemini / ChatGPT (Free)</b><span>Free prompt helpers for material &amp; camera wording (no subscription needed)</span><em>₹0</em></li>
             <li class="tot"><b>Total tool stack cost</b><em>₹0</em></li>
           </ul>
           <div style="margin-top:20px;padding:16px 20px;background:rgba(8,184,245,0.08);border:1px solid rgba(8,184,245,0.25);border-radius:16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
             <span style="background:#08B8F5;color:#000;font-weight:800;font-size:12px;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.04em">No Subscription Needed</span>
-            <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.5">Everything in the live webinar runs on <strong>free accounts</strong>. If you already use or want <strong>Google Gemini Pro</strong> later, it is completely optional.</p>
+            <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.5">Everything in the live webinar runs on <strong>free accounts</strong> — <strong>no subscription needed</strong>.</p>
           </div>
         </div>
       </div>
@@ -2036,8 +2081,8 @@
             <p>The session is live on <strong class="js-sun-full">Sunday, 6 Dec 2026</strong> at <strong>9:00 PM – 10:30 PM IST</strong> on Google Meet. <strong>Recording is available</strong> — every registered attendee gets the full session recording to rewatch anytime.</p>
           </details>
           <details>
-            <summary>Do I need any paid AI subscription or Gemini Pro to attend?</summary>
-            <p>No. You can attend without any subscription and still make complete AI videos. Google Flow gives 50 free credits every day (Omni 1.1), and Erasio handles clean exports for free. <strong>Google Gemini Pro is completely optional.</strong></p>
+            <summary>Do I need any paid AI subscription to attend?</summary>
+            <p><strong>No subscription needed.</strong> You can attend without any paid plan and still make complete AI videos — Google Flow gives 50 free credits every day (Omni 1.1), and Erasio handles clean exports for free.</p>
           </details>
           <details>
             <summary>Do I need a high-end PC or render farm?</summary>
