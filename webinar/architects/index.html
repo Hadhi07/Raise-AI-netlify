@@ -667,150 +667,10 @@
       color: var(--d-ink-soft);
     }
 
-    /* Transparent Upskill + Full Course Section (dark band) */
-    .w-split {
-      display: grid;
-      gap: 14px;
-      margin-top: 32px;
-    }
-
-    .w-box-webinar,
-    .w-box-course {
-      border-radius: 24px;
-      padding: 24px 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .w-box-webinar {
-      background: var(--volt-lime);
-      color: #000;
-    }
-
-    .w-box-course {
-      background: #17191C;
-      border: 1px solid var(--d-divider);
-      color: #fff;
-    }
-
-    .w-box-kick {
-      display: inline-block;
-      align-self: flex-start;
-      font: 700 11px/1 var(--body);
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      padding: 6px 11px;
-      border-radius: 99px;
-    }
-
-    .w-box-webinar .w-box-kick {
-      background: #000;
-      color: var(--volt-lime);
-    }
-
-    .w-box-course .w-box-kick {
-      background: rgba(209, 254, 23, .14);
-      color: var(--volt-lime);
-      border: 1px solid rgba(209, 254, 23, .35);
-    }
-
-    .w-box-webinar ul,
-    .w-box-course ul {
-      list-style: none;
-      padding: 0;
-      display: grid;
-      gap: 9px;
-      font-size: 15px;
-      line-height: 1.45;
-    }
-
-    .w-box-webinar li,
-    .w-box-course li {
-      display: flex;
-      gap: 9px;
-      align-items: flex-start;
-    }
-
-    .w-box-webinar li svg,
-    .w-box-course li svg {
-      width: 18px;
-      height: 18px;
-      flex: none;
-      margin-top: 2px;
-    }
-
-    .w-box-course li {
-      color: var(--d-ink-soft);
-    }
-
-    .w-mods {
-      display: grid;
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .w-mod {
-      background: #17191C;
-      border: 1px solid var(--d-divider);
-      border-radius: 20px;
-      padding: 20px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .w-mod-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .w-mod-num {
-      font: 600 11.5px/1 var(--pill);
-      letter-spacing: .06em;
-      color: var(--volt-lime);
-      text-transform: uppercase;
-    }
-
-    .w-mod-tag {
-      font: 600 11px/1 var(--body);
-      color: var(--d-ink-muted);
-      border: 1px solid var(--d-divider);
-      border-radius: 99px;
-      padding: 4px 9px;
-    }
-
-    .w-mod h3 {
-      font-size: 18px;
-      color: #fff;
-    }
-
-    .w-mod p {
-      font-size: 14.5px;
-      line-height: 1.5;
-      color: var(--d-ink-soft);
-    }
-
-    .w-course-meta {
-      margin-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .w-course-meta span {
-      font: 600 13px/1.3 var(--body);
-      color: var(--d-ink-soft);
-      background: #17191C;
-      border: 1px solid var(--d-divider);
-      border-radius: 99px;
-      padding: 9px 14px;
-    }
-
-    .w-course-meta b {
-      color: var(--volt-lime);
+    /* Avatar waveform/mic icon for voice notes */
+    .w-a .av svg.av-mic {
+      width: 20px;
+      height: 20px;
     }
 
     .w-cta {
@@ -1189,16 +1049,6 @@
     }
 
     /* Desktop breakpoints */
-    @media (min-width: 680px) {
-      .w-split {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .w-mods {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
     @media (min-width: 860px) {
       .bar {
         display: none !important;
@@ -1240,10 +1090,6 @@
 
       .ws .art {
         height: 170px;
-      }
-
-      .w-mods {
-        grid-template-columns: repeat(3, 1fr);
       }
 
       .w-vals {
@@ -1934,12 +1780,11 @@
           <div class="w-hv" id="heroVoices" role="region" aria-roledescription="carousel" aria-label="Voice notes from attendees">
             <div class="hv-top">
               <span class="hv-live">Hear real attendees</span>
-              <span class="hv-n" aria-live="polite"><b>1</b>/2</span>
               <button class="hv-next" type="button" aria-label="Next voice note"><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
             </div>
             <div class="hv-track">
-              <div class="w-a lt hv-card is-on" data-audio-src="/assets/audio/yt_arch_1.mp3" role="group" aria-roledescription="slide" aria-label="1 of 2">
-                <span class="av av-g num" aria-hidden="true">01<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+              <div class="w-a lt hv-card is-on" data-audio-src="/assets/audio/yt_arch_1.mp3" role="group" aria-roledescription="slide" aria-label="Attendee voice note">
+                <span class="av av-g" aria-hidden="true"><svg class="av-mic" viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></span>
                 <div class="meta">
                   <p class="who">Live Class Attendee<small>Built a Flow clip during the session</small></p>
                   <div class="rail">
@@ -1949,8 +1794,8 @@
                 </div>
                 <button class="pb" type="button" aria-label="Play voice note from Live Class Attendee (0:10)"><svg class="iy" viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z" fill="#000" /></svg><svg class="ip" viewBox="0 0 12 14"><path d="M1 0h3.5v14H1zM7.5 0H11v14H7.5z" fill="#000" /></svg></button>
               </div>
-              <div class="w-a lt hv-card" data-audio-src="/assets/audio/yt_arch_2.mp3" role="group" aria-roledescription="slide" aria-label="2 of 2" inert aria-hidden="true">
-                <span class="av av-b num" aria-hidden="true">02<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+              <div class="w-a lt hv-card" data-audio-src="/assets/audio/yt_arch_2.mp3" role="group" aria-roledescription="slide" aria-label="Attendee voice note" inert aria-hidden="true">
+                <span class="av av-b" aria-hidden="true"><svg class="av-mic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></span>
                 <div class="meta">
                   <p class="who">Session Attendee<small>First AI session &middot; start-to-end walkthrough</small></p>
                   <div class="rail">
@@ -2061,82 +1906,6 @@
       </div>
     </section>
 
-    <!-- 3. FULL TRANSPARENCY: WEBINAR VS WHAT'S IN THE FULL COURSE -->
-    <section class="sec sec-dark" id="course">
-      <div class="wrap">
-        <span class="tag">Full transparency</span>
-        <h2 class="w-h2">What's in this webinar vs <span class="key">the full course.</span></h2>
-        <p class="lead">To be 100% upfront: this ₹99 webinar is an upskilling session leading into our 10-day AI Architect Accelerator Program. Tonight we deliver real value by teaching the Snap Method — and here is everything covered if you later choose to join the full course.</p>
-
-        <div class="w-split">
-          <div class="w-box-webinar">
-            <span class="w-box-kick">Tonight &middot; ₹99 Webinar</span>
-            <h3>The Snap Method (Live + Recording)</h3>
-            <ul>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>Google Flow setup &amp; 50/day free credit strategy (Omni 1.1)</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>Exact-second Snap &amp; Timeline material switching</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>Prompt formula for real room &amp; empty-site clips</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>Clean watermark-free MP4 export via Erasio</span></li>
-            </ul>
-          </div>
-
-          <div class="w-box-course">
-            <span class="w-box-kick">Optional Next Step &middot; 10-Day Course</span>
-            <h3>AI Architect Accelerator Program</h3>
-            <ul>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#D1FE17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>5 practical modules from empty plot pitches to studio marketing</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#D1FE17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>Multi-engine workflows (Flow, Kling &amp; Seedance) + Co-director bot</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#D1FE17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>Alternate-day 9 PM live Q&amp;A reviews &amp; 48h real assignments</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="#D1FE17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7" /></svg><span>1-month Google AI Pro (paid by Raise AI), lifetime recordings &amp; community</span></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="w-mods">
-          <article class="w-mod">
-            <div class="w-mod-top"><span class="w-mod-num">Module 01</span><span class="w-mod-tag">Full Course</span></div>
-            <h3>Pitch the Dream</h3>
-            <p>Take a photo of a client's empty plot and show their finished home standing on it in minutes, keeping one look across every angle.</p>
-          </article>
-          <article class="w-mod">
-            <div class="w-mod-top"><span class="w-mod-num">Module 02</span><span class="w-mod-tag">Full Course</span></div>
-            <h3>Pitch with Video</h3>
-            <p>Turn screenshots from your SketchUp model into a realistic AI walkthrough in under 10 minutes as a fast client service.</p>
-          </article>
-          <article class="w-mod">
-            <div class="w-mod-top"><span class="w-mod-num">Module 03</span><span class="w-mod-tag">Full Course</span></div>
-            <h3>Use Any Engine</h3>
-            <p>Use Flow, Kling, and Seedance together with our Malayalam/English Co-director bot that asks what you need and writes the engine prompt.</p>
-          </article>
-          <article class="w-mod">
-            <div class="w-mod-top"><span class="w-mod-num">Module 04</span><span class="w-mod-tag">Full Course</span></div>
-            <h3>Control Every Change</h3>
-            <p>Put your own designed interior — the exact tile, glass, or ceiling you chose — into a real empty room photo or video.</p>
-          </article>
-          <article class="w-mod">
-            <div class="w-mod-top"><span class="w-mod-num">Module 05</span><span class="w-mod-tag">Full Course</span></div>
-            <h3>Market Your Studio</h3>
-            <p>Turn finished projects into Malayalam talking-head ads and real-estate style narrated house films that bring clients to you.</p>
-          </article>
-        </div>
-
-        <div class="w-course-meta">
-          <span><b>10-Day Cohort:</b> ~2h recorded classes</span>
-          <span><b>Assignments:</b> 48h real project submission</span>
-          <span><b>Live Q&amp;A:</b> Google Meet 9 PM (alternate days)</span>
-          <span><b>Course Perks:</b> Google AI Pro (1 month, paid by Raise AI) + Lifetime access</span>
-        </div>
-
-        <div class="w-cta">
-          <a class="btn js-cta" href="/webinar/payment/">
-            <span class="js-btn-text" data-flash="Learn the Snap Method for ₹99">Learn the Snap Method for ₹199</span>
-            <i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i>
-          </a>
-          <span class="note"><span class="js-sun-day">Sunday, 6 Dec</span> &middot; 9:00 - 10:30 PM IST &middot; Live &amp; Recording available</span>
-        </div>
-      </div>
-    </section>
-
     <!-- 4. WHAT YOU GET -->
     <section class="sec sec-soft" id="curriculum">
       <div class="wrap">
@@ -2218,7 +1987,7 @@
         <p class="lead">Real WhatsApp voice notes from participants right after trying the session live. Tap play to listen.</p>
         <div class="w-aud">
           <div class="w-a" data-audio-src="/assets/audio/yt_arch_1.mp3">
-            <span class="av av-g" aria-hidden="true">01<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+            <span class="av av-g" aria-hidden="true"><svg class="av-mic" viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></span>
             <div class="meta">
               <p class="who">Live Class Attendee<small>Built a Flow clip during the session</small></p>
               <div class="rail">
@@ -2232,7 +2001,7 @@
             </button>
           </div>
           <div class="w-a" data-audio-src="/assets/audio/yt_arch_2.mp3">
-            <span class="av av-b" aria-hidden="true">02<i><svg viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></i></span>
+            <span class="av av-b" aria-hidden="true"><svg class="av-mic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg></span>
             <div class="meta">
               <p class="who">Session Attendee<small>First AI session &middot; start-to-end walkthrough</small></p>
               <div class="rail">
@@ -2267,10 +2036,6 @@
             <p>The session is live on <strong class="js-sun-full">Sunday, 6 Dec 2026</strong> at <strong>9:00 PM – 10:30 PM IST</strong> on Google Meet. <strong>Recording is available</strong> — every registered attendee gets the full session recording to rewatch anytime.</p>
           </details>
           <details>
-            <summary>Why is this ₹99, and do I have to join the full course?</summary>
-            <p>We want to be completely transparent: this webinar is an upskilling introduction to our 10-day AI Architect Accelerator Program, and we will share how the full course works at the end. There is zero obligation to join — you get real standalone value from learning the <strong>Snap Method</strong> live in this session.</p>
-          </details>
-          <details>
             <summary>Do I need any paid AI subscription or Gemini Pro to attend?</summary>
             <p>No. You can attend without any subscription and still make complete AI videos. Google Flow gives 50 free credits every day (Omni 1.1), and Erasio handles clean exports for free. <strong>Google Gemini Pro is completely optional.</strong></p>
           </details>
@@ -2280,7 +2045,7 @@
           </details>
           <details>
             <summary>Will AI distort my space or look fake?</summary>
-            <p>No. You start directly from your own real phone clip of the room or site and prompt only the specific material or area you want changed at that exact second, keeping the structure grounded. (SketchUp model walkthroughs are covered in Module 02 of the full 10-day course.)</p>
+            <p>No. You start directly from your own real phone clip of the room or site and prompt only the specific material or area you want changed at that exact second, keeping the structure grounded.</p>
           </details>
           <details>
             <summary>Is the class in Malayalam or English?</summary>
@@ -2607,10 +2372,12 @@
         front.classList.add('flash');
         clearTimeout(flashT);
         flashT = setTimeout(function () { front.classList.remove('flash'); }, 1300);
-        num.textContent = idx + 1;
-        num.classList.remove('tick');
-        void num.offsetWidth;
-        num.classList.add('tick');
+        if (num) {
+          num.textContent = idx + 1;
+          num.classList.remove('tick');
+          void num.offsetWidth;
+          num.classList.add('tick');
+        }
         elapsed = 0;
         bar.style.width = '0%';
       }
