@@ -1214,15 +1214,26 @@
     }
 
     .live-3d-cta {
+      position: relative;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 10px 14px;
+      padding: 11px 14px;
       background: var(--blue);
       color: var(--white);
       font-weight: 800;
       font-size: 13px;
+    }
+
+    .live-3d-cta .ic-wrap {
+      position: relative;
+      width: 30px;
+      height: 30px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
 
     .live-3d-cta .ic {
@@ -1234,8 +1245,62 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
       font-size: 14px;
+      animation: live3dBtnPress 2.4s ease-in-out infinite;
+    }
+
+    .tap-ripple {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid var(--lime);
+      pointer-events: none;
+      opacity: 0;
+      animation: live3dRipple 2.4s ease-out infinite;
+    }
+
+    .tap-hand {
+      position: absolute;
+      right: -6px;
+      bottom: -8px;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      z-index: 3;
+      filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.55));
+      transform-origin: 30% 15%;
+      animation: live3dHandTap 2.4s ease-in-out infinite;
+    }
+
+    @keyframes live3dHandTap {
+      0%, 15% { transform: translate(10px, 10px) scale(1); opacity: 0.85; }
+      35% { transform: translate(0, 0) scale(1); opacity: 1; }
+      46% { transform: translate(-1px, -1px) scale(0.84); opacity: 1; }
+      58% { transform: translate(0, 0) scale(1); opacity: 1; }
+      82%, 100% { transform: translate(10px, 10px) scale(1); opacity: 0.75; }
+    }
+
+    @keyframes live3dBtnPress {
+      0%, 40%, 70%, 100% { transform: scale(1); }
+      48% { transform: scale(0.85); }
+      58% { transform: scale(1.08); }
+    }
+
+    @keyframes live3dRipple {
+      0%, 44% { transform: scale(0.85); opacity: 0; }
+      48% { transform: scale(0.95); opacity: 0.95; }
+      80%, 100% { transform: scale(1.85); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .live-3d-cta .ic,
+      .tap-ripple,
+      .tap-hand {
+        animation: none;
+      }
+      .tap-hand {
+        transform: translate(0, 0);
+      }
     }
 
     .ship {
@@ -1468,7 +1533,7 @@
     .mini {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 10px;
+      gap: 12px;
     }
 
     @media (min-width: 600px) {
@@ -1478,12 +1543,13 @@
     }
 
     .mini div {
-      background: var(--char);
-      border-radius: 20px;
-      padding: 16px;
+      background: var(--blue);
+      border: 1.5px solid #4E7FFF;
+      border-radius: 22px;
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 6px;
     }
 
     .mini b {
@@ -1493,9 +1559,24 @@
     }
 
     .mini span {
-      font-size: 13px;
+      font-size: 14.5px;
+      font-weight: 500;
       line-height: 1.45;
-      color: var(--on-dark);
+      color: var(--white);
+    }
+
+    .mini div:nth-child(2) {
+      background: var(--lime);
+      border-color: var(--lime);
+    }
+
+    .mini div:nth-child(2) b {
+      color: var(--black);
+    }
+
+    .mini div:nth-child(2) span {
+      color: #111317;
+      font-weight: 600;
     }
 
     .cond-dark {
@@ -2371,7 +2452,13 @@
                   </div>
                   <div class="live-3d-cta">
                     <span>Click to Try Live 3D Walkthrough</span>
-                    <span class="ic" aria-hidden="true">↗</span>
+                    <span class="ic-wrap" aria-hidden="true">
+                      <span class="tap-ripple"></span>
+                      <span class="ic">↗</span>
+                      <svg class="tap-hand" viewBox="0 0 24 24" fill="none">
+                        <path d="M9.5 3.5v8.2l-2.1-1.9a1.4 1.4 0 0 0-2 .1 1.4 1.4 0 0 0-.1 1.9l4.8 5.7c.6.7 1.5 1.1 2.4 1.1h4.2c1.7 0 3.1-1.3 3.3-3l.5-4.3a2.1 2.1 0 0 0-1.8-2.3l-4.2-.6V3.5a1.5 1.5 0 0 0-3 0c0-.1-2 0-2 0z" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+                      </svg>
+                    </span>
                   </div>
                 </a>
               </div>
