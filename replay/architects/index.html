@@ -16,7 +16,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>AI Architect Accelerator Program &amp; Webinar Replay | Raise AI</title>
   <meta name="description"
-    content="Watch the Snap With AI webinar replay and explore the 10-day AI Architect Accelerator Program for architects and interior designers.">
+    content="Watch the Snap With AI webinar replay and explore the 10-day AI Architect Accelerator Program starting Tuesday, 8 Dec 2026.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://raiseai.in/replay/architects/">
   <link rel="icon" type="image/webp" href="/assets/images/logo/logo-dark.webp?v=3">
@@ -26,7 +26,7 @@
   <meta property="og:url" content="https://raiseai.in/replay/architects/">
   <meta property="og:title" content="AI Architect Accelerator Program &amp; Webinar Replay · Raise AI">
   <meta property="og:description"
-    content="A 10-day course for architects and interior designers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.">
+    content="A 10-day course for architects and interior designers starting Tuesday, 8 Dec 2026. Lock your founding seat with ₹499 advance.">
   <meta property="og:image" content="https://raiseai.in/assets/images/brochure-architects/og-architects-brochure.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Unbounded:wght@600;700;800&display=swap">
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -56,7 +56,6 @@
   <noscript><img height="1" width="1" style="display:none"
       src="https://www.facebook.com/tr?id=2035781653725728&ev=PageView&noscript=1" /></noscript>
   <!-- End Meta Pixel Code -->
-
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
     (function (c, l, a, r, i, t, y) {
@@ -67,30 +66,32 @@
   </script>
 
   <style>
+    /* Stacked high-contrast band layout modeled on raiseai.in/brochure/ */
     :root {
-      --ink: #15171B;
-      --body: #474C55;
-      --muted: #6B7079;
-      --paper: #FBFCFE;
-      --line: #E3E7EE;
-      --grid: #E6EAF2;
       --blue: #1554FF;
-      --deep: #1237D6;
+      --blue-hi: #08B8F5;
+      --blue-lo: #1237D6;
       --lime: #D1FE17;
-      --soft-blue: #EEF3FF;
+      --black: #000000;
+      --char: #17191C;
+      --char2: #2A2D33;
       --white: #FFFFFF;
-
-      --font-head: 'Unbounded', Verdana, sans-serif;
-      --font-body: 'Inter', Arial, sans-serif;
-
-      --radius-card: 24px;
-      --radius-pill: 999px;
-      --shadow-card: 0 12px 32px rgba(21, 84, 255, 0.06);
-      --shadow-panel: 0 24px 60px rgba(21, 84, 255, 0.22);
+      --soft: #F7F8FA;
+      --line: #E4E6EB;
+      --ink: #17191C;
+      --ink-soft: #3A3E45;
+      --ink-muted: #6B7079;
+      --on-dark: #C5CAD3;
+      --on-dark-muted: #9AA0AA;
+      --on-blue-muted: #D6E0FF;
+      --grad: linear-gradient(180deg, var(--blue-hi), var(--blue), var(--blue-lo));
+      --grad-volt: linear-gradient(180deg, #FFFFFF, #E8FF7A, var(--lime));
+      --display: "Unbounded", system-ui, sans-serif;
+      --body: "Inter", system-ui, -apple-system, sans-serif;
       color-scheme: light;
     }
 
-    *, *::before, *::after {
+    * {
       box-sizing: border-box;
     }
 
@@ -100,72 +101,51 @@
 
     body {
       margin: 0;
-      font-family: var(--font-body);
-      font-size: 17px;
-      line-height: 1.5;
+      background: var(--white);
       color: var(--ink);
-      background-color: var(--paper);
-      background-image:
-        linear-gradient(var(--grid) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-      background-size: 24px 24px;
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.55;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
     h1, h2, h3, h4 {
-      font-family: var(--font-head);
+      font-family: var(--display);
       font-weight: 700;
-      line-height: 1.12;
       margin: 0;
-      color: var(--ink);
       text-wrap: balance;
     }
 
     p {
       margin: 0;
-      color: var(--body);
     }
 
-    img {
+    img, svg, iframe {
       display: block;
       max-width: 100%;
-      height: auto;
     }
 
     :focus-visible {
-      outline: 3px solid var(--blue);
+      outline: 3px solid var(--lime);
       outline-offset: 3px;
     }
 
-    .kw {
-      color: var(--blue);
-    }
-
-    .eyebrow {
-      font-family: var(--font-body);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--blue);
-    }
-
-    /* Top bar */
+    /* Slim sticky top bar */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(251, 252, 254, 0.9);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1.5px solid var(--line);
+      background: rgba(18, 55, 214, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     }
 
     .topbar-in {
-      max-width: 1120px;
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 12px 20px;
+      padding: 10px max(20px, env(safe-area-inset-left, 0px));
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -175,629 +155,448 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
       text-decoration: none;
-      color: var(--ink);
-      font-family: var(--font-head);
+      color: var(--white);
+      font-family: var(--display);
       font-weight: 700;
       font-size: 15px;
-      white-space: nowrap;
-      flex-shrink: 0;
     }
 
     .brand img {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      object-fit: contain;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
     }
 
     .top-cta {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: var(--radius-pill);
-      background: var(--blue);
-      color: var(--white);
-      font-size: 14px;
-      font-weight: 700;
+      justify-content: center;
+      min-height: 40px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: var(--lime);
+      color: var(--black);
+      font-weight: 800;
+      font-size: 13px;
       text-decoration: none;
       white-space: nowrap;
-      flex-shrink: 0;
-      transition: background 180ms ease;
-    }
-
-    @media (max-width: 420px) {
-      .topbar-in {
-        padding: 10px 14px;
-        gap: 8px;
-      }
-      .brand {
-        font-size: 14px;
-        gap: 7px;
-      }
-      .top-cta {
-        padding: 8px 13px;
-        font-size: 12.5px;
-      }
+      transition: transform 180ms ease, background 180ms ease;
     }
 
     .top-cta:hover {
-      background: var(--deep);
+      background: #deff4f;
+      transform: translateY(-1px);
     }
 
-    /* Layout bands */
-    .sec {
-      padding: 56px 0;
-    }
-
-    .sec-hero {
-      padding: 40px 0 56px;
+    /* Core band spacing */
+    .band {
+      padding-block: 64px;
+      width: 100%;
     }
 
     .wrap {
-      max-width: 1120px;
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding-left: max(20px, env(safe-area-inset-left, 0px));
+      padding-right: max(20px, env(safe-area-inset-right, 0px));
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      gap: 20px;
     }
 
     .narrow {
-      max-width: 820px;
-    }
-
-    .sec-head {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
       max-width: 780px;
     }
 
-    h1 {
-      font-size: clamp(32px, 6.2vw, 54px);
-      line-height: 1.1;
+    .label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
     }
 
-    h2 {
-      font-size: clamp(26px, 4.8vw, 42px);
-      line-height: 1.14;
+    .dark .label {
+      color: var(--on-dark-muted);
     }
 
-    h3 {
-      font-size: clamp(19px, 2.6vw, 23px);
-      line-height: 1.24;
+    .h2 {
+      font-size: clamp(28px, 6.8vw, 52px);
+      line-height: 1.12;
+    }
+
+    .g-blue {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .g-volt {
+      background: var(--grad-volt);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .dark {
+      background: var(--black);
+      color: var(--white);
     }
 
     .lead {
-      font-size: 18px;
-      line-height: 1.5;
-      color: var(--body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink-soft);
       max-width: 62ch;
     }
 
-    .small-note {
-      font-size: 14px;
-      line-height: 1.5;
-      color: var(--muted);
+    .dark .lead {
+      color: var(--on-dark);
     }
 
-    /* Placeholder tag for items in [square brackets] */
-    .tbd {
-      display: inline-block;
-      background: #FFFBE6;
-      border: 1.5px dashed #D4B43A;
-      color: #5A4A0A;
-      font-family: var(--font-body);
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1.35;
-      padding: 2px 8px;
-      border-radius: 8px;
-      vertical-align: baseline;
-    }
-
-    /* Buttons & Pills */
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-    }
-
+    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
       min-height: 58px;
-      padding: 6px 8px 6px 24px;
-      border-radius: var(--radius-pill);
+      padding: 6px 10px 6px 24px;
+      border-radius: 46px;
       background: var(--blue);
       color: var(--white);
-      font-family: var(--font-body);
+      font-family: var(--body);
       font-weight: 700;
       font-size: 16px;
       text-decoration: none;
+      max-width: 420px;
+      width: 100%;
       border: 0;
       cursor: pointer;
-      box-shadow: 0 12px 28px rgba(21, 84, 255, 0.22);
       transition: background 180ms ease, transform 180ms ease;
     }
 
-    .btn:hover {
-      background: var(--deep);
-      transform: translateY(-1px);
-    }
-
     .btn .arr {
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       background: var(--lime);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+    }
+
+    .btn:hover {
+      background: var(--blue-lo);
+      transform: translateY(-1px);
+    }
+
+    .btn.on-blue {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .btn.on-blue:hover {
+      background: var(--char);
     }
 
     .btn-wa {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 10px;
       min-height: 54px;
       padding: 0 22px;
-      border-radius: var(--radius-pill);
-      background: var(--white);
-      color: var(--ink);
-      border: 2px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      color: var(--white);
       font-weight: 700;
       font-size: 15px;
       text-decoration: none;
-      box-shadow: var(--shadow-card);
-      transition: border-color 180ms ease, background 180ms ease;
+      transition: background 180ms ease;
     }
 
     .btn-wa:hover {
-      border-color: var(--blue);
-      background: var(--soft-blue);
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .hero-actions .btn {
+      width: auto;
+      min-width: 260px;
+    }
+
+    /* BAND 1: BLUE HERO */
+    .hero {
+      background: var(--blue);
+      color: var(--white);
+      padding-block: 56px 68px;
+      overflow: hidden;
+    }
+
+    .hero .wrap {
+      align-items: center;
+      text-align: center;
+      max-width: 820px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--black);
+      color: var(--lime);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .badge i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 4px rgba(209, 254, 23, 0.25);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 7.6vw, 62px);
+      line-height: 1.1;
+    }
+
+    .hero .hl {
+      color: var(--lime);
+    }
+
+    .hero .ul {
+      text-decoration: underline;
+      text-decoration-color: var(--lime);
+      text-decoration-thickness: 5px;
+      text-underline-offset: 7px;
     }
 
     .pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      align-self: flex-start;
-      background: var(--lime);
-      color: var(--ink);
-      font-weight: 700;
+      gap: 10px;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 7px 7px 7px 18px;
+      min-height: 52px;
+    }
+
+    .pill .pre {
       font-size: 14px;
-      border-radius: var(--radius-pill);
-      padding: 8px 16px;
+      font-weight: 600;
+      color: var(--ink-muted);
     }
 
-    .pill i {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--blue);
-      flex-shrink: 0;
+    .pill-role {
+      background: var(--black);
+      color: var(--white);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 15px;
+      white-space: nowrap;
+      transition: opacity 250ms ease;
     }
 
-    /* Cards & Grids */
-    .grid-3 {
+    .pill-role b {
+      color: var(--lime);
+      font-weight: 700;
+    }
+
+    .hero .sub {
+      font-size: 17px;
+      color: var(--white);
+      max-width: 58ch;
+      line-height: 1.55;
+    }
+
+    .hero .sub strong {
+      color: var(--lime);
+    }
+
+    /* BAND 2: RESULTS (Stats + Reels strip) */
+    .stats {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
     }
 
-    .grid-4 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    @media (min-width: 720px) {
-      .grid-2 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .grid-3 {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-      .grid-4 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (min-width: 1020px) {
-      .grid-4 {
+    @media (min-width: 820px) {
+      .stats {
         grid-template-columns: repeat(4, minmax(0, 1fr));
       }
     }
 
-    .card {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: var(--radius-card);
-      box-shadow: var(--shadow-card);
-      padding: 26px;
+    .stat {
+      border-radius: 28px;
+      padding: 22px 18px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 6px;
     }
 
-    .card.blue {
-      background: var(--blue);
-      border-color: var(--blue);
-      color: var(--white);
-      box-shadow: var(--shadow-panel);
-    }
-
-    .card.blue h3,
-    .card.blue h4 {
-      color: var(--white);
-    }
-
-    .card.blue p {
-      color: #E4EBFF;
-    }
-
-    .card.tint {
-      background: var(--soft-blue);
-      border-color: #D7E2FF;
-    }
-
-    .num {
-      font-family: var(--font-head);
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--white);
-      background: var(--blue);
-      border-radius: 999px;
-      width: 44px;
-      height: 44px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .card.blue .num {
-      background: var(--lime);
-      color: var(--ink);
-    }
-
-    .card-kicker {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .card.blue .card-kicker {
-      color: #DCE5FF;
-    }
-
-    .big-num {
-      font-family: var(--font-head);
-      font-size: clamp(32px, 5vw, 44px);
+    .stat .n {
+      font-family: var(--display);
       font-weight: 800;
-      line-height: 1.05;
-      color: var(--blue);
+      font-size: 34px;
+      line-height: 1.1;
     }
 
-    .card.blue .big-num {
+    .stat .t {
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .stat.k {
+      background: var(--black);
       color: var(--white);
     }
 
-    /* Hero split */
-    .hero-grid {
+    .stat.k .n {
+      color: var(--lime);
+    }
+
+    .stat.k .t {
+      color: var(--on-dark);
+    }
+
+    .stat.b {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .stat.b .t {
+      color: var(--on-blue-muted);
+    }
+
+    .res-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 32px;
-      align-items: center;
+      gap: 14px;
+      margin-top: 6px;
     }
 
-    @media (min-width: 900px) {
-      .hero-grid {
-        grid-template-columns: 1.25fr 0.75fr;
-        gap: 48px;
-      }
-      .sec {
-        padding: 76px 0;
-      }
-      .sec-hero {
-        padding: 64px 0 80px;
+    @media (min-width: 720px) {
+      .res-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
     }
 
-    .hero-copy {
+    .res-card {
+      background: var(--soft);
+      border-radius: 28px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 12px;
     }
 
-    .hero-media {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
+    .res-card.dark-card {
+      background: var(--black);
+      color: var(--white);
     }
 
-    /* Video & Image Frames (tap-to-play, zero autoplay sound) */
-    .vframe {
-      position: relative;
+    .res-card.dark-card p {
+      color: var(--on-dark);
+    }
+
+    .res-thumb {
       width: 100%;
-      max-width: 310px;
-      aspect-ratio: 9 / 16;
-      border-radius: 26px;
+      aspect-ratio: 16 / 10;
+      border-radius: 20px;
       overflow: hidden;
-      background: #0D111A;
-      border: 2px solid var(--line);
-      box-shadow: var(--shadow-panel);
+      background: var(--char);
+      position: relative;
       cursor: pointer;
+      border: 0;
+      padding: 0;
+      display: block;
     }
 
-    .vframe.wide {
-      max-width: 100%;
-      aspect-ratio: 16 / 9;
-      box-shadow: var(--shadow-card);
-    }
-
-    .vframe img {
+    .res-thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       transition: transform 280ms ease;
     }
 
-    .vframe:hover img {
-      transform: scale(1.02);
+    .res-thumb:hover img {
+      transform: scale(1.03);
     }
 
-    .vframe .play-badge {
+    .play-pill {
       position: absolute;
-      left: 14px;
-      bottom: 14px;
+      left: 10px;
+      bottom: 10px;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      background: rgba(21, 23, 27, 0.86);
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.82);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       color: var(--white);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 5px 12px 5px 5px;
       border-radius: 999px;
-      padding: 6px 14px 6px 6px;
-      font-size: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 12px;
       font-weight: 700;
     }
 
-    .vframe .play-ic {
-      width: 34px;
-      height: 34px;
+    .play-pill .ic {
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       background: var(--lime);
-      color: var(--ink);
+      color: var(--black);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
 
-    .vframe .play-ic svg {
-      width: 12px;
-      height: 14px;
+    .play-pill .ic svg {
+      width: 10px;
+      height: 12px;
       margin-left: 2px;
     }
 
-    .vframe .top-tag {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: var(--white);
-      color: var(--blue);
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 11px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    .res-card h3 {
+      font-size: 18px;
+      line-height: 1.25;
     }
 
-    /* Modules list */
-    .mods-list {
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-
-    .mod-card {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 28px;
-      box-shadow: var(--shadow-card);
-      padding: 24px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-
-    @media (min-width: 860px) {
-      .mod-card {
-        padding: 32px;
-        grid-template-columns: 1.05fr 0.95fr;
-        gap: 36px;
-      }
-      .mod-card.is-vert {
-        grid-template-columns: 1.25fr 300px;
-      }
-    }
-
-    .mod-body {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .ticks {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .ticks li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      font-size: 16px;
-      line-height: 1.45;
-      color: var(--ink);
-    }
-
-    .ticks svg {
-      width: 22px;
-      height: 22px;
-      flex-shrink: 0;
-      margin-top: 1px;
-      color: var(--blue);
-    }
-
-    .callout {
-      background: var(--soft-blue);
-      border: 2px solid #D7E2FF;
-      border-radius: 20px;
-      padding: 18px 20px;
-      font-size: 15px;
+    .res-card p {
+      font-size: 14px;
       line-height: 1.5;
-      color: var(--ink);
+      color: var(--ink-soft);
     }
 
-    .callout strong {
-      color: var(--blue);
-    }
-
-    /* Module 1: Plot -> Concept -> Finished flow */
-    .flow-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .flow-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-
-    @media (min-width: 560px) {
-      .flow-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-      }
-    }
-
-    .flow-step {
-      position: relative;
-      border: 2px solid var(--line);
-      border-radius: 18px;
-      overflow: hidden;
-      background: var(--white);
-      cursor: zoom-in;
-      padding: 0;
-      text-align: left;
-    }
-
-    .flow-step img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-    }
-
-    .flow-step .cap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 8px 12px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--ink);
-      background: var(--white);
-      border-top: 1.5px solid var(--line);
-    }
-
-    .flow-step .cap span {
-      color: var(--blue);
-    }
-
-    /* Media placeholder slot */
-    .media-slot {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      align-items: center;
-    }
-
-    .slot-box {
-      width: 100%;
-      border-radius: 22px;
-      border: 2px solid var(--line);
-      background: var(--soft-blue);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .slot-box img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-    }
-
-    .slot-foot {
-      padding: 12px 16px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      background: var(--white);
-      border-top: 1.5px solid var(--line);
-      font-size: 13px;
-      color: var(--body);
-    }
-
-    /* Results video + cards */
-    .results-layout {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: start;
-    }
-
-    @media (min-width: 900px) {
-      .results-layout {
-        grid-template-columns: 1fr 290px;
-        gap: 32px;
-      }
-    }
-
-    /* Market bars */
+    /* BAND 3: BLACK FOMO + CHOICE */
     .market-layout {
       display: grid;
       grid-template-columns: 1fr;
@@ -805,14 +604,17 @@
       align-items: center;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 860px) {
       .market-layout {
-        grid-template-columns: 1.15fr 0.85fr;
+        grid-template-columns: 1.2fr 0.8fr;
         gap: 32px;
       }
     }
 
     .chart {
+      background: var(--char);
+      border-radius: 28px;
+      padding: 24px 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -821,22 +623,22 @@
     .barrow {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
 
     .barrow .lbl {
-      font-family: var(--font-head);
+      font-family: var(--display);
       font-weight: 700;
-      font-size: 15px;
-      color: var(--ink);
-      width: 58px;
+      font-size: 14px;
+      color: var(--white);
+      width: 54px;
       flex-shrink: 0;
     }
 
-    .track {
+    .track-bar {
       flex: 1;
-      height: 46px;
-      background: #EDF0F5;
+      height: 44px;
+      background: var(--char2);
       border-radius: 14px;
       overflow: hidden;
       display: flex;
@@ -849,816 +651,93 @@
       align-items: center;
       justify-content: flex-end;
       padding-right: 14px;
-      font-family: var(--font-head);
-      font-size: 16px;
-      font-weight: 700;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 800;
     }
 
     .fill.y24 {
       width: 31%;
-      min-width: 72px;
-      background: #C7D5FA;
-      color: var(--ink);
+      min-width: 70px;
+      background: #4E78FF;
+      color: var(--white);
     }
 
     .fill.y25 {
       width: 59%;
-      background: #7A9CF8;
+      background: var(--blue);
       color: var(--white);
     }
 
     .fill.y26 {
       width: 74%;
-      background: var(--blue);
-      color: var(--white);
+      background: var(--lime);
+      color: var(--black);
     }
 
-    /* Value stack */
-    .stack-layout {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    @media (min-width: 880px) {
-      .stack-layout {
-        grid-template-columns: 1.25fr 0.75fr;
-        gap: 44px;
-      }
-    }
-
-    .stack {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 28px;
-      box-shadow: var(--shadow-card);
-      padding: 12px 26px;
-    }
-
-    .srow {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 16px 0;
-      border-bottom: 1.5px solid var(--line);
-    }
-
-    .srow .t {
-      font-size: 16px;
-      color: var(--ink);
-    }
-
-    .srow .v {
-      font-family: var(--font-head);
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--blue);
-      white-space: nowrap;
-    }
-
-    .srow.total {
-      border-bottom: 0;
-      padding: 20px 0 12px;
-    }
-
-    .srow.total .t {
-      font-weight: 700;
-      font-size: 18px;
-    }
-
-    .srow.total .v {
-      font-size: 22px;
-      color: var(--ink);
-    }
-
-    /* Price box */
-    .price-card {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 32px;
-      box-shadow: var(--shadow-card);
-      padding: 40px 24px;
+    .stat-dark-pair {
       display: flex;
       flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 16px;
-    }
-
-    .was {
-      font-family: var(--font-head);
-      font-size: clamp(24px, 4vw, 34px);
-      font-weight: 600;
-      color: var(--muted);
-      text-decoration: line-through;
-    }
-
-    .now-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: center;
       gap: 12px;
     }
 
-    .now {
-      font-family: var(--font-head);
-      font-size: clamp(46px, 9vw, 80px);
-      font-weight: 800;
-      line-height: 1;
-      color: var(--blue);
-    }
-
-    .off-badge {
-      background: var(--soft-blue);
-      color: var(--blue);
-      border: 2px solid #D7E2FF;
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    /* Refund panel */
-    .refund {
-      background: var(--blue);
-      border-radius: 32px;
-      padding: 36px 26px;
+    .stat-dark {
+      background: var(--char);
+      border-radius: 24px;
+      padding: 20px 22px;
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      box-shadow: var(--shadow-panel);
+      gap: 4px;
     }
 
-    @media (min-width: 720px) {
-      .refund {
-        padding: 52px 56px;
-      }
-    }
-
-    .refund .q {
-      font-size: 18px;
-      line-height: 1.45;
-      color: #DCE5FF;
-    }
-
-    .refund .head {
-      font-family: var(--font-head);
-      font-size: clamp(28px, 5.4vw, 50px);
+    .stat-dark .big {
+      font-family: var(--display);
       font-weight: 800;
-      line-height: 1.1;
-      color: var(--white);
-    }
-
-    .refund .hl {
+      font-size: 38px;
+      line-height: 1.05;
       color: var(--lime);
     }
 
-    .refund .terms {
+    .stat-dark p {
       font-size: 14px;
-      color: #DCE5FF;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
+      color: var(--on-dark);
     }
 
-    .refund .terms a {
-      color: var(--white);
-      font-weight: 600;
-    }
-
-    /* How to join + Razorpay QR */
-    .steps {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    @media (min-width: 780px) {
-      .steps {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-
-    .steps li {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 24px;
-      box-shadow: var(--shadow-card);
-      padding: 22px;
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-    }
-
-    .steps b {
-      display: block;
-      font-size: 16px;
-      line-height: 1.4;
-      color: var(--ink);
-    }
-
-    .pay-panel {
-      background: var(--white);
-      border: 2px solid var(--blue);
-      border-radius: 32px;
-      box-shadow: var(--shadow-panel);
-      padding: 28px 22px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: center;
-      scroll-margin-top: 84px;
-    }
-
-    @media (min-width: 760px) {
-      .pay-panel {
-        grid-template-columns: 280px 1fr;
-        padding: 36px;
-        gap: 36px;
-      }
-    }
-
-    .qr-box {
-      width: 100%;
-      max-width: 280px;
-      aspect-ratio: 1 / 1;
-      margin: 0 auto;
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 24px;
-      padding: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .qr-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      image-rendering: crisp-edges;
-      border-radius: 14px;
-      background: var(--white);
-    }
-
-    .pay-info {
+    .choice-wrap {
+      margin-top: 28px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .upi-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .upi-row code {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 18px;
-      color: var(--ink);
-      background: var(--soft-blue);
-      border: 1.5px solid #D7E2FF;
-      padding: 8px 14px;
-      border-radius: 12px;
-      word-break: break-all;
-      user-select: all;
-    }
-
-    .copy-btn {
-      min-height: 42px;
-      padding: 0 16px;
-      border-radius: 999px;
-      border: 2px solid var(--line);
-      background: var(--white);
-      color: var(--ink);
-      font-family: var(--font-body);
-      font-weight: 700;
-      font-size: 14px;
-      cursor: pointer;
-    }
-
-    .copy-btn:hover {
-      border-color: var(--blue);
-      color: var(--blue);
-    }
-
-    .apps {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .apps span {
-      background: var(--soft-blue);
-      color: var(--ink);
-      border: 1px solid #D7E2FF;
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    /* 10-day visual timeline */
-    .sched-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 8px;
-    }
-
-    @media (min-width: 720px) {
-      .sched-grid {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-      }
-    }
-
-    .sched-card {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 20px;
-      padding: 18px 16px;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .sched-card .days {
-      font-family: var(--font-head);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--blue);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .sched-card b {
-      font-family: var(--font-head);
-      font-size: 15px;
-      line-height: 1.25;
-      color: var(--ink);
-    }
-
-    .sched-card .rhythm {
-      font-size: 13px;
-      line-height: 1.4;
-      color: var(--body);
-      margin-top: auto;
-    }
-
-    .btn-upi {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 54px;
-      padding: 0 22px;
-      border-radius: var(--radius-pill);
-      background: var(--lime);
-      color: var(--ink);
-      border: 2px solid var(--ink);
-      font-weight: 700;
-      font-size: 15px;
-      text-decoration: none;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .btn-upi:hover {
-      background: #c4f20d;
-      transform: translateY(-1px);
-    }
-
-    .rzp-box {
-      background: var(--white);
-      border: 2px solid var(--blue);
-      border-radius: 28px;
-      padding: 24px;
-      box-shadow: var(--shadow-panel);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      align-items: flex-start;
-      scroll-margin-top: 84px;
-    }
-
-    .rzp-form {
-      width: 100%;
-      max-width: 100%;
-      min-height: 50px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-    }
-
-
-    /* Big, obvious Razorpay pay button (overrides Razorpay's small default) */
-    .rzp-box { border-width: 3px; box-shadow: 0 18px 48px rgba(21,84,255,.22); }
-    .rzp-box h3 { font-size: clamp(20px, 3.2vw, 26px); }
-    .rzp-modes { margin: -6px 0 0; font-size: 14px; font-weight: 600; color: #4a5160; }
-    .rzp-form { flex-direction: column; align-items: stretch; gap: 12px; }
-    .rzp-form form { width: 100%; margin: 0; }
-    .rzp-form form *:has(.PaymentButton) { display: block !important; width: 100% !important; }
-    .rzp-form form .PaymentButton {
-      display: flex !important; align-items: center !important; justify-content: center !important;
-      width: 100% !important; min-width: 0 !important; height: auto !important; min-height: 68px !important;
-      border-radius: var(--radius-pill) !important; border: 2px solid var(--ink) !important;
-      background: var(--blue) !important; color: #fff !important; font-style: normal !important;
-      box-shadow: 0 10px 0 var(--ink) !important; transition: transform .15s ease, box-shadow .15s ease !important;
-      animation: rzpPulse 2.4s ease-in-out infinite;
-    }
-    .rzp-form form .PaymentButton:hover { transform: translateY(-2px); }
-    .rzp-form form .PaymentButton:active { transform: translateY(6px); box-shadow: 0 4px 0 var(--ink) !important; }
-    .rzp-form form .PaymentButton::before { display: none !important; }
-    .rzp-form form .PaymentButton svg { position: static !important; margin: 0 10px 0 0 !important; width: 22px; height: 24px; }
-    .rzp-form form .PaymentButton svg path { fill: #fff !important; }
-    .rzp-form form .PaymentButton-contents { padding: 10px 24px 10px 0 !important; margin: 0 !important; text-align: left; overflow: visible !important; }
-    .rzp-form form .PaymentButton-text { font-size: 20px !important; line-height: 24px !important; font-weight: 800 !important; color: #fff !important; }
-    .rzp-form form .PaymentButton-securedBy { font-size: 11px !important; line-height: 14px !important; opacity: .85 !important; color: #fff !important; }
-    @keyframes rzpPulse { 0%,100% { filter: none; } 50% { filter: brightness(1.12); } }
-    @media (prefers-reduced-motion: reduce) { .rzp-form form .PaymentButton { animation: none; } }
-    .btn-upi-alt { width: 100%; background: var(--white); min-height: 50px; font-size: 14px; }
-    .btn-upi-alt:hover { background: #f4f6fa; }
-
-    /* FAQ Accordion */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .faq-item {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 20px;
-      box-shadow: var(--shadow-card);
-      overflow: hidden;
-    }
-
-    .faq-q {
-      width: 100%;
-      background: transparent;
-      border: 0;
-      padding: 20px 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
       gap: 16px;
-      text-align: left;
-      font-family: var(--font-head);
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.35;
-      color: var(--ink);
-      cursor: pointer;
-    }
-
-    .faq-q svg {
-      width: 20px;
-      height: 20px;
-      flex-shrink: 0;
-      color: var(--blue);
-      transition: transform 200ms ease;
-    }
-
-    .faq-q[aria-expanded="true"] svg {
-      transform: rotate(45deg);
-    }
-
-    .faq-a {
-      padding: 0 22px 20px;
-      font-size: 16px;
-      line-height: 1.55;
-      color: var(--body);
-    }
-
-    .faq-a[hidden] {
-      display: none;
-    }
-
-    /* Footer */
-    footer {
-      border-top: 2px solid var(--line);
-      background: var(--white);
-      padding: 36px 0 44px;
-    }
-
-    .foot-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    .foot-wrap a {
-      color: var(--blue);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .foot-wrap a:hover {
-      text-decoration: underline;
-    }
-
-    /* Lightbox (video or zoomed image) */
-    .lb {
-      position: fixed;
-      inset: 0;
-      z-index: 90;
-      background: rgba(15, 18, 26, 0.92);
-      display: grid;
-      place-items: center;
-      padding: 16px;
-    }
-
-    .lb[hidden] {
-      display: none;
-    }
-
-    .lb .box {
-      height: min(82vh, 148vw);
-      aspect-ratio: 9 / 16;
-      max-width: 100%;
-      border-radius: 22px;
-      overflow: hidden;
-      background: #000;
-    }
-
-    .lb .box.wide {
-      height: auto;
-      width: min(92vw, 960px);
-      aspect-ratio: 16 / 9;
-    }
-
-    .lb .box.img-box {
-      height: auto;
-      width: min(92vw, 920px);
-      aspect-ratio: auto;
-      background: transparent;
-    }
-
-    .lb .box.img-box img {
-      width: 100%;
-      max-height: 84vh;
-      object-fit: contain;
-      border-radius: 16px;
-    }
-
-    .lb iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .lb .x {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      border: 0;
-      background: var(--white);
-      color: var(--ink);
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 22px;
-      cursor: pointer;
-    }
-
-    /* Mobile sticky bar */
-    .sticky-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 50;
-      background: rgba(251, 252, 254, 0.96);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-top: 2px solid var(--line);
-      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      box-shadow: 0 -8px 24px rgba(21, 23, 27, 0.08);
-    }
-
-    .sticky-bar .s-btn {
-      flex: 1;
-      min-height: 48px;
-      border-radius: 999px;
-      background: var(--blue);
-      color: var(--white);
-      font-weight: 700;
-      font-size: 15px;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .sticky-bar .s-wa {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      background: #25D366;
-      color: #FFFFFF;
-      border: 0;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      text-decoration: none;
-      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35);
-    }
-
-    @media (min-width: 900px) {
-      .sticky-bar {
-        display: none;
-      }
-    }
-
-    @media (max-width: 899px) {
-      body {
-        padding-bottom: 78px;
-      }
-    }
-
-    /* Slide v2 additions: 5-stage course grid, thumbnails, and comparison cards */
-    .card.dark {
-      background: #0B1220;
-      border-color: #0B1220;
-      color: var(--white);
-      box-shadow: var(--shadow-panel);
-    }
-
-    .card.dark h3,
-    .card.dark h4 {
-      color: var(--white);
-    }
-
-    .card.dark p {
-      color: #D7E0F4;
-    }
-
-    .card.dark .card-kicker {
-      color: #93B4FF;
-    }
-
-    .card.dark .num {
-      background: var(--blue);
-      color: var(--white);
-    }
-
-    .grid-5 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    @media (min-width: 600px) {
-      .grid-5 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (min-width: 1020px) {
-      .grid-5 {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-      }
-    }
-
-    .grid-5 .card {
-      padding: 22px 20px;
-      gap: 12px;
-    }
-
-    .res-thumb {
-      width: 100%;
-      border: 1.5px solid var(--line);
-      border-radius: 16px;
-      overflow: hidden;
-      padding: 0;
-      background: #0D111A;
-      cursor: zoom-in;
-      aspect-ratio: 16 / 10;
-    }
-
-    .card.dark .res-thumb {
-      border-color: rgba(255, 255, 255, 0.16);
-    }
-
-    .res-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 30%;
-      transition: transform 240ms ease;
-    }
-
-    .res-thumb:hover img {
-      transform: scale(1.03);
-    }
-
-    .student-callout {
-      background: var(--white);
-      border: 2px solid var(--line);
-      border-radius: 26px;
-      box-shadow: var(--shadow-card);
-      padding: 20px 22px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      align-items: center;
-    }
-
-    @media (min-width: 620px) {
-      .student-callout {
-        grid-template-columns: 132px 1fr;
-        gap: 20px;
-      }
-    }
-
-    .student-photo {
-      width: 100%;
-      max-width: 140px;
-      aspect-ratio: 4 / 5;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1.5px solid var(--line);
-      padding: 0;
-      background: #0D111A;
-      cursor: zoom-in;
-    }
-
-    .student-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-    }
-
-    .flow-grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      width: 100%;
-    }
-
-    @media (min-width: 560px) {
-      .flow-grid-2 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
     }
 
     .choice-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 20px;
+      gap: 16px;
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 820px) {
       .choice-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 24px;
       }
     }
 
     .choice-card {
-      border-radius: 28px;
-      padding: 28px 24px;
+      background: var(--char);
+      border-radius: 32px;
+      padding: 26px 22px;
       display: flex;
       flex-direction: column;
       gap: 18px;
-      border: 2px solid var(--line);
-      background: var(--white);
-      box-shadow: var(--shadow-card);
     }
 
-    .choice-card.is-dark {
-      background: #0B1220;
-      border-color: #0B1220;
+    .choice-card.win {
+      background: var(--blue);
+    }
+
+    .choice-card h3 {
+      font-size: 22px;
       color: var(--white);
-      box-shadow: var(--shadow-panel);
-    }
-
-    .choice-card.is-dark h3 {
-      color: #6B94FF;
     }
 
     .cmp-list {
@@ -1667,7 +746,7 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .cmp-item {
@@ -1690,35 +769,1090 @@
     }
 
     .cmp-ic.bad {
-      background: #D93025;
-      color: #FFFFFF;
+      background: #E13C30;
+      color: var(--white);
     }
 
     .cmp-ic.good {
-      background: var(--blue);
-      color: #FFFFFF;
+      background: var(--lime);
+      color: var(--black);
     }
 
-    .cmp-item strong {
+    .cmp-item > div strong {
       display: block;
-      font-size: 16px;
-      line-height: 1.3;
-      margin-bottom: 3px;
+      font-size: 15px;
+      color: var(--white);
+      margin-bottom: 2px;
     }
 
     .cmp-item > div span {
       display: block;
-      font-size: 14px;
+      font-size: 13px;
       line-height: 1.45;
-      color: var(--body);
+      color: var(--on-dark);
     }
 
-    .choice-card.is-dark .cmp-item > div strong {
+    .choice-card.win .cmp-item > div span {
+      color: var(--on-blue-muted);
+    }
+
+    /* BAND 4: MODULES (Exact raiseai.in/brochure/ .modules / .m card style) */
+    .modules {
+      background: var(--soft);
+    }
+
+    .mods {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 920px) {
+      .mods {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .m {
+      background: var(--white);
+      border-radius: 32px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 560px) {
+      .m {
+        flex-direction: row;
+        gap: 18px;
+      }
+    }
+
+    .m .media-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 560px) {
+      .m .media-col {
+        flex: 0 0 42%;
+        max-width: 240px;
+      }
+      .m.is-wide .media-col {
+        flex: 0 0 47%;
+        max-width: 290px;
+      }
+    }
+
+    .m .frame {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 22px;
+      background: var(--grad);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .m .frame.wide {
+      aspect-ratio: 16 / 9;
+    }
+
+    .m .frame.still {
+      background: #0D111A;
+      cursor: default;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: repeat(3, 1fr);
+      gap: 2px;
+    }
+
+    .m .frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 280ms ease;
+    }
+
+    .m .frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .m .frame.still button {
+      position: relative;
+      border: 0;
+      padding: 0;
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      cursor: zoom-in;
+      background: #0D111A;
+    }
+
+    .m .frame.still button img {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .m .frame.still .step-tag {
+      position: absolute;
+      left: 8px;
+      bottom: 8px;
+      background: rgba(0, 0, 0, 0.78);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .m .num {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--white);
+      color: var(--blue);
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      z-index: 2;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+    }
+
+    .m .frame .play-pill {
+      z-index: 2;
+    }
+
+    .m .body {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 4px 2px;
+    }
+
+    .m .days {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+
+    .m h3 {
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    .m ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .m li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+    }
+
+    .m li svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .mod-sub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .mini-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .mini-link:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .ship {
+      margin-top: auto;
+      background: var(--grad);
+      color: var(--white);
+      border-radius: 18px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .ship small {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--lime);
+    }
+
+    .ship p {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .bonus {
+      background: var(--grad);
+      color: var(--white);
+      border-radius: 32px;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bonus .tag {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--lime);
+    }
+
+    .bonus h3 {
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .bonus-dark {
+      background: linear-gradient(135deg, #0E1626, #070B14);
+      border: 1px solid rgba(8, 184, 245, 0.35);
+      box-shadow: 0 12px 36px rgba(8, 184, 245, 0.08);
+    }
+
+    .pill-paid {
+      background: var(--lime);
+      color: var(--black);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 99px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* BAND 5: DARK 10-DAY TIMELINE + BLUE EXIT CARD */
+    .legend {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--on-dark);
+    }
+
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend i {
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .timeline {
+      list-style: none;
+      margin: 8px 0 0 10px;
+      padding: 0;
+      border-left: 2px solid var(--char2);
+    }
+
+    .timeline li {
+      position: relative;
+      padding: 0 0 22px 26px;
+    }
+
+    .timeline .dot {
+      position: absolute;
+      left: -9px;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--lime);
+      border: 3px solid var(--black);
+    }
+
+    .timeline .mod {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--on-dark-muted);
+      margin-bottom: 6px;
+    }
+
+    .timeline .ttl {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .pair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .day {
+      border-radius: 18px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .day b {
+      font-family: var(--display);
+      font-size: 14px;
+    }
+
+    .day span {
+      font-size: 12px;
+    }
+
+    .day.rec {
+      background: var(--char);
+    }
+
+    .day.rec span {
+      color: var(--on-dark);
+    }
+
+    .day.live {
+      background: var(--blue);
+    }
+
+    .exit {
+      background: var(--blue);
+      color: var(--white);
+      border-radius: 32px;
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .exit .top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .exit .tick {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--lime);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .exit h3 {
+      font-size: 24px;
+      line-height: 1.22;
+    }
+
+    .exit .cond {
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 13px;
+      color: var(--on-blue-muted);
+    }
+
+    /* BAND 6: GUARANTEE PROMISE + VALUE STACK + OFFER */
+    .promise {
+      background: var(--black);
+      color: var(--white);
+      border-radius: 32px;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .promise h2 {
+      font-size: clamp(26px, 6vw, 48px);
+      line-height: 1.15;
+    }
+
+    .promise .lead {
+      color: var(--on-dark);
+    }
+
+    .mini {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .mini {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .mini div {
+      background: var(--char);
+      border-radius: 20px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mini b {
+      font-family: var(--display);
+      font-size: 18px;
+      color: var(--lime);
+    }
+
+    .mini span {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--on-dark);
+    }
+
+    .cond-dark {
+      font-size: 13px;
+      color: var(--on-dark-muted);
+    }
+
+    .cond-dark a {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 860px) {
+      .offer-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .stack {
+      background: var(--white);
+      border-radius: 32px;
+      padding: 14px 24px;
+      border: 2px solid var(--line);
+    }
+
+    .srow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+
+    .srow .v {
+      font-family: var(--display);
+      font-weight: 700;
+      color: var(--blue);
+      white-space: nowrap;
+    }
+
+    .srow.total {
+      border-bottom: 0;
+      padding-top: 18px;
+    }
+
+    .srow.total .t {
+      font-weight: 700;
+      font-size: 17px;
+    }
+
+    .srow.total .v {
+      font-size: 20px;
+      color: var(--ink);
+    }
+
+    .price-card {
+      background: var(--white);
+      border: 2px solid var(--blue);
+      border-radius: 32px;
+      padding: 30px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 14px;
+    }
+
+    .price-tag {
+      background: var(--black);
+      color: var(--lime);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .was {
+      font-family: var(--display);
+      font-size: 24px;
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    .now-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .now {
+      font-family: var(--display);
+      font-size: clamp(42px, 8vw, 62px);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--blue);
+    }
+
+    .off-badge {
+      background: var(--lime);
+      color: var(--black);
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    /* BAND 7: JOIN & PAYMENT */
+    .seats {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--black);
+      color: var(--white);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .seats i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lime);
+    }
+
+    .steps {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 760px) {
+      .steps {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .steps li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--soft);
+      border-radius: 24px;
+      padding: 18px;
+    }
+
+    .steps .sn {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--black);
+      color: var(--lime);
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .steps b {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 2px;
+    }
+
+    .steps span {
+      font-size: 14px;
+      color: var(--ink-soft);
+    }
+
+    .why {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 12px;
+    }
+
+    .why div {
+      border-radius: 32px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 170px;
+    }
+
+    .why .big {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 38px;
+      line-height: 1;
+    }
+
+    .why h3 {
+      font-size: 19px;
+    }
+
+    .why p {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .w1 {
+      background: var(--blue);
       color: var(--white);
     }
 
-    .choice-card.is-dark .cmp-item > div span {
-      color: #C7D3EB;
+    .w2 {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .w2 .big {
+      color: var(--lime);
+    }
+
+    .w2 p {
+      color: var(--on-dark);
+    }
+
+    .w3 {
+      background: var(--lime);
+      color: var(--black);
+    }
+
+    /* Payment Zone: Online Razorpay + Cropped QR inside dark card */
+    .pay {
+      background: var(--black);
+      color: var(--white);
+      border-radius: 40px;
+      padding: 28px 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-top: 12px;
+      scroll-margin-top: 76px;
+    }
+
+    @media (min-width: 820px) {
+      .pay {
+        grid-template-columns: 290px 1fr;
+        padding: 36px;
+        gap: 36px;
+      }
+    }
+
+    .qr {
+      width: 100%;
+      max-width: 290px;
+      aspect-ratio: 1 / 1;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 28px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      image-rendering: crisp-edges;
+    }
+
+    .payinfo {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .rzp-block {
+      background: var(--char);
+      border: 1.5px solid var(--char2);
+      border-radius: 24px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rzp-block form {
+      width: 100%;
+      max-width: 380px;
+      display: block;
+    }
+
+    .rzp-block .PaymentButton {
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
+      min-height: 54px !important;
+      border-radius: 14px !important;
+      box-sizing: border-box !important;
+      font-size: 16px !important;
+    }
+
+    .btn-upi-lime {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: var(--lime);
+      color: var(--black);
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+      max-width: 380px;
+      transition: transform 180ms ease;
+    }
+
+    .btn-upi-lime:hover {
+      transform: translateY(-1px);
+    }
+
+    .upi {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .upi code {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 20px;
+      word-break: break-all;
+      user-select: all;
+      color: var(--lime);
+    }
+
+    .copy {
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--char2);
+      background: var(--char);
+      color: var(--white);
+      font: 600 13px var(--body);
+      cursor: pointer;
+    }
+
+    .apps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .apps span {
+      background: var(--char);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--on-dark);
+    }
+
+    .payinfo .muted {
+      font-size: 14px;
+      color: var(--on-dark);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border-radius: 22px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 18px 22px;
+      text-align: left;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+    }
+
+    .faq-q svg {
+      width: 18px;
+      height: 18px;
+      color: var(--blue);
+      flex-shrink: 0;
+      transition: transform 200ms ease;
+    }
+
+    .faq-q[aria-expanded="true"] svg {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      padding: 0 22px 18px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+
+    .faq-a[hidden] {
+      display: none;
+    }
+
+    .foot {
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding: 28px max(20px, env(safe-area-inset-left, 0px)) 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .foot a {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Lightbox (Video + Image Zoom) */
+    .lb {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(0, 0, 0, 0.92);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+    }
+
+    .lb[hidden] {
+      display: none;
+    }
+
+    .lb .box {
+      height: min(80vh, 150vw);
+      aspect-ratio: 9 / 16;
+      max-width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .lb .box.wide {
+      width: min(92vw, 880px);
+      height: auto;
+      aspect-ratio: 16 / 9;
+      max-height: 84vh;
+    }
+
+    .lb .box.img-box {
+      width: auto;
+      height: auto;
+      aspect-ratio: auto;
+      max-width: min(94vw, 1000px);
+      max-height: 86vh;
+      background: transparent;
+    }
+
+    .lb .box.img-box img {
+      max-width: 94vw;
+      max-height: 86vh;
+      width: auto;
+      height: auto;
+      border-radius: 16px;
+    }
+
+    .lb iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .lb .x {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 0;
+      background: #fff;
+      color: #000;
+      font: 700 24px/1 var(--display);
+      cursor: pointer;
+    }
+
+    /* Sticky mobile bottom CTA bar */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sticky-bar .s-btn {
+      flex: 1;
+      min-height: 48px;
+      border-radius: 999px;
+      background: var(--blue);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sticky-bar .s-wa {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #25D366;
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    @media (min-width: 900px) {
+      .sticky-bar {
+        display: none;
+      }
+
+      .band {
+        padding-block: 88px;
+      }
+
+      .hero {
+        padding-block: 76px 88px;
+      }
+    }
+
+    @media (max-width: 899px) {
+      body {
+        padding-bottom: 76px;
+      }
     }
   </style>
 </head>
@@ -1735,819 +1869,617 @@
   </header>
 
   <main>
-    <!-- 1. HERO -->
-    <section class="sec sec-hero" aria-labelledby="hero-h">
+    <!-- 1. ELECTRIC BLUE HERO -->
+    <section class="hero" aria-label="Introduction">
       <div class="wrap">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">WEBINAR REPLAY · AI ARCHITECT ACCELERATOR PROGRAM</p>
-            <h1 id="hero-h">From floor plan to finished space, <span class="kw">in days, not weeks</span>.</h1>
-            <p class="lead">A 10-day course for architects and interior designers. Show clients their dream home on their own plot, walk them through it in 3D, and win projects with video.</p>
-            <div class="actions">
-              <a class="btn" href="#checkout">
-                <span>Hold your seat · ₹499</span>
-                <span class="arr" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M3 8h10M9 4l4 4-4 4" stroke="#15171B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-              </a>
-              <a class="btn-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
-                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
-                </svg>
-                <span>Ask a question on WhatsApp</span>
-              </a>
-            </div>
-            <p class="pill"><i></i>Founding batch · Classes start Monday, 7 Dec 2026</p>
-          </div>
-
-          <div class="hero-media">
-            <div class="vframe" role="button" tabindex="0" data-yt="3TX92XtLIoQ" aria-label="Play video: Snap method interior transformation reel">
-              <img src="/assets/images/brochure-architects/snap-hero.webp" alt="Snap method empty space to finished interior reel preview" width="720" height="1280" decoding="async">
-              <span class="top-tag">9:16 Snap reel</span>
-              <span class="play-badge">
-                <span class="play-ic" aria-hidden="true">
-                  <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
-                </span>
-                <span>Watch snap reel</span>
-              </span>
-            </div>
-            <p class="small-note">Visuals shown are AI-made from real site photos and models.</p>
-          </div>
+        <p class="badge"><i></i>Webinar Replay · 9 of 10 seats left · Starts Tue, 8 Dec 2026</p>
+        <h1>From floor plan to <span class="hl">finished space</span>, <span class="ul">in days, not weeks.</span></h1>
+        <div class="pill" aria-live="polite">
+          <span class="pre">Built for</span>
+          <span class="pill-role"><b>AI +</b> <span id="pillText">Architects</span></span>
         </div>
-      </div>
-    </section>
-
-    <!-- 2. WHO IT'S FOR -->
-    <section class="sec" aria-labelledby="who-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">WHO IT'S FOR</p>
-          <h2 id="who-h">Built for working <span class="kw">design professionals</span>.</h2>
-        </div>
-        <div class="grid-2">
-          <article class="card">
-            <span class="num">01</span>
-            <h3>Architects</h3>
-            <p>Pitch the finished project in the first meeting.</p>
-          </article>
-          <article class="card blue">
-            <span class="num">02</span>
-            <h3>Interior designers</h3>
-            <p>Show your exact materials in the client's real room.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. RESULTS (MOVED UP FOR PROOF FIRST) -->
-    <section class="sec" aria-labelledby="res-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">RESULTS</p>
-          <h2 id="res-h">Real results from <span class="kw">one simple skill</span>.</h2>
-        </div>
-
-        <div class="results-layout">
-          <div style="display:flex;flex-direction:column;gap:16px">
-            <div class="grid-3">
-              <article class="card">
-                <button type="button" class="res-thumb" data-img="/assets/images/brochure-architects/res-clients.webp" data-alt="High-rise residence project outcome">
-                  <img src="/assets/images/brochure-architects/res-clients.webp" alt="High-rise architectural project created using AI video" width="720" height="1280" loading="lazy" decoding="async">
-                </button>
-                <p class="card-kicker">01 · CLIENTS</p>
-                <h3>Won a HiLite project</h3>
-                <p>Shafeeq posted one AI talking-head video as a story. Someone at HiLite saw it, and he got a residence project.</p>
-              </article>
-              <article class="card">
-                <button type="button" class="res-thumb" data-img="/assets/images/brochure-architects/res-visibility.webp" data-alt="Architectural reel bringing client and architect inquiries">
-                  <img src="/assets/images/brochure-architects/res-visibility.webp" alt="Architectural tower AI reel example" width="720" height="1280" loading="lazy" decoding="async">
-                </button>
-                <p class="card-kicker">02 · VISIBILITY</p>
-                <h3>Architects asked how</h3>
-                <p>One AI video brought architects into our inbox asking how it was done.</p>
-              </article>
-              <article class="card dark">
-                <button type="button" class="res-thumb" data-img="/assets/images/brochure-architects/res-time.webp" data-alt="Mountain residence walkthrough rendered in minutes">
-                  <img src="/assets/images/brochure-architects/res-time.webp" alt="Architectural villa AI video rendered in under 10 minutes" width="960" height="540" loading="lazy" decoding="async">
-                </button>
-                <p class="card-kicker">03 · TIME</p>
-                <h3>2 days to 10 min free</h3>
-                <p>A 20-second video that took two days of rendering now takes under 10 minutes.</p>
-              </article>
-            </div>
-            <p class="lead" style="font-size:16px"><strong>And it cost nothing:</strong> Shafeeq's video was made on Flow at zero cost.</p>
-
-            <div class="student-callout">
-              <button type="button" class="student-photo" data-img="/assets/images/brochure-architects/student-working-pro.webp" data-alt="Student testimonial: Working professional sharing Raise AI results">
-                <img src="/assets/images/brochure-architects/student-working-pro.webp" alt="Raise AI student sharing his experience" width="720" height="1280" loading="lazy" decoding="async">
-              </button>
-              <div style="display:flex;flex-direction:column;gap:8px">
-                <p class="eyebrow">FROM OUR STUDENTS</p>
-                <h3>"Can I really learn this this fast?" <span class="kw">They did.</span></h3>
-                <p>Working professionals, many new to AI, making AI videos after learning with us. Hear it from them, not from us.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-media">
-            <div class="vframe" role="button" tabindex="0" data-yt="P7yugr-0sFo" aria-label="Play video: Shafeeq student story">
-              <img src="/assets/images/testimonials/testi_shafeeq.webp" alt="Interior designer Shafeeq sharing his Raise AI result" width="540" height="960" loading="lazy" decoding="async">
-              <span class="top-tag">Shafeeq · Interior Designer</span>
-              <span class="play-badge">
-                <span class="play-ic" aria-hidden="true">
-                  <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
-                </span>
-                <span>Watch Shafeeq's story</span>
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3B. THE COURSE (5-STAGE PIPELINE, SLIDE 18) -->
-    <section class="sec" id="course-flow" aria-labelledby="course-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">THE COURSE · AI ARCHITECT COURSE</p>
-          <h2 id="course-h">A course, not a service. <span class="kw">You learn to do it yourself.</span></h2>
-        </div>
-        <div class="grid-5">
-          <article class="card">
-            <span class="num">1</span>
-            <h3>Image Pitching</h3>
-            <p>Brief stage: the finished home on the client's real plot.</p>
-          </article>
-          <article class="card">
-            <span class="num">2</span>
-            <h3>AI Floor planning</h3>
-            <p>Concept stage: a plan or sketch into a 3D walkthrough link.</p>
-          </article>
-          <article class="card">
-            <span class="num">3</span>
-            <h3>Co-director</h3>
-            <p>3D views stage: walkthrough videos, with our co-director.</p>
-          </article>
-          <article class="card">
-            <span class="num">4</span>
-            <h3>Video Control</h3>
-            <p>Approval stage: your exact materials in their real room.</p>
-          </article>
-          <article class="card dark">
-            <span class="num">5</span>
-            <h3>Market your studio</h3>
-            <p>Handover: house films and talking-head ads.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. WHAT YOU'LL BE ABLE TO DO (5 MODULES) -->
-    <section class="sec" aria-labelledby="mods-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">WHAT YOU'LL BE ABLE TO DO</p>
-          <h2 id="mods-h">5 practical modules, <span class="kw">plot to marketing</span>.</h2>
-        </div>
-
-        <div class="mods-list">
-          <!-- Module 01 -->
-          <article class="mod-card">
-            <div class="mod-body">
-              <p class="eyebrow">MODULE 01 · BRIEF &amp; SITE VISIT</p>
-              <h3>Image generation and <span class="kw">client impression</span>.</h3>
-              <p>After this module, you can take a photo of an empty plot and show the client their finished home standing on it, in minutes.</p>
-              <ul class="ticks">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Generate AI images in 4K quality and in 360</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Edit real video or image using AI</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Win the client while others are still drawing</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="flow-wrap">
-              <div class="flow-grid">
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m1-plot.webp" data-alt="Step 1: The client's plot photo">
-                  <img src="/assets/images/brochure-architects/m1-plot.webp" alt="Empty plot photo before AI concept" width="960" height="1319" loading="lazy" decoding="async">
-                  <span class="cap">1. Plot <span>→</span></span>
-                </button>
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m1-finished.webp" data-alt="Step 2: Their reference house">
-                  <img src="/assets/images/brochure-architects/m1-finished.webp" alt="Client reference house design" width="960" height="540" loading="lazy" decoding="async">
-                  <span class="cap">2. Reference <span>→</span></span>
-                </button>
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m1-concept.webp" data-alt="Step 3: Their home on the same plot">
-                  <img src="/assets/images/brochure-architects/m1-concept.webp" alt="Finished dream house placed directly on the client's plot" width="960" height="540" loading="lazy" decoding="async">
-                  <span class="cap">3. Same plot <span>✓</span></span>
-                </button>
-              </div>
-              <p class="small-note">Tap any stage to zoom. Plot photo → Reference house → Their home on the same plot.</p>
-            </div>
-          </article>
-
-          <!-- Module 02 -->
-          <article class="mod-card">
-            <div class="mod-body">
-              <p class="eyebrow">MODULE 02 · AI FLOOR PLANS</p>
-              <h3>Create AI floor plans with tools like <span class="kw">Blender and Claude</span>.</h3>
-              <p>Turn standard floor plans into interactive experiences using free tools—built for multiple purposes across your client presentations and 3D workflow.</p>
-              <ul class="ticks">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Show the floor plan in a more detailed and interactive way</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Easy to share and communicate — high chance of referrals and new clients</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Help clients understand the house completely for fewer 3D changes later</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="media-slot">
-              <div class="flow-grid-2">
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m2-floorplan.webp" data-alt="Normal 2D floor plan before AI conversion">
-                  <img src="/assets/images/brochure-architects/m2-floorplan.webp" alt="Normal flat 2D architectural floor plan" width="545" height="657" loading="lazy" decoding="async" style="object-fit:contain;background:#fff">
-                  <span class="cap">Normal floor plan <span>→</span></span>
-                </button>
-                <div class="vframe wide" role="button" tabindex="0" data-yt="-1QdBpP5sXY" data-wide="1" aria-label="Play video: NUA Residence 3D walkthrough">
-                  <img src="/assets/images/brochure-architects/m2-nua-3d.webp" alt="NUA Residence 3D architectural model walkthrough" width="640" height="360" loading="lazy" decoding="async">
-                  <span class="top-tag">5x AI 3D plan · NUA Residence</span>
-                  <span class="play-badge">
-                    <span class="play-ic" aria-hidden="true">
-                      <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
-                    </span>
-                    <span>Watch 3D walkthrough</span>
-                  </span>
-                </div>
-              </div>
-              <div class="callout" style="width:100%">
-                <strong>Normal floor plan → AI floor plan that can charge 5x more.</strong>
-                Clients open this interactive draft 3D walkthrough link to explore the space and share what changes they want before you finalize the 3D model.
-                <div style="margin-top:12px">
-                  <a class="top-cta" href="https://claude.ai/artifact/5YqNqveQGjX1HKCQDiDpyz" target="_blank" rel="noopener">Open interactive 3D walkthrough</a>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 03 -->
-          <article class="mod-card">
-            <div class="mod-body">
-              <p class="eyebrow">MODULE 03 · BECOME AN AI EXPERT</p>
-              <h3>You direct, <span class="kw">AI engineers</span> the video.</h3>
-              <p>Do all the complex prompting in the easiest and fastest way, without missing anything—complete the whole process under 30 minutes.</p>
-              <ul class="ticks">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Any complex or narrating video in the fastest way</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Speak in your own language (Malayalam or English)</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Very easy and simple to learn and implement</span>
-                </li>
-              </ul>
-              <div class="callout">
-                <strong>Your AI co-director (with multiple skills).</strong> Describe the shot in Malayalam or English. It asks what it needs, then writes the right prompt for that engine.
-              </div>
-            </div>
-
-            <div class="media-slot">
-              <div class="vframe wide" role="button" tabindex="0" data-yt="j7bSWANj43I" data-wide="1" aria-label="Play video: Module 03 AI talking-head video">
-                <img src="https://i.ytimg.com/vi/j7bSWANj43I/maxresdefault.jpg" alt="AI talking-head video presented in a finished living room" width="1280" height="720" loading="lazy" decoding="async" style="object-fit:cover">
-                <span class="top-tag">Module 03 · 16:9</span>
-                <span class="play-badge">
-                  <span class="play-ic" aria-hidden="true">
-                    <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
-                  </span>
-                  <span>Watch the video</span>
-                </span>
-              </div>
-              <div class="flow-grid-2">
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m3-before-render.webp" data-alt="Before: SketchUp or Lumion static render view">
-                  <img src="/assets/images/brochure-architects/m3-before-render.webp" alt="Before: SketchUp or Lumion still render" width="960" height="536" loading="lazy" decoding="async">
-                  <span class="cap">Before · Still view <span>→</span></span>
-                </button>
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m3-after-codirector.webp" data-alt="After: Co-Director AI walkthrough presenter video">
-                  <img src="/assets/images/brochure-architects/m3-after-codirector.webp" alt="After: Co-Director AI walkthrough presenter" width="960" height="540" loading="lazy" decoding="async">
-                  <span class="cap">After · &lt;30 min AI video <span>✓</span></span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 04 -->
-          <article class="mod-card is-vert">
-            <div class="mod-body">
-              <p class="eyebrow">MODULE 04 · VIDEO CONTROL</p>
-              <h3>Copy anyone you want, learn the <span class="kw">best models</span>.</h3>
-              <p>After this module, you can put your own designed interior into a real empty room, in a photo or a video—showing the exact tile, ceiling and lights the client approved before anything is broken.</p>
-              <ul class="ticks">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span><strong>Google Flow</strong>: free to start, best for talking heads and Malayalam</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span><strong>Kling</strong>: smooth architectural camera motion</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span><strong>Seedance</strong>: top quality and longer clips</span>
-                </li>
-              </ul>
-              <div class="flow-grid" aria-label="Three AI video models compared">
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m4-flow.webp" data-alt="Google Flow AI architectural video output">
-                  <img src="/assets/images/brochure-architects/m4-flow.webp" alt="Google Flow architectural lawn video preview" width="960" height="540" loading="lazy" decoding="async">
-                  <span class="cap">Google Flow <span>↗</span></span>
-                </button>
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m4-kling.webp" data-alt="Kling AI architectural camera motion output">
-                  <img src="/assets/images/brochure-architects/m4-kling.webp" alt="Kling AI faceted architectural tower preview" width="720" height="1280" loading="lazy" decoding="async">
-                  <span class="cap">Kling <span>↗</span></span>
-                </button>
-                <button type="button" class="flow-step" data-img="/assets/images/brochure-architects/m4-seedance.webp" data-alt="Seedance interior room renovation output">
-                  <img src="/assets/images/brochure-architects/m4-seedance.webp" alt="Seedance interior transformation preview" width="630" height="360" loading="lazy" decoding="async">
-                  <span class="cap">Seedance <span>↗</span></span>
-                </button>
-              </div>
-            </div>
-
-            <div class="hero-media">
-              <div class="vframe" role="button" tabindex="0" data-yt="S53clheypGg" aria-label="Play video: Module 04 snap and control demo">
-                <img src="/assets/images/brochure-architects/m4-snap-control.webp" alt="Snap and control empty office transformation demo" width="720" height="1280" loading="lazy" decoding="async">
-                <span class="top-tag">Module 04</span>
-                <span class="play-badge">
-                  <span class="play-ic" aria-hidden="true">
-                    <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
-                  </span>
-                  <span>Watch demo</span>
-                </span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 05 -->
-          <article class="mod-card is-vert">
-            <div class="mod-body">
-              <p class="eyebrow">MODULE 05 · IN TO FLOW</p>
-              <h3>Tool mastery and <span class="kw">marketing studio</span>.</h3>
-              <p>After this module, you can turn a finished project into marketing that brings clients to you.</p>
-              <ul class="ticks">
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Talking-head ads with your own AI character, in Malayalam</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Narrated walkthrough films, real-estate style</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Consistent image sets: the same house and people in every shot</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Flow's free tools, so much of this costs you nothing</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#EEF3FF" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Handover videos the client proudly shares</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="hero-media">
-              <div class="vframe" role="button" tabindex="0" data-yt="Tpwx3koiucY" aria-label="Play video: Shafeeq AI talking-head ad">
-                <img src="/assets/images/brochure-architects/m5-shafeeq.webp" alt="Shafeeq AI talking-head architectural marketing video" width="720" height="1280" loading="lazy" decoding="async">
-                <span class="top-tag">Module 05</span>
-                <span class="play-badge">
-                  <span class="play-ic" aria-hidden="true">
-                    <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg>
-                  </span>
-                  <span>Watch talking-head ad</span>
-                </span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. HOW YOU'LL LEARN -->
-    <section class="sec" aria-labelledby="learn-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">HOW YOU'LL LEARN</p>
-          <h2 id="learn-h">All of this in just <span class="kw">10 days</span>. With 0% risk.</h2>
-        </div>
-        <div class="grid-4">
-          <article class="card">
-            <span class="num">01</span>
-            <h3>Recorded class</h3>
-            <p>About 2 hours, watched when it suits you.</p>
-          </article>
-          <article class="card">
-            <span class="num">02</span>
-            <h3>Refund policy</h3>
-            <p>100% risk-free. Try Class 1 first—full refund before Class 2 if it's not for you.</p>
-          </article>
-          <article class="card">
-            <span class="num">03</span>
-            <h3>Live Q&amp;A</h3>
-            <p>Google Meet at 9 PM on alternate days, reviewing your work.</p>
-          </article>
-          <article class="card blue">
-            <span class="num">04</span>
-            <h3>Lifetime access</h3>
-            <p>Every class and Q&amp;A recorded, to rewatch anytime.</p>
-          </article>
-        </div>
-
-        <div class="sched-grid" aria-label="10-day course rhythm">
-          <div class="sched-card">
-            <span class="days">Days 1–2</span>
-            <b>01 · Pitch the dream</b>
-            <p class="rhythm">Plot photo to finished home · Live Q&amp;A at 9 PM</p>
-          </div>
-          <div class="sched-card">
-            <span class="days">Days 3–4</span>
-            <b>02 · Plan to 3D</b>
-            <p class="rhythm">Floor plan to 3D walkthrough · Live Q&amp;A at 9 PM</p>
-          </div>
-          <div class="sched-card">
-            <span class="days">Days 5–6</span>
-            <b>03 · 3D to video</b>
-            <p class="rhythm">Walkthroughs in any engine · Live Q&amp;A at 9 PM</p>
-          </div>
-          <div class="sched-card">
-            <span class="days">Days 7–8</span>
-            <b>04 · Snap &amp; control</b>
-            <p class="rhythm">Exact materials in real rooms · Live Q&amp;A at 9 PM</p>
-          </div>
-          <div class="sched-card">
-            <span class="days">Days 9–10</span>
-            <b>05 · Market studio</b>
-            <p class="rhythm">House films &amp; talking-head ads · Final review at 9 PM</p>
-          </div>
-        </div>
-
-        <p class="small-note">Not clear after 10 days? We extend your support.</p>
-      </div>
-    </section>
-
-    <!-- 7. ISN'T THIS JUST CHATGPT? -->
-    <section class="sec" aria-labelledby="gpt-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">QUALITY &amp; POSITIONING</p>
-          <h2 id="gpt-h">"Isn't this just <span class="kw">ChatGPT</span>?"</h2>
-          <p class="lead">Clients undervalue AI work mostly because of how it's delivered. Three things change that:</p>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <span class="num">01</span>
-            <h3>Video from your model</h3>
-            <p>A walkthrough built on your own 3D model is something no client can make in ChatGPT.</p>
-          </article>
-          <article class="card">
-            <span class="num">02</span>
-            <h3>Professional delivery</h3>
-            <p>Send it inside a proper presentation or PDF, never as a loose image on WhatsApp.</p>
-          </article>
-          <article class="card blue">
-            <span class="num">03</span>
-            <h3>Honest framing</h3>
-            <p>Say it's AI, used to show the concept quickly. Final detailing stays in your model.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. THE MARKET IS CHANGING (SLIDE 23) -->
-    <section class="sec" aria-labelledby="market-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">THE MARKET IS CHANGING</p>
-          <h2 id="market-h">Architecture firms are moving to AI, <span class="kw">fast</span>.</h2>
-          <p class="lead">Share of UK architecture practices using AI:</p>
-        </div>
-
-        <div class="market-layout">
-          <div class="chart" aria-label="Share of UK architecture practices using AI from 2024 to 2026">
-            <div class="barrow">
-              <span class="lbl">2024</span>
-              <div class="track"><div class="fill y24">31%</div></div>
-            </div>
-            <div class="barrow">
-              <span class="lbl">2025</span>
-              <div class="track"><div class="fill y25">59%</div></div>
-            </div>
-            <div class="barrow">
-              <span class="lbl">2026</span>
-              <div class="track"><div class="fill y26">74%</div></div>
-            </div>
-            <p class="small-note">Sources: RIBA AI Reports 2025 and 2026 (2026 figure: AI used on most projects); Chaos &amp; Architizer survey of ~800 architects (2026).</p>
-          </div>
-
-          <div style="display:flex;flex-direction:column;gap:16px">
-            <article class="card">
-              <p class="big-num">74%</p>
-              <p>of architects worldwide use AI tools in their daily work.</p>
-            </article>
-            <article class="card">
-              <p class="big-num">86%</p>
-              <p>of those users say it saves time.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8B. THE CHOICE IS YOURS (SLIDE 24) -->
-    <section class="sec" aria-labelledby="choice-h">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="eyebrow">THE CHOICE IS YOURS</p>
-          <h2 id="choice-h">With Raise AI vs. <span class="kw">Without AI</span>.</h2>
-        </div>
-
-        <div class="choice-grid">
-          <article class="choice-card">
-            <div>
-              <p class="eyebrow" style="color:var(--muted)">WITHOUT THE COURSE</p>
-              <h3>Falling behind the market</h3>
-            </div>
-            <ul class="cmp-list">
-              <li class="cmp-item">
-                <span class="cmp-ic bad" aria-hidden="true">×</span>
-                <div>
-                  <strong>Slow workflows lose bids</strong>
-                  <span>Weeks of manual work while AI firms deliver concepts in hours.</span>
-                </div>
-              </li>
-              <li class="cmp-item">
-                <span class="cmp-ic bad" aria-hidden="true">×</span>
-                <div>
-                  <strong>Outpaced by AI-native grads</strong>
-                  <span>New graduates already produce studio-grade renders on day one.</span>
-                </div>
-              </li>
-              <li class="cmp-item">
-                <span class="cmp-ic bad" aria-hidden="true">×</span>
-                <div>
-                  <strong>Days spent rendering</strong>
-                  <span>Stuck with 2-day render cycles and high software overhead.</span>
-                </div>
-              </li>
-              <li class="cmp-item">
-                <span class="cmp-ic bad" aria-hidden="true">×</span>
-                <div>
-                  <strong>Growing career risk</strong>
-                  <span>74% of architects use AI daily; refusing to upskill risks replacement.</span>
-                </div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="choice-card is-dark">
-            <div>
-              <p class="eyebrow" style="color:#E2E8F0">WITH RAISE AI</p>
-              <h3>Client-ready in 10 days</h3>
-            </div>
-            <ul class="cmp-list">
-              <li class="cmp-item">
-                <span class="cmp-ic good" aria-hidden="true">✓</span>
-                <div>
-                  <strong>10x faster delivery</strong>
-                  <span>Cut 2-day rendering down to under 10 minutes at zero cost on Flow.</span>
-                </div>
-              </li>
-              <li class="cmp-item">
-                <span class="cmp-ic good" aria-hidden="true">✓</span>
-                <div>
-                  <strong>Win high-value clients</strong>
-                  <span>Stand out with AI talking-head videos and studio-grade renders.</span>
-                </div>
-              </li>
-              <li class="cmp-item">
-                <span class="cmp-ic good" aria-hidden="true">✓</span>
-                <div>
-                  <strong>5 practical modules + bots</strong>
-                  <span>Plot-to-marketing workflows, co-director bots, and Google AI Pro included.</span>
-                </div>
-              </li>
-              <li class="cmp-item">
-                <span class="cmp-ic good" aria-hidden="true">✓</span>
-                <div>
-                  <strong>Zero-risk guarantee</strong>
-                  <span>7-day full refund in writing if you don't see results.</span>
-                </div>
-              </li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. EVERYTHING YOU GET -->
-    <section class="sec" aria-labelledby="stack-h">
-      <div class="wrap">
-        <div class="stack-layout">
-          <div>
-            <p class="eyebrow" style="margin-bottom:14px">EVERYTHING YOU GET</p>
-            <div class="stack">
-              <div class="srow"><span class="t">5 practical modules, plot to marketing</span><span class="v">₹22,000</span></div>
-              <div class="srow"><span class="t">Co-director bot for every engine</span><span class="v">₹4,999</span></div>
-              <div class="srow"><span class="t">1 month Google AI Pro, paid by Raise AI</span><span class="v">₹1,950</span></div>
-              <div class="srow"><span class="t">Live Q&amp;A and assignment reviews</span><span class="v">₹15,500</span></div>
-              <div class="srow"><span class="t">Lifetime access to every recording</span><span class="v">₹2,500</span></div>
-              <div class="srow"><span class="t">Founding-member community access</span><span class="v">₹2,500</span></div>
-              <div class="srow total"><span class="t">Total value</span><span class="v">₹49,449</span></div>
-            </div>
-          </div>
-
-          <div class="sec-head">
-            <h2 id="stack-h">Built to make you <span class="kw">client-ready</span> in 10 days.</h2>
-            <p class="lead">Every item is something you'll use on real projects, not theory.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. PRICE -->
-    <section class="sec" aria-labelledby="price-h">
-      <div class="wrap narrow">
-        <div class="price-card">
-          <p class="pill" style="align-self:center">Founding batch · 9 of 10 seats left</p>
-          <h2 id="price-h">Join as a <span class="kw">founding member</span></h2>
-          <p class="was">₹49,449</p>
-          <div class="now-row">
-            <p class="now">₹14,449</p>
-            <span class="off-badge">70% off</span>
-          </div>
-          <p class="lead" style="max-width:46ch">Everything in the full course, plus direct access to Hadhi in a small batch, and a say in shaping what comes next.</p>
-          <p class="small-note" style="text-align:center;margin:-4px 0 0">You'll get 1 month of Google AI Pro free in this course, paid by Raise AI.</p>
-          <a class="btn" href="#checkout">
+        <p class="sub">A 10-day hands-on program for architects and interior designers. Show clients their home on their own plot, walk them through it in 3D, and win projects with video. <strong>Includes 1 month Google AI Pro, paid by Raise AI.</strong></p>
+        <div class="hero-actions">
+          <a class="btn on-blue" href="#checkout">
             <span>Hold your seat · ₹499</span>
             <span class="arr" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="#15171B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </span>
+          </a>
+          <a class="btn-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+            </svg>
+            <span>Ask on WhatsApp</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 11. ZERO RISK -->
-    <section class="sec" aria-labelledby="risk-h">
+    <!-- 2. WHITE RESULTS BAND -->
+    <section class="band" aria-labelledby="res-h">
       <div class="wrap">
-        <p class="eyebrow" style="margin-bottom:-10px">ZERO RISK FOR YOU</p>
-        <div class="refund">
-          <p class="q">Don't like it? Can't keep up? Any issue at all?</p>
-          <h2 id="risk-h" class="head">Try Class 1. Not for you? <span class="hl">Full refund, no questions asked.</span></h2>
-          <p class="terms">
-            <span>Terms apply:</span>
-            <a href="/terms/">Terms &amp; Conditions</a>
-            <span>·</span>
-            <a href="/refund/">Refund Policy</a>
-          </p>
+        <p class="label">RESULTS</p>
+        <h2 class="h2" id="res-h">Real work. <span class="g-blue">Proven client results.</span></h2>
+
+        <div class="stats">
+          <div class="stat k">
+            <p class="n">1 video</p>
+            <p class="t">Won Shafeeq a HiLite residence project</p>
+          </div>
+          <div class="stat b">
+            <p class="n">&lt;10 min</p>
+            <p class="t">Down from 2 days of rendering</p>
+          </div>
+          <div class="stat k">
+            <p class="n">₹0</p>
+            <p class="t">Cost to produce on Google Flow</p>
+          </div>
+          <div class="stat b">
+            <p class="n">5×</p>
+            <p class="t">Value on AI interactive floor plans</p>
+          </div>
         </div>
-        <p class="lead">Day 1 is your test day—tell us before Class 2 for a full refund, or if you can't create results like these in 7 days. It's all in a written agreement. <strong>All the risk is on us.</strong></p>
+
+        <div class="res-grid">
+          <article class="res-card">
+            <div class="res-thumb" role="button" tabindex="0" data-yt="P7yugr-0sFo" aria-label="Play video: Shafeeq student story">
+              <img src="/assets/images/testimonials/testi_shafeeq.webp" alt="Interior designer Shafeeq sharing his HiLite client result" width="540" height="960" loading="lazy" decoding="async" style="object-position:center 20%">
+              <span class="play-pill">
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                <span>Watch Shafeeq's story</span>
+              </span>
+            </div>
+            <h3>Won a HiLite project</h3>
+            <p>Shafeeq posted one AI talking-head video as a story. Someone at HiLite saw it, and he won a residence project.</p>
+          </article>
+
+          <article class="res-card">
+            <div class="res-thumb" role="button" tabindex="0" data-yt="k_Mza9V6pI0" data-wide="1" aria-label="Play video: Raise Designers resort architectural promo">
+              <img src="https://i.ytimg.com/vi/k_Mza9V6pI0/maxresdefault.jpg" alt="Raise Designers resort architectural ad promo" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="play-pill">
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                <span>Watch Raise Designers</span>
+              </span>
+            </div>
+            <h3>Architects asked how</h3>
+            <p>Studio-grade resort and residence promos that bring architects and clients directly into your inbox.</p>
+          </article>
+
+          <article class="res-card dark-card">
+            <div class="res-thumb" role="button" tabindex="0" data-yt="UswcX5o62yo" data-wide="1" aria-label="Play video: House promo architectural showcase">
+              <img src="https://i.ytimg.com/vi/UswcX5o62yo/maxresdefault.jpg" alt="House promo architectural AI walkthrough showcase" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="play-pill">
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                <span>Watch House Promo</span>
+              </span>
+            </div>
+            <h3>2 days to 10 min free</h3>
+            <p>Turn static SketchUp or Lumion views into natural-lighting walkthrough films in minutes instead of days.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 12. HOW TO JOIN -->
-    <section class="sec" id="join" aria-labelledby="join-h" style="scroll-margin-top:76px">
+    <!-- 3. BLACK FOMO & CONVERSION BAND (THE MARKET IS CHANGING + THE CHOICE IS YOURS) -->
+    <section class="band dark" aria-labelledby="market-h">
       <div class="wrap">
-        <div class="sec-head">
-          <p class="pill"><i></i>Only 9 of 10 founding seats left · Classes start Monday, 7 Dec 2026</p>
-          <h2 id="join-h">Hold your <span class="kw">seat</span> with ₹499.</h2>
-          <p class="lead">Pay ₹499 today to lock your founding seat. Pay the remaining balance (₹13,950) within 7 days.</p>
+        <p class="label">THE MARKET IS CHANGING</p>
+        <h2 class="h2" id="market-h">Architecture firms are moving to AI, <span class="g-volt">fast.</span></h2>
+
+        <div class="market-layout">
+          <div class="chart" aria-label="Share of UK architecture practices using AI">
+            <p class="label" style="margin-bottom:4px">Share of UK architecture practices using AI</p>
+            <div class="barrow">
+              <span class="lbl">2024</span>
+              <div class="track-bar"><div class="fill y24">31%</div></div>
+            </div>
+            <div class="barrow">
+              <span class="lbl">2025</span>
+              <div class="track-bar"><div class="fill y25">59%</div></div>
+            </div>
+            <div class="barrow">
+              <span class="lbl">2026</span>
+              <div class="track-bar"><div class="fill y26">74%</div></div>
+            </div>
+            <p style="font-size:12px;color:var(--on-dark-muted);margin-top:4px">Sources: RIBA AI Reports 2025 &amp; 2026 (2026: AI used on most projects); Chaos &amp; Architizer survey of ~800 architects (2026).</p>
+          </div>
+
+          <div class="stat-dark-pair">
+            <div class="stat-dark">
+              <p class="big">74%</p>
+              <p>of architects worldwide use AI tools in their daily work.</p>
+            </div>
+            <div class="stat-dark">
+              <p class="big">86%</p>
+              <p>of those users say it saves significant project time.</p>
+            </div>
+          </div>
         </div>
 
-        <ol class="steps">
+        <div class="choice-wrap">
+          <p class="label">THE CHOICE IS YOURS</p>
+          <h2 class="h2">With Raise AI vs. <span class="g-volt">Without AI.</span></h2>
+
+          <div class="choice-grid">
+            <article class="choice-card">
+              <div>
+                <p class="label" style="margin-bottom:6px">WITHOUT THE COURSE</p>
+                <h3>Falling behind the market</h3>
+              </div>
+              <ul class="cmp-list">
+                <li class="cmp-item">
+                  <span class="cmp-ic bad" aria-hidden="true">×</span>
+                  <div>
+                    <strong>Slow workflows lose bids</strong>
+                    <span>Weeks of manual work while AI firms deliver concepts in hours.</span>
+                  </div>
+                </li>
+                <li class="cmp-item">
+                  <span class="cmp-ic bad" aria-hidden="true">×</span>
+                  <div>
+                    <strong>Outpaced by AI-native grads</strong>
+                    <span>New graduates already produce studio-grade renders on day one.</span>
+                  </div>
+                </li>
+                <li class="cmp-item">
+                  <span class="cmp-ic bad" aria-hidden="true">×</span>
+                  <div>
+                    <strong>Days spent rendering</strong>
+                    <span>Stuck with 2-day render cycles and high software overhead.</span>
+                  </div>
+                </li>
+                <li class="cmp-item">
+                  <span class="cmp-ic bad" aria-hidden="true">×</span>
+                  <div>
+                    <strong>Growing career risk</strong>
+                    <span>74% of architects use AI daily; waiting to upskill risks falling behind.</span>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <article class="choice-card win">
+              <div>
+                <p class="label" style="color:var(--lime);margin-bottom:6px">WITH RAISE AI</p>
+                <h3>Client-ready in 10 days</h3>
+              </div>
+              <ul class="cmp-list">
+                <li class="cmp-item">
+                  <span class="cmp-ic good" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>10x faster delivery</strong>
+                    <span>Cut 2-day rendering down to under 10 minutes at zero cost on Flow.</span>
+                  </div>
+                </li>
+                <li class="cmp-item">
+                  <span class="cmp-ic good" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Win high-value clients</strong>
+                    <span>Stand out with AI talking-head videos and studio-grade promos.</span>
+                  </div>
+                </li>
+                <li class="cmp-item">
+                  <span class="cmp-ic good" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>5 practical modules + bots</strong>
+                    <span>Plot-to-marketing workflows, Co-Director bots, and Google AI Pro included.</span>
+                  </div>
+                </li>
+                <li class="cmp-item">
+                  <span class="cmp-ic good" aria-hidden="true">✓</span>
+                  <div>
+                    <strong>Zero-risk guarantee</strong>
+                    <span>7-day full refund in writing if you don't see results.</span>
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SOFT GREY MODULES GRID (Exact .m cards from raiseai.in/brochure/) -->
+    <section class="band modules" id="modules" aria-labelledby="mod-h">
+      <div class="wrap">
+        <p class="label">WHAT YOU WILL LEARN · 5 PRACTICAL MODULES</p>
+        <h2 class="h2" id="mod-h">5 modules. <span class="g-blue">Plot to marketing.</span></h2>
+
+        <div class="mods">
+          <!-- Module 01 -->
+          <article class="m">
+            <div class="media-col">
+              <div class="frame still" aria-label="Module 01 plot to finished home stages">
+                <span class="num">01</span>
+                <button type="button" data-img="/assets/images/brochure-architects/m1-plot.webp" data-alt="1. Client's empty plot photo">
+                  <img src="/assets/images/brochure-architects/m1-plot.webp" alt="Empty plot photo" width="960" height="1319" loading="lazy" decoding="async">
+                  <span class="step-tag">1. Plot</span>
+                </button>
+                <button type="button" data-img="/assets/images/brochure-architects/m1-finished.webp" data-alt="2. Client reference house">
+                  <img src="/assets/images/brochure-architects/m1-finished.webp" alt="Reference house design" width="960" height="540" loading="lazy" decoding="async">
+                  <span class="step-tag">2. Reference</span>
+                </button>
+                <button type="button" data-img="/assets/images/brochure-architects/m1-concept.webp" data-alt="3. Finished home on the exact plot">
+                  <img src="/assets/images/brochure-architects/m1-concept.webp" alt="Finished house placed on client's plot" width="960" height="540" loading="lazy" decoding="async">
+                  <span class="step-tag">3. Same plot ✓</span>
+                </button>
+              </div>
+              <p style="font-size:11px;color:var(--ink-muted);text-align:center">Tap any stage to zoom</p>
+            </div>
+            <div class="body">
+              <p class="days">Days 1–2 · Brief &amp; Site Visit</p>
+              <h3>Image generation and client impression</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Take an empty plot photo and show the finished home on it in minutes</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Generate AI images in 4K quality and 360° views</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Edit real video or image with AI to win clients while others are still drawing</span></li>
+              </ul>
+              <div class="ship">
+                <small>You ship</small>
+                <p>The client's finished home rendered directly on their real plot.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Module 02 -->
+          <article class="m is-wide">
+            <div class="media-col">
+              <div class="frame wide" role="button" tabindex="0" data-yt="-1QdBpP5sXY" data-wide="1" aria-label="Play module 02 video: NUA Residence 3D walkthrough">
+                <span class="num">02</span>
+                <img src="/assets/images/brochure-architects/m2-nua-3d.webp" alt="NUA Residence interactive 3D walkthrough preview" width="640" height="360" loading="lazy" decoding="async">
+                <span class="play-pill">
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                  <span>Watch NUA 3D walkthrough</span>
+                </span>
+              </div>
+              <div class="mod-sub-actions">
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m2-floorplan.webp" data-alt="Normal 2D floor plan before interactive 3D upgrade">View 2D Floor Plan</button>
+                <a class="mini-link" href="https://claude.ai/artifact/5YqNqveQGjX1HKCQDiDpyz" target="_blank" rel="noopener">Open 3D Artifact ↗</a>
+              </div>
+            </div>
+            <div class="body">
+              <p class="days">Days 3–4 · AI Floor Plans</p>
+              <h3>AI floor plans with Blender &amp; Claude</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Turn normal plans into interactive AI 3D walkthroughs (charge 5× more)</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Easy link to share and get client approvals with fewer 3D changes later</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Show layout details interactively for faster referrals</span></li>
+              </ul>
+              <div class="ship">
+                <small>You ship</small>
+                <p>A shareable interactive 3D walkthrough link from your floor plan.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Module 03 -->
+          <article class="m is-wide">
+            <div class="media-col">
+              <div class="frame wide" role="button" tabindex="0" data-yt="UswcX5o62yo" data-wide="1" aria-label="Play module 03 video: House promo architectural walkthrough">
+                <span class="num">03</span>
+                <img src="https://i.ytimg.com/vi/UswcX5o62yo/maxresdefault.jpg" alt="House promo Co-Director AI walkthrough video" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="play-pill">
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                  <span>Watch House Promo</span>
+                </span>
+              </div>
+              <div class="mod-sub-actions">
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m3-before-render.webp" data-alt="Before: SketchUp or Lumion static view">Before: Static View</button>
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m3-after-codirector.webp" data-alt="After: Co-Director presenter walkthrough video">After: Presenter View</button>
+              </div>
+            </div>
+            <div class="body">
+              <p class="days">Days 5–6 · Co-Director</p>
+              <h3>You direct, AI engineers the video</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Turn SketchUp/Lumion renders into cinematic walkthroughs under 30 min</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Speak in Malayalam or English—our Co-Director bot writes the exact prompt</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Handle any complex or narrated architectural video effortlessly</span></li>
+              </ul>
+              <div class="ship">
+                <small>You ship</small>
+                <p>Full AI house walkthroughs from static renders in under 30 minutes.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Module 04 -->
+          <article class="m">
+            <div class="media-col">
+              <div class="frame" role="button" tabindex="0" data-yt="S53clheypGg" aria-label="Play module 04 video: Snap and material control demo">
+                <span class="num">04</span>
+                <img src="/assets/images/brochure-architects/m4-snap-control.webp" alt="Snap and material control in real empty room demo" width="720" height="1280" loading="lazy" decoding="async">
+                <span class="play-pill">
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                  <span>Watch Demo</span>
+                </span>
+              </div>
+            </div>
+            <div class="body">
+              <p class="days">Days 7–8 · Video Control</p>
+              <h3>Copy anyone &amp; learn the best models</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Put your exact tiles, ceiling &amp; lights into a client's real empty room video</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span><strong>Google Flow</strong>: free to start, best for snaps &amp; Malayalam voice</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span><strong>Kling &amp; Seedance</strong>: smooth architectural camera motion &amp; longer luxury clips</span></li>
+              </ul>
+              <div class="mod-sub-actions">
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-flow.webp" data-alt="Google Flow preview">Flow</button>
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-kling.webp" data-alt="Kling camera motion preview">Kling</button>
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-seedance.webp" data-alt="Seedance interior transformation preview">Seedance</button>
+              </div>
+              <div class="ship">
+                <small>You ship</small>
+                <p>Approval videos showing your exact interior finishes in their real room.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Module 05 -->
+          <article class="m is-wide" style="grid-column: 1 / -1;">
+            <div class="media-col">
+              <div class="frame wide" role="button" tabindex="0" data-yt="k_Mza9V6pI0" data-wide="1" aria-label="Play module 05 video: Raise Designers resort architectural promo">
+                <span class="num">05</span>
+                <img src="https://i.ytimg.com/vi/k_Mza9V6pI0/maxresdefault.jpg" alt="Raise Designers architectural studio marketing promo" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="play-pill">
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
+                  <span>Watch Raise Designers</span>
+                </span>
+              </div>
+            </div>
+            <div class="body">
+              <p class="days">Days 9–10 · In to Flow &amp; Marketing Studio</p>
+              <h3>Tool mastery and studio marketing</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Talking-head ads with your own AI character in Malayalam</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Narrated real-estate style house films &amp; resort architectural promos</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Consistent image sets &amp; handover videos clients proudly share (built free on Flow)</span></li>
+              </ul>
+              <div class="ship">
+                <small>You ship</small>
+                <p>A complete architectural studio ad &amp; narrated house film ready to win clients.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Included Tools & Perk Banners (from raiseai.in/brochure/) -->
+        <div class="bonus">
+          <p class="tag">Custom Prompt Bot Included</p>
+          <h3>Your AI Co-Director (Malayalam &amp; English)</h3>
+          <p>Tell it the shot you want in simple Malayalam or English. It asks what details it needs, then generates the exact prompt tailored for Google Flow, Kling, or Seedance—included free for founding batch members.</p>
+        </div>
+
+        <div class="bonus bonus-dark">
+          <p class="tag" style="color:var(--blue-hi)">Founding Batch Perk</p>
+          <h3 style="display:flex;align-items:center;flex-wrap:wrap;gap:10px">1 Month Google AI Pro <span class="pill-paid">Paid by Raise AI</span></h3>
+          <p style="color:var(--on-dark)">Raise AI covers your first month of Google AI Pro (worth ₹1,950) directly inside this course—so you get full access to the AI tools covered in class without paying extra out of pocket.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DARK 10-DAY TIMELINE + BLUE EXIT CARD -->
+    <section class="band dark" aria-labelledby="sch-h">
+      <div class="wrap narrow">
+        <p class="label">HOW YOU'LL LEARN · TIMING &amp; SCHEDULE</p>
+        <h2 class="h2" id="sch-h">5 rounds of <span class="g-volt">learn, then live.</span></h2>
+        <p class="lead">Batch starts <strong style="color:#fff">Tuesday, 8 Dec 2026</strong>. Each module takes two days: watch the ~2-hour recorded class on your time, then join the 9:00 PM live Google Meet session for work reviews and Q&amp;A.</p>
+
+        <div class="legend">
+          <span><i style="background:var(--char2)"></i>Recorded (~2 hrs) + build</span>
+          <span><i style="background:var(--blue)"></i>Live Q&amp;A · 9:00 PM</span>
+        </div>
+
+        <ol class="timeline">
           <li>
-            <span class="num">01</span>
-            <div><b>Pay ₹499 now to hold your founding seat</b></div>
+            <span class="dot"></span>
+            <p class="mod">Module 01 · Days 1–2</p>
+            <p class="ttl">Pitch the Dream (Plot to Finished Home)</p>
+            <div class="pair">
+              <div class="day rec"><b>Day 1 · Tue, 8 Dec</b><span>Watch + plot concept</span></div>
+              <div class="day live"><b>Day 2 · Wed, 9 Dec</b><span>Live Q&amp;A 9 PM</span></div>
+            </div>
           </li>
           <li>
-            <span class="num">02</span>
-            <div><b>Pay the balance (₹13,950) within 7 days</b></div>
+            <span class="dot"></span>
+            <p class="mod">Module 02 · Days 3–4</p>
+            <p class="ttl">Plan to 3D (AI Floor Plans)</p>
+            <div class="pair">
+              <div class="day rec"><b>Day 3 · Thu, 10 Dec</b><span>Watch + 3D link</span></div>
+              <div class="day live"><b>Day 4 · Fri, 11 Dec</b><span>Live Q&amp;A 9 PM</span></div>
+            </div>
           </li>
           <li>
-            <span class="num">03</span>
-            <div><b>Classes start Monday, 7 Dec 2026</b></div>
+            <span class="dot"></span>
+            <p class="mod">Module 03 · Days 5–6</p>
+            <p class="ttl">3D to Video (Co-Director Walkthroughs)</p>
+            <div class="pair">
+              <div class="day rec"><b>Day 5 · Sat, 12 Dec</b><span>Watch + walkthrough</span></div>
+              <div class="day live"><b>Day 6 · Sun, 13 Dec</b><span>Live Q&amp;A 9 PM</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <p class="mod">Module 04 · Days 7–8</p>
+            <p class="ttl">Snap &amp; Control (Flow, Kling, Seedance)</p>
+            <div class="pair">
+              <div class="day rec"><b>Day 7 · Mon, 14 Dec</b><span>Watch + room control</span></div>
+              <div class="day live"><b>Day 8 · Tue, 15 Dec</b><span>Live Q&amp;A 9 PM</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <p class="mod">Module 05 · Days 9–10</p>
+            <p class="ttl">Market Your Studio (House Films &amp; Ads)</p>
+            <div class="pair">
+              <div class="day rec"><b>Day 9 · Wed, 16 Dec</b><span>Watch + studio reel</span></div>
+              <div class="day live"><b>Day 10 · Thu, 17 Dec</b><span>Final Review 9 PM</span></div>
+            </div>
           </li>
         </ol>
 
-        <div class="grid-3" aria-label="Why join now">
-          <article class="card blue">
-            <p class="big-num">10 days</p>
-            <h3>Built for busy schedules</h3>
-            <p>Watch the 2-hour recorded class on your time, and join 9 PM live Q&amp;A on alternate days.</p>
-          </article>
-          <article class="card">
-            <p class="big-num">₹0 risk</p>
-            <h3>Try Class 1 first</h3>
-            <p>Watch Class 1. Not for you? Tell us before Class 2 for a full refund, no questions asked.</p>
-          </article>
-          <article class="card tint">
-            <p class="big-num">₹1,950+</p>
-            <h3>1 month Google AI Pro, paid by Raise AI</h3>
-            <p>1 month Google AI Pro, paid by Raise AI, plus your Co-director prompt bot, included with the founding batch.</p>
-          </article>
+        <div class="exit">
+          <div class="top">
+            <span class="tick" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8.5l3 3 7-7" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span>Day-one promise</span>
+          </div>
+          <h3>Try Class 1 on Tuesday, 8 Dec. Not for you? Full refund before Class 2, no questions asked.</h3>
+          <p>Watch Class 1 as your test day. If it isn't what you wanted, let us know before Class 2 and leave with every rupee back.</p>
+          <p class="cond">Backed by a written agreement · Lifetime recording access included for every class &amp; Q&amp;A.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SOFT GREY GUARANTEE + VALUE STACK & PRICING -->
+    <section class="band modules" aria-labelledby="g-h">
+      <div class="wrap">
+        <div class="promise">
+          <p class="label" style="color:var(--on-dark-muted)">ZERO RISK FOR YOU · WRITTEN AGREEMENT</p>
+          <h2 id="g-h">Can't create results like these in 7 days? <span class="g-volt">Full refund.</span></h2>
+          <p class="lead">Day 1 is your test day—tell us before Class 2 for a full refund, or if you can't create results like these in 7 days. It's all in a written agreement. All the risk is on us.</p>
+          <div class="mini">
+            <div><b>Day 1 (Tue, 8 Dec)</b><span>Test day: tell us before Class 2 for a full refund, no questions asked.</span></div>
+            <div><b>7 Days</b><span>Written results guarantee—if it doesn't work for you, full refund.</span></div>
+          </div>
+          <p class="cond-dark">Terms apply: <a href="/terms/">Terms &amp; Conditions</a> · <a href="/refund/">Refund Policy</a></p>
         </div>
 
-        <div class="rzp-box" id="checkout">
-          <p class="eyebrow">STEP 1 · PAY ₹499 TO HOLD YOUR SEAT</p>
-          <h3>Tap the blue button to pay ₹499 online</h3>
-          <p class="rzp-modes">UPI · Google Pay · PhonePe · Cards · Netbanking</p>
-          <div class="rzp-form">
-            <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_U5VxDJFVQPMdaO" async> </script> </form>
-            <a class="btn-upi btn-upi-alt" href="upi://pay?pa=hadhip6252@sbi&pn=Hadhi%20Muhammed%20P&am=499&cu=INR&tn=AI%20Architect%20Accelerator%20Program%20Advance">
-              Or pay ₹499 directly in your UPI app
+        <div class="offer-grid">
+          <div class="stack" aria-label="Everything included in the founding batch">
+            <p class="label" style="padding-top:10px">Everything You Get</p>
+            <div class="srow"><span class="t">5 practical modules, plot to marketing</span><span class="v">₹22,000</span></div>
+            <div class="srow"><span class="t">Co-director bot for every engine</span><span class="v">₹4,999</span></div>
+            <div class="srow"><span class="t">1 month Google AI Pro, paid by Raise AI</span><span class="v">₹1,950</span></div>
+            <div class="srow"><span class="t">Live Q&amp;A and assignment reviews</span><span class="v">₹15,500</span></div>
+            <div class="srow"><span class="t">Lifetime access to every recording</span><span class="v">₹2,500</span></div>
+            <div class="srow"><span class="t">Founding-member community access</span><span class="v">₹2,500</span></div>
+            <div class="srow total"><span class="t">Total value</span><span class="v">₹49,449</span></div>
+          </div>
+
+          <div class="price-card">
+            <span class="price-tag">Founding Batch · 9 of 10 seats left</span>
+            <p class="was">₹49,449</p>
+            <div class="now-row">
+              <p class="now">₹14,449</p>
+              <span class="off-badge">70% OFF</span>
+            </div>
+            <p style="font-size:15px;color:var(--ink-soft)">Full course + Co-Director bot + <strong>1 month Google AI Pro paid by Raise AI</strong>. Lock your seat today for just <strong>₹499</strong>.</p>
+            <a class="btn" href="#checkout">
+              <span>Hold your seat · ₹499</span>
+              <span class="arr" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
             </a>
-          </div>
-          <p class="small-note">100% secure payment processed by Razorpay. Or scan the UPI QR directly below.</p>
-        </div>
-
-        <div class="pay-panel" id="pay">
-          <div class="qr-box">
-            <img src="/assets/images/brochure-architects/upi-qr-razorpay.webp?v=2" alt="Razorpay UPI QR code for Raise AI" width="436" height="436" loading="lazy" decoding="async">
-          </div>
-          <div class="pay-info">
-            <p class="eyebrow">RAZORPAY UPI QR · SCAN WITH ANY UPI APP</p>
-            <h3>Scan or pay ₹499 advance</h3>
-            <div class="upi-row">
-              <code id="upiId">hadhip6252@sbi</code>
-              <button class="copy-btn" id="copyBtn" type="button">Copy UPI ID</button>
-            </div>
-            <p class="small-note">Hadhi Muhammed P · State Bank of India</p>
-            <div class="apps">
-              <span>Google Pay</span><span>PhonePe</span><span>Paytm</span><span>CRED</span><span>WhatsApp Pay</span>
-            </div>
-            <p>Paid? Send the screenshot on WhatsApp and we'll confirm your seat immediately.</p>
-            <div class="actions">
-              <a class="btn" href="https://wa.me/917356003301?text=Hi%2C%20I%20paid%20the%20%E2%82%B9499%20advance%20for%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">
-                <span>Send screenshot on WhatsApp</span>
-                <span class="arr" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M3 8h10M9 4l4 4-4 4" stroke="#15171B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-              </a>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 14. FAQ -->
-    <section class="sec" aria-labelledby="faq-h">
-      <div class="wrap narrow">
-        <div class="sec-head">
-          <p class="eyebrow">FAQ</p>
-          <h2 id="faq-h">Common <span class="kw">questions</span>.</h2>
+    <!-- 7. WHITE JOIN + DARK RAZORPAY & UPI PAYMENT PANEL -->
+    <section class="band" id="join" aria-labelledby="j-h" style="scroll-margin-top:76px">
+      <div class="wrap">
+        <div class="seats"><i></i>Only 9 of 10 founding seats left · Starts Tuesday, 8 Dec 2026</div>
+        <h2 class="h2" id="j-h">Lock your seat with <span class="g-blue">₹499.</span></h2>
+        <p class="lead">Pay ₹499 today to hold your founding seat. Pay the remaining balance (₹13,950) within 7 days.</p>
+
+        <ol class="steps">
+          <li>
+            <span class="sn">01</span>
+            <div><b>Pay ₹499 advance</b><span>Your founding seat is locked immediately.</span></div>
+          </li>
+          <li>
+            <span class="sn">02</span>
+            <div><b>Pay balance (₹13,950) within 7 days</b><span>Full refund before Class 2 still applies.</span></div>
+          </li>
+          <li>
+            <span class="sn">03</span>
+            <div><b>Start Tuesday, 8 Dec 2026</b><span>Access, schedule &amp; Day 1 lesson arrive.</span></div>
+          </li>
+        </ol>
+
+        <div class="why" aria-label="Why join now">
+          <div class="w1">
+            <p class="big">10 days</p>
+            <h3>Built for busy schedules</h3>
+            <p>~2h recorded lessons + live 9 PM reviews every alternate day.</p>
+          </div>
+          <div class="w2">
+            <p class="big">₹0 risk</p>
+            <h3>Try Class 1 first</h3>
+            <p>Full refund before Class 2 &amp; 7-day written results guarantee.</p>
+          </div>
+          <div class="w3">
+            <p class="big">₹1,950+</p>
+            <h3>Google AI Pro paid by us</h3>
+            <p>1 month Google AI Pro + custom Co-Director bot included free.</p>
+          </div>
         </div>
+
+        <div class="pay" id="checkout">
+          <div class="qr" id="pay">
+            <img src="/assets/images/brochure-architects/upi-qr-razorpay.webp?v=2" alt="UPI QR code to pay ₹499 advance to Raise AI" width="436" height="436" loading="lazy" decoding="async">
+          </div>
+          <div class="payinfo">
+            <p class="label" style="color:var(--lime)">STEP 1 · PAY ₹499 TO LOCK YOUR SEAT</p>
+            <h3 style="font-size:24px;color:var(--white)">Pay online via Razorpay or scan UPI QR</h3>
+
+            <div class="rzp-block">
+              <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_U5VxDJFVQPMdaO" async> </script> </form>
+              <a class="btn-upi-lime" href="upi://pay?pa=hadhip6252@sbi&pn=Hadhi%20Muhammed%20P&am=499&cu=INR&tn=AI%20Architect%20Accelerator%20Program%20Advance">
+                Or pay ₹499 directly in your UPI app
+              </a>
+            </div>
+
+            <div class="upi">
+              <code id="upiId">hadhip6252@sbi</code>
+              <button class="copy" id="copyBtn" type="button">Copy UPI ID</button>
+            </div>
+            <p class="muted">Hadhi Muhammed P · State Bank of India</p>
+            <div class="apps">
+              <span>Google Pay</span><span>PhonePe</span><span>Paytm</span><span>CRED</span><span>WhatsApp Pay</span>
+            </div>
+            <p class="muted">Paid ₹499? Send the payment screenshot on WhatsApp to confirm your seat immediately.</p>
+            <a class="btn" href="https://wa.me/917356003301?text=Hi%2C%20I%20paid%20the%20%E2%82%B9499%20advance%20for%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">
+              <span>Send screenshot on WhatsApp</span>
+              <span class="arr" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ BAND -->
+    <section class="band modules" aria-labelledby="faq-h">
+      <div class="wrap narrow">
+        <p class="label">FAQ</p>
+        <h2 class="h2" id="faq-h">Common <span class="g-blue">questions.</span></h2>
 
         <div class="faq-list" id="faqList">
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="true">
               <span>Do I need to know AI already?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
             </button>
             <div class="faq-a">No. We start from setup and build step by step.</div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>Which software do I need?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-            </button>
-            <div class="faq-a" hidden>A laptop or phone and a Google account. Your usual tools (SketchUp, Revit, AutoCAD, Lumion, D5) are a plus, not a must.</div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
               <span>Do I need to pay for AI tools?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
             </button>
             <div class="faq-a" hidden>1 month Google AI Pro is included, paid by Raise AI. Many tools we use have free plans, and we show you which paid ones are actually worth it for your workflow.</div>
           </div>
@@ -2555,23 +2487,15 @@
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
               <span>What if I miss a live class?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
             </button>
             <div class="faq-a" hidden>Every class and Q&amp;A is recorded, with lifetime access.</div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>Will clients accept AI visuals?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-            </button>
-            <div class="faq-a" hidden>Yes, when you deliver them professionally and say they're AI-made. Final detailing stays in your model.</div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
               <span>Is it in Malayalam?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
             </button>
             <div class="faq-a" hidden>Classes are taught in simple Malayalam with standard architectural and industry English technical terms, so every step is clear and practical.</div>
           </div>
@@ -2579,35 +2503,35 @@
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
               <span>What if it's not for me?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
             </button>
-            <div class="faq-a" hidden>Watch Class 1. If it's not for you, tell us before Class 2 and get a full refund, no questions asked (terms apply).</div>
+            <div class="faq-a" hidden>Watch Class 1 on Tuesday, 8 Dec. If it's not for you, tell us before Class 2 and get a full refund, no questions asked. Plus we include a 7-day written results guarantee.</div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
               <span>When does the batch start?</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
             </button>
-            <div class="faq-a" hidden>Monday, 7 Dec 2026. 9 of 10 founding seats are left.</div>
+            <div class="faq-a" hidden>Tuesday, 8 Dec 2026. 9 of 10 founding seats are left.</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 15. WEBINAR REPLAY LINK -->
-    <section class="sec" id="replay" aria-labelledby="replay-h">
+    <!-- 9. WEBINAR REPLAY LINK -->
+    <section class="band" id="replay" aria-labelledby="replay-h">
       <div class="wrap narrow">
-        <div class="card tint" style="padding:32px 28px;align-items:flex-start">
-          <p class="eyebrow">PREVIOUS WEBINAR RECORDING</p>
-          <h2 id="replay-h">Watch the <span class="kw">webinar replay</span>.</h2>
-          <p class="lead">Missed the live Snap With AI webinar for architects or want to review the workflow step by step? Watch the full recording on our dedicated replay page.</p>
-          <div class="actions">
-            <a class="btn" href="/replay/architects/webinar">
+        <div class="bonus">
+          <p class="tag">Previous Webinar Recording</p>
+          <h2 id="replay-h" style="font-size:clamp(24px,4.5vw,36px);line-height:1.18">Watch the <span style="color:var(--lime)">webinar replay.</span></h2>
+          <p style="color:#E7EEFF">Missed the live Snap With AI webinar for architects or want to review the workflow step by step? Watch the full recording on our dedicated replay page.</p>
+          <div style="margin-top:6px">
+            <a class="btn on-blue" href="/replay/architects/webinar">
               <span>Watch Webinar Replay</span>
               <span class="arr" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M5 3.5l8 4.5-8 4.5V3.5z" fill="#15171B" />
+                  <path d="M5 3.5l8 4.5-8 4.5V3.5z" fill="#000" />
                 </svg>
               </span>
             </a>
@@ -2617,18 +2541,13 @@
     </section>
   </main>
 
-  <!-- 15. FOOTER -->
-  <footer>
-    <div class="wrap foot-wrap">
-      <p style="font-weight:700;color:var(--ink)">Raise AI · AI upskilling for working professionals</p>
-      <p>
-        <a href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">WhatsApp +91 73560 03301</a> (9 AM–10 PM, all days) ·
-        <a href="mailto:hadhi@raiseai.in">hadhi@raiseai.in</a> ·
-        Instagram <a href="https://instagram.com/raise_ai" target="_blank" rel="noopener">@raise_ai</a> ·
-        <a href="https://raiseai.in/">raiseai.in</a>
-      </p>
-      <p>KINFRA Techno Park, Ramanattukara</p>
-    </div>
+  <footer class="foot">
+    <p style="font-weight:700;color:var(--ink)">Raise AI · AI upskilling for working professionals</p>
+    <p style="margin-top:6px">
+      <a href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener">WhatsApp +91 73560 03301</a> ·
+      <a href="mailto:hadhi@raiseai.in">hadhi@raiseai.in</a> ·
+      <a href="https://raiseai.in/">raiseai.in</a> · KINFRA Techno Park, Ramanattukara
+    </p>
   </footer>
 
   <!-- Mobile Sticky Bottom Bar -->
@@ -2636,7 +2555,7 @@
     <a class="s-btn" href="#checkout">Hold your seat · ₹499</a>
     <a class="s-wa" href="https://wa.me/917356003301?text=Hi%2C%20I%20have%20a%20question%20about%20the%20AI%20Architect%20Accelerator%20Program" target="_blank" rel="noopener" aria-label="Ask on WhatsApp">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
       </svg>
     </a>
   </div>
@@ -2649,6 +2568,22 @@
 
   <script>
     (function () {
+      // Hero role pill rotation
+      var roles = ['Architects', 'Interior Designers'];
+      var pillEl = document.getElementById('pillText');
+      if (pillEl) {
+        var rIdx = 0;
+        setInterval(function () {
+          rIdx = (rIdx + 1) % roles.length;
+          pillEl.style.opacity = 0;
+          setTimeout(function () {
+            pillEl.textContent = roles[rIdx];
+            pillEl.style.opacity = 1;
+          }, 180);
+        }, 2800);
+      }
+
+      // Lightbox
       var lb = document.getElementById('vidLb');
       var lbBox = lb.querySelector('.box');
 
