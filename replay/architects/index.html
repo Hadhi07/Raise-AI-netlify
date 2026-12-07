@@ -354,6 +354,22 @@
       max-width: 820px;
     }
 
+    .hero-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .hero-badges {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+    }
+
     .badge {
       display: inline-flex;
       align-items: center;
@@ -361,13 +377,26 @@
       background: var(--black);
       color: var(--lime);
       border-radius: 999px;
-      padding: 9px 16px;
-      font-size: 12px;
+      padding: 7px 14px;
+      font-size: 11px;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      flex-wrap: wrap;
-      justify-content: center;
+      white-space: nowrap;
+    }
+
+    .badge-meta {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.26);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: var(--white);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
     }
 
     .badge i {
@@ -2071,7 +2100,10 @@
     <!-- 1. ELECTRIC BLUE HERO -->
     <section class="hero" aria-label="Introduction">
       <div class="wrap">
-        <p class="badge"><i></i>Webinar Replay · 9 of 10 seats left · Starts Tue, 8 Dec 2026</p>
+        <div class="hero-badges">
+          <p class="badge"><i></i>Webinar Replay</p>
+          <p class="badge-meta">9 of 10 seats left · Starts Tue, 8 Dec</p>
+        </div>
         <h1>From floor plan to <span class="hl">finished space</span>, <span class="ul">in days, not weeks.</span></h1>
         <div class="pill" aria-live="polite">
           <span class="pre">Built for</span>
