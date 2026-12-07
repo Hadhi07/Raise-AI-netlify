@@ -502,19 +502,34 @@
       margin-top: 6px;
     }
 
-    @media (min-width: 720px) {
-      .res-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+    .res-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+      margin-top: 6px;
+    }
+
+    @media (min-width: 820px) {
+      .res-split {
+        grid-template-columns: 1.35fr 300px;
+        gap: 28px;
       }
+    }
+
+    .res-cards-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
 
     .res-card {
       background: var(--soft);
-      border-radius: 28px;
-      padding: 16px;
+      border-radius: 24px;
+      padding: 20px 22px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 6px;
     }
 
     .res-card.dark-card {
@@ -526,28 +541,60 @@
       color: var(--on-dark);
     }
 
-    .res-thumb {
+    .res-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+
+    .res-card.dark-card .res-kicker {
+      color: var(--lime);
+    }
+
+    .res-vid-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .res-vframe {
       width: 100%;
-      aspect-ratio: 16 / 10;
-      border-radius: 20px;
+      max-width: 300px;
+      aspect-ratio: 9 / 16;
+      border-radius: 26px;
       overflow: hidden;
       background: var(--char);
       position: relative;
       cursor: pointer;
-      border: 0;
-      padding: 0;
-      display: block;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
     }
 
-    .res-thumb img {
+    .res-vframe img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       transition: transform 280ms ease;
     }
 
-    .res-thumb:hover img {
+    .res-vframe:hover img {
       transform: scale(1.03);
+    }
+
+    .res-vframe .top-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--white);
+      color: var(--blue);
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 11px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
     }
 
     .play-pill {
@@ -1010,6 +1057,156 @@
     .mini-link:hover {
       border-color: var(--blue);
       color: var(--blue);
+    }
+
+    /* Module 02: 2D Plan -> Interactive 3D Link Card Showcase */
+    .m2-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .m2-plan-btn {
+      position: relative;
+      border: 1.5px solid var(--line);
+      border-radius: 20px;
+      background: var(--white);
+      overflow: hidden;
+      padding: 10px 10px 36px;
+      cursor: zoom-in;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .m2-plan-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .m2-plan-tag {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .m2-plan-tag span {
+      color: var(--blue);
+    }
+
+    .m2-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+
+    .live-3d-card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 2px solid var(--blue);
+      background: #0B1220;
+      color: var(--white);
+      text-decoration: none;
+      box-shadow: 0 14px 32px rgba(21, 84, 255, 0.22);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .live-3d-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px rgba(21, 84, 255, 0.34);
+    }
+
+    .live-3d-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 12px;
+      background: #141C2E;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 11px;
+      color: #B8C5E0;
+    }
+
+    .live-3d-url {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10.5px;
+    }
+
+    .live-3d-badge {
+      background: var(--lime);
+      color: var(--black);
+      font-weight: 800;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .live-3d-preview {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .live-3d-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 280ms ease;
+    }
+
+    .live-3d-card:hover .live-3d-preview img {
+      transform: scale(1.04);
+    }
+
+    .live-3d-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--blue);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .live-3d-cta .ic {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--lime);
+      color: var(--black);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 14px;
     }
 
     .ship {
@@ -1924,42 +2121,38 @@
           </div>
         </div>
 
-        <div class="res-grid">
-          <article class="res-card">
-            <div class="res-thumb" role="button" tabindex="0" data-yt="P7yugr-0sFo" aria-label="Play video: Shafeeq student story">
-              <img src="/assets/images/testimonials/testi_shafeeq.webp" alt="Interior designer Shafeeq sharing his HiLite client result" width="540" height="960" loading="lazy" decoding="async" style="object-position:center 20%">
+        <div class="res-split">
+          <div class="res-cards-col">
+            <article class="res-card">
+              <p class="res-kicker">01 · CLIENTS</p>
+              <h3>Won a HiLite project</h3>
+              <p>Shafeeq posted one AI talking-head video as a story. Someone at HiLite saw it, and he won a residence project.</p>
+            </article>
+
+            <article class="res-card">
+              <p class="res-kicker">02 · VISIBILITY</p>
+              <h3>Architects asked how</h3>
+              <p>One AI video brought architects into our inbox asking how it was done.</p>
+            </article>
+
+            <article class="res-card dark-card">
+              <p class="res-kicker">03 · TIME &amp; COST</p>
+              <h3>2 days to 10 min free</h3>
+              <p>A 20-second video that took two days of rendering now takes under 10 minutes—built on Google Flow at zero cost.</p>
+            </article>
+          </div>
+
+          <div class="res-vid-wrap">
+            <div class="res-vframe" role="button" tabindex="0" data-yt="P7yugr-0sFo" aria-label="Play video: Shafeeq student testimonial">
+              <img src="/assets/images/testimonials/testi_shafeeq.webp" alt="Interior designer Shafeeq sharing his HiLite client result" width="540" height="960" loading="lazy" decoding="async">
+              <span class="top-tag">Shafeeq · Interior Designer</span>
               <span class="play-pill">
                 <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
                 <span>Watch Shafeeq's story</span>
               </span>
             </div>
-            <h3>Won a HiLite project</h3>
-            <p>Shafeeq posted one AI talking-head video as a story. Someone at HiLite saw it, and he won a residence project.</p>
-          </article>
-
-          <article class="res-card">
-            <div class="res-thumb" role="button" tabindex="0" data-yt="k_Mza9V6pI0" data-wide="1" aria-label="Play video: Raise Designers resort architectural promo">
-              <img src="https://i.ytimg.com/vi/k_Mza9V6pI0/maxresdefault.jpg" alt="Raise Designers resort architectural ad promo" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="play-pill">
-                <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
-                <span>Watch Raise Designers</span>
-              </span>
-            </div>
-            <h3>Architects asked how</h3>
-            <p>Studio-grade resort and residence promos that bring architects and clients directly into your inbox.</p>
-          </article>
-
-          <article class="res-card dark-card">
-            <div class="res-thumb" role="button" tabindex="0" data-yt="UswcX5o62yo" data-wide="1" aria-label="Play video: House promo architectural showcase">
-              <img src="https://i.ytimg.com/vi/UswcX5o62yo/maxresdefault.jpg" alt="House promo architectural AI walkthrough showcase" width="1280" height="720" loading="lazy" decoding="async">
-              <span class="play-pill">
-                <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
-                <span>Watch House Promo</span>
-              </span>
-            </div>
-            <h3>2 days to 10 min free</h3>
-            <p>Turn static SketchUp or Lumion views into natural-lighting walkthrough films in minutes instead of days.</p>
-          </article>
+            <p style="font-size:12px;color:var(--ink-muted);text-align:center">Tap to watch Shafeeq's real experience</p>
+          </div>
         </div>
       </div>
     </section>
@@ -2128,30 +2321,42 @@
           <!-- Module 02 -->
           <article class="m is-wide">
             <div class="media-col">
-              <div class="frame wide" role="button" tabindex="0" data-yt="-1QdBpP5sXY" data-wide="1" aria-label="Play module 02 video: NUA Residence 3D walkthrough">
-                <span class="num">02</span>
-                <img src="/assets/images/brochure-architects/m2-nua-3d.webp" alt="NUA Residence interactive 3D walkthrough preview" width="640" height="360" loading="lazy" decoding="async">
-                <span class="play-pill">
-                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
-                  <span>Watch NUA 3D walkthrough</span>
-                </span>
-              </div>
-              <div class="mod-sub-actions">
-                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m2-floorplan.webp" data-alt="Normal 2D floor plan before interactive 3D upgrade">View 2D Floor Plan</button>
-                <a class="mini-link" href="https://claude.ai/artifact/5YqNqveQGjX1HKCQDiDpyz" target="_blank" rel="noopener">Open 3D Artifact ↗</a>
+              <div class="m2-flow" aria-label="Module 02 transformation from 2D floor plan to interactive 3D walkthrough">
+                <button type="button" class="m2-plan-btn" data-img="/assets/images/brochure-architects/m2-floorplan.webp" data-alt="Before: Standard 2D architectural floor plan">
+                  <span class="num">02</span>
+                  <img src="/assets/images/brochure-architects/m2-floorplan.webp" alt="Standard 2D architectural floor plan before interactive 3D conversion" width="545" height="657" loading="lazy" decoding="async">
+                  <span class="m2-plan-tag">BEFORE · 2D Floor Plan <span>Zoom ↗</span></span>
+                </button>
+                <div class="m2-arrow" aria-hidden="true">↓ Becomes Live 3D Link (5× Value)</div>
+                <a class="live-3d-card" href="https://claude.ai/artifact/5YqNqveQGjX1HKCQDiDpyz" target="_blank" rel="noopener" aria-label="Open live interactive 3D floor plan walkthrough demo">
+                  <div class="live-3d-bar">
+                    <span class="live-3d-url">claude.ai/artifact/3d-walkthrough</span>
+                    <span class="live-3d-badge">Live 3D</span>
+                  </div>
+                  <div class="live-3d-preview">
+                    <img src="/assets/images/brochure-architects/m2-nua-3d.webp" alt="Interactive 3D architectural walkthrough preview" width="640" height="360" loading="lazy" decoding="async">
+                  </div>
+                  <div class="live-3d-cta">
+                    <span>Click to Try Live 3D Walkthrough</span>
+                    <span class="ic" aria-hidden="true">↗</span>
+                  </div>
+                </a>
               </div>
             </div>
             <div class="body">
               <p class="days">Days 3–4 · AI Floor Plans</p>
-              <h3>AI floor plans with Blender &amp; Claude</h3>
+              <h3>2D floor plan to interactive 3D link</h3>
               <ul>
-                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Turn normal plans into interactive AI 3D walkthroughs (charge 5× more)</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Easy link to share and get client approvals with fewer 3D changes later</span></li>
-                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Show layout details interactively for faster referrals</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Turn standard 2D plans into interactive AI 3D walkthrough links using Blender &amp; Claude (charge 5× more)</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Tap the live card on the left to experience the exact 3D link clients open and explore directly</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Get clearer client feedback before modeling, leading to fewer 3D changes and more referrals</span></li>
               </ul>
+              <div class="mod-sub-actions">
+                <button type="button" class="mini-link" data-yt="-1QdBpP5sXY" data-wide="1">Or watch recorded 3D video demo ▸</button>
+              </div>
               <div class="ship">
                 <small>You ship</small>
-                <p>A shareable interactive 3D walkthrough link from your floor plan.</p>
+                <p>A clickable interactive 3D walkthrough link built from your 2D floor plan.</p>
               </div>
             </div>
           </article>
@@ -2159,12 +2364,12 @@
           <!-- Module 03 -->
           <article class="m is-wide">
             <div class="media-col">
-              <div class="frame wide" role="button" tabindex="0" data-yt="UswcX5o62yo" data-wide="1" aria-label="Play module 03 video: House promo architectural walkthrough">
+              <div class="frame wide" role="button" tabindex="0" data-yt="j7bSWANj43I" data-wide="1" aria-label="Play module 03 video: You direct, AI engineers the video">
                 <span class="num">03</span>
-                <img src="https://i.ytimg.com/vi/UswcX5o62yo/maxresdefault.jpg" alt="House promo Co-Director AI walkthrough video" width="1280" height="720" loading="lazy" decoding="async">
+                <img src="https://i.ytimg.com/vi/j7bSWANj43I/maxresdefault.jpg" alt="AI talking-head architectural video presented in a finished living room" width="1280" height="720" loading="lazy" decoding="async">
                 <span class="play-pill">
                   <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
-                  <span>Watch House Promo</span>
+                  <span>Watch Co-Director Demo</span>
                 </span>
               </div>
               <div class="mod-sub-actions">
@@ -2188,15 +2393,20 @@
           </article>
 
           <!-- Module 04 -->
-          <article class="m">
+          <article class="m is-wide">
             <div class="media-col">
-              <div class="frame" role="button" tabindex="0" data-yt="S53clheypGg" aria-label="Play module 04 video: Snap and material control demo">
+              <div class="frame wide" role="button" tabindex="0" data-yt="UswcX5o62yo" data-wide="1" aria-label="Play module 04 video: House promo architectural control demo">
                 <span class="num">04</span>
-                <img src="/assets/images/brochure-architects/m4-snap-control.webp" alt="Snap and material control in real empty room demo" width="720" height="1280" loading="lazy" decoding="async">
+                <img src="https://i.ytimg.com/vi/UswcX5o62yo/maxresdefault.jpg" alt="House promo architectural video control showcase" width="1280" height="720" loading="lazy" decoding="async">
                 <span class="play-pill">
                   <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
-                  <span>Watch Demo</span>
+                  <span>Watch House Promo</span>
                 </span>
+              </div>
+              <div class="mod-sub-actions">
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-flow.webp" data-alt="Google Flow preview">Flow</button>
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-kling.webp" data-alt="Kling camera motion preview">Kling</button>
+                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-seedance.webp" data-alt="Seedance interior transformation preview">Seedance</button>
               </div>
             </div>
             <div class="body">
@@ -2207,11 +2417,6 @@
                 <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span><strong>Google Flow</strong>: free to start, best for snaps &amp; Malayalam voice</span></li>
                 <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span><strong>Kling &amp; Seedance</strong>: smooth architectural camera motion &amp; longer luxury clips</span></li>
               </ul>
-              <div class="mod-sub-actions">
-                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-flow.webp" data-alt="Google Flow preview">Flow</button>
-                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-kling.webp" data-alt="Kling camera motion preview">Kling</button>
-                <button type="button" class="mini-link" data-img="/assets/images/brochure-architects/m4-seedance.webp" data-alt="Seedance interior transformation preview">Seedance</button>
-              </div>
               <div class="ship">
                 <small>You ship</small>
                 <p>Approval videos showing your exact interior finishes in their real room.</p>
@@ -2220,14 +2425,14 @@
           </article>
 
           <!-- Module 05 -->
-          <article class="m is-wide" style="grid-column: 1 / -1;">
+          <article class="m" style="grid-column: 1 / -1;">
             <div class="media-col">
-              <div class="frame wide" role="button" tabindex="0" data-yt="k_Mza9V6pI0" data-wide="1" aria-label="Play module 05 video: Raise Designers resort architectural promo">
+              <div class="frame" role="button" tabindex="0" data-yt="xuYgCFb_K_M" aria-label="Play module 05 video: Shafeeq talking-head studio marketing video">
                 <span class="num">05</span>
-                <img src="https://i.ytimg.com/vi/k_Mza9V6pI0/maxresdefault.jpg" alt="Raise Designers architectural studio marketing promo" width="1280" height="720" loading="lazy" decoding="async">
+                <img src="/assets/images/brochure-architects/m5-shafeek-edu.webp" alt="Shafeeq talking-head architectural marketing reel" width="405" height="720" loading="lazy" decoding="async" style="object-position:center top">
                 <span class="play-pill">
                   <span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor" /></svg></span>
-                  <span>Watch Raise Designers</span>
+                  <span>Watch Marketing Reel</span>
                 </span>
               </div>
             </div>
@@ -2235,13 +2440,13 @@
               <p class="days">Days 9–10 · In to Flow &amp; Marketing Studio</p>
               <h3>Tool mastery and studio marketing</h3>
               <ul>
-                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Talking-head ads with your own AI character in Malayalam</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Talking-head ads with your own AI character in Malayalam (like Shafeeq's studio reel)</span></li>
                 <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Narrated real-estate style house films &amp; resort architectural promos</span></li>
                 <li><svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" stroke="#1554FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Consistent image sets &amp; handover videos clients proudly share (built free on Flow)</span></li>
               </ul>
               <div class="ship">
                 <small>You ship</small>
-                <p>A complete architectural studio ad &amp; narrated house film ready to win clients.</p>
+                <p>A complete architectural studio ad &amp; talking-head house film ready to win clients.</p>
               </div>
             </div>
           </article>
