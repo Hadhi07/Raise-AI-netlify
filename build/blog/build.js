@@ -70,8 +70,8 @@ const CTAS = {
     final: 'Reading is step one. <span class="key">Building is step two.</span>',
   },
   aec: {
-    tag: 'Live every Sunday',
-    text: 'Learn the Snap Method live: a 90-minute session for architects, interior designers and engineers on Google Meet, every Sunday 9 to 10:30 PM IST, with free tools.',
+    tag: 'Live every Saturday',
+    text: 'Learn the Snap Method live: a 2-hour session for architects, interior designers and engineers on Google Meet, every Saturday 9:00 to 11:00 PM IST, with free tools.',
     button: 'Join the live Snap session',
     bar: 'Join the live Snap session',
     href: '/webinar/architects/',
@@ -281,7 +281,7 @@ ${text ? `<figcaption>${inline(text)}</figcaption>` : ''}
 /* ---------- load posts ---------- */
 
 function loadPost(file) {
-  const raw = read(path.join(SRC, file));
+  const raw = read(path.join(SRC, file)).replace(/\r\n/g, '\n');
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) throw new Error(`${file}: missing front matter`);
   const fm = {};

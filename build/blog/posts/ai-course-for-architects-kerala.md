@@ -102,7 +102,7 @@ A course that is honest about these limits is worth more than one that promises 
 
 :::faq
 ### Which is the best AI course for architects in Kerala?
-The best AI course for an architect is one that is live, built for design practice, and makes you produce real work on your own project. Raise AI in Kozhikode runs a 10-day course for architects, interior designers and civil engineers, and a live 90-minute Snap With AI session every Sunday as a first step. Use the 7-point checklist above to compare any option.
+The best AI course for an architect is one that is live, built for design practice, and makes you produce real work on your own project. Raise AI in Kozhikode runs a 10-day course for architects, interior designers and civil engineers, and a live 2-hour Snap With AI session every Saturday as a first step. Use the 7-point checklist above to compare any option.
 
 ### Do architects need coding to learn AI?
 No. Everything in this guide is done by typing plain instructions into tools such as ChatGPT, Gemini and Google Flow. If you can write a clear brief for a junior, you can prompt an AI.
