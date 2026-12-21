@@ -6,29 +6,32 @@ has shown, and what changed because of it. Keep it short and factual.
 
 ## Site and audience (from the weekly website scan)
 
-Last scan: 30 Nov 2026 (origin/main at 4a59aad).
+Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
 
 - **Main audience for the blog:** architects, interior designers, civil and site
   engineers, builders, mostly Kerala and India. Many already use ChatGPT and Gemini.
-- **The architects funnel now has three steps:**
-  1. `/webinar/architects/`: "Snap With AI", a live 90-minute session on Google Meet,
-     every Sunday 9 to 10:30 PM IST, 30 seats, live only (no recording), Google Flow
-     and Erasio with no paid subscriptions. Price shown on the page varies (offer
-     countdown), so never quote it. **Blog CTA for AEC and news posts points here
-     (since 30 Nov).**
-  2. `/brochure/architects/`: the 10-day AI Architect Accelerator Program, founding batch from
-     29 Nov 2026, ₹1,000 to hold a seat. Modules: pitch the dream (plot photo),
-     plan to 3D walkthrough, image to video in Flow / Kling / Seedance with a
-     co-director bot, snap and control, studio marketing. Lists Shafeeq's HiLite
-     project result.
+- **The architects funnel:**
+  1. `/webinar/architects/`: "Snap With AI", a live 2-hour session on Google Meet,
+     **every Saturday 9:00 to 11:00 PM IST** (since 15 Dec), recording available,
+     Google Flow and Erasio with no paid subscriptions. Price on the page varies with an
+     offer countdown: never quote it. Homepage card and footer now link here (Hadhi
+     replaced the old `/webinar/aec/` links on 15 Dec). **Blog CTA points here**; Hadhi
+     set its wording himself ("Live every Saturday ... 9:00 to 11:00 PM IST"): keep it
+     unless the page changes.
+  2. `/brochure/architects/` and `/replay/architects/` (noindex): the **AI Architect
+     Accelerator Program**, a 10-day course for architects and interior designers (civil
+     engineers no longer named). Live on Google Meet at 9 PM IST on days 1, 3, 5, 7, 9;
+     practice days in between; 1 month of Google AI Pro paid by Raise AI; 7-day results
+     refund guarantee (terms apply); batch dates and seat price change: never quote them.
   3. `/architects/`: free recorded session plus the earlier module list.
-  - `/webinar/aec/` (old invite-only page): homepage card and footer still link here.
 - **Other offers:** `/webinar/` (2-hour beginner AI video workshop), AI Ad Video
   Production Masterclass for creators and editors.
-- **Proof numbers on the homepage:** 25+ course students, 500+ webinar attendees,
-  ₹1,00,000+ earned by students (unchanged 30 Nov). `PROOF` in `build.js` matches.
-- **Tools the course teaches:** Google Flow, Erasio, Kling AI, Seedance, Gemini,
-  ChatGPT, and floor plan to 3D. News about these is the most useful for this audience.
+- **Proof:** homepage numbers (25+ course students, 500+ webinar attendees, ₹1,00,000+
+  earned) match `PROOF` in `build.js`. The brochure adds Shafeeq's HiLite project result.
+- **Hadhi sometimes edits generated blog HTML directly** (15 Dec). He also updated the
+  build sources, so a rebuild kept his changes. Always run `node build/blog/build.js`
+  on a clean checkout and check that `git status` shows no unexpected changes before
+  writing anything.
 
 ## Rules learned (keep until data says otherwise)
 
@@ -43,13 +46,18 @@ Last scan: 30 Nov 2026 (origin/main at 4a59aad).
 
 ## Data so far
 
-- Live check: 12/12 posts live on 30 Nov. The 404 fix (PR #5, merged by Hadhi) works:
-  unknown URLs now return HTTP 404.
-- Clarity: still not connected (waiting for Hadhi's data-export token). No traffic data.
-- Search checks (US web index): 0 of 6 keywords checked find raiseai.in yet, including
-  the brand search. Posts are 6 to 13 days old. The pages that rank are prompt lists
-  (ClickUp, DEV Community, MeltFlex, Archgyan) and tool vendors (Dreamina, Krea,
-  ReRender). Next lever: indexing (Google Search Console sitemap submission by Hadhi).
+- Live check: 12/12 posts live on 21 Dec (13 after this week's post). 404 page works.
+- Clarity: still not connected (no token). No traffic data after 5 weeks.
+- Search checks (US web index, 9 keywords so far): raiseai.in found for **none**,
+  including two brand searches ("raiseai.in blog", "Raise AI Kozhikode AI course").
+  Conclusion: the site is not indexed, so content changes cannot show results yet.
+  **The bottleneck is discovery, not writing.** Actions only Hadhi can take: Google
+  Search Console (verify raiseai.in, submit the sitemap), a Google Business Profile for
+  the KINFRA office, and listings on course directories that do rank (Coursetakers for
+  Kozhikode). Keep raising this in every weekly report until it is done.
+- Who ranks: tool vendors (RoomsGPT, Homestyler, Spacely, Dreamina, Krea), prompt lists
+  (ClickUp, MeltFlex, DEV), and course marketplaces (Intellipaat, Simplilearn, Entri,
+  IIDE). Our edge is Indian context, verified facts and honest limits.
 
 ## Log
 
@@ -66,3 +74,13 @@ Last scan: 30 Nov 2026 (origin/main at 4a59aad).
   12/12 live, 404 fix confirmed, 3 more search checks (none found yet), no Clarity.
   News: only 2 items passed the gate (Claude Plugins page with the SketchUp connector,
   GPT-6.2 in ChatGPT chat); "blueprint" floor-plan tool left out as unverified.
+- **7 and 14 Dec 2026:** no runs. The session was offline and both triggers waited in
+  the queue; the news was too old to publish when they arrived.
+- **21 Dec 2026** (weekly run). Site scan: webinar moved to Saturdays 9 to 11 PM; course
+  renamed AI Architect Accelerator Program (architects and interior designers); Hadhi
+  had already updated the blog CTA and footer himself. Course post updated to the new
+  name and schedule (no dates or prices). Build now keeps the blog block where the
+  sitemap already has it, instead of moving it. Data: 12/12 live; 3 more search checks,
+  still nothing found, brand unknown: escalated indexing to Hadhi. News: 3 items passed
+  (Claude quick write, Gemini Helium, Skydive on Windows); left out the unconfirmed
+  "free Skydive hour for Plus", Meta Muse (errands), Kling 4.5 (anime), Claude widgets.

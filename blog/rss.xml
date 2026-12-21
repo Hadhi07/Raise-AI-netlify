@@ -6,7 +6,16 @@
     <atom:link href="https://raiseai.in/blog/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Practical AI guides and copy-paste prompts for working professionals, from the Raise AI team in Kerala.</description>
     <language>en-IN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>AI news for architects: Claude quick write, Gemini Helium and Skydive on Windows (21 Dec 2026)</title>
+      <link>https://raiseai.in/blog/ai-news-architects-engineers-2026-12-21/</link>
+      <guid isPermaLink="true">https://raiseai.in/blog/ai-news-architects-engineers-2026-12-21/</guid>
+      <description>This week's verified AI news for architects and engineers: talk-to-type anywhere with Claude quick write, the faster Gemini Helium, and ChatGPT Skydive on Windows.</description>
+      <author>support@raiseai.in (Hadhi Muhammed P.)</author>
+      <category>AI news</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0530</pubDate>
+    </item>
     <item>
       <title>AI news for architects: Claude Plugins, SketchUp models from a chat and GPT-6.2 in ChatGPT (30 Nov 2026)</title>
       <link>https://raiseai.in/blog/ai-news-architects-engineers-2026-11-30/</link>

@@ -856,7 +856,10 @@ ${posts.map((p) => `    <item>
 function sitemap(posts) {
   const file = path.join(ROOT, 'sitemap.xml');
   let s = read(file);
-  s = s.replace(/[ \t]*<url>\s*<loc>https:\/\/raiseai\.in\/blog\/[^<]*<\/loc>[\s\S]*?<\/url>\n?/g, '');
+  const blogEntry = /[ \t]*<url>\s*<loc>https:\/\/raiseai\.in\/blog\/[^<]*<\/loc>[\s\S]*?<\/url>\n?/g;
+  // Keep the blog entries where the sitemap already has them (Hadhi may reorder it).
+  const firstBlog = s.search(blogEntry);
+  s = s.replace(blogEntry, '');
   const latest = posts.map((p) => p.updated).sort().pop();
   const entry = (loc, lastmod, freq, pri) => `  <url>
     <loc>${loc}</loc>
@@ -866,8 +869,9 @@ function sitemap(posts) {
   </url>
 `;
   const block = entry(SITE + '/blog/', latest, 'weekly', '0.8') + posts.map((p) => entry(p.url, p.updated, 'monthly', '0.7')).join('');
-  const anchor = s.indexOf('  <url>\n    <loc>https://raiseai.in/contact/</loc>');
-  s = anchor >= 0 ? s.slice(0, anchor) + block + s.slice(anchor) : s.replace('</urlset>', block + '</urlset>');
+  const contact = s.indexOf('  <url>\n    <loc>https://raiseai.in/contact/</loc>');
+  const at = firstBlog >= 0 ? firstBlog : contact;
+  s = at >= 0 ? s.slice(0, at) + block + s.slice(at) : s.replace('</urlset>', block + '</urlset>');
   return s;
 }
 
