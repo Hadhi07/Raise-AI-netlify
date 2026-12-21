@@ -195,11 +195,27 @@
       var playSmall = '<svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>';
 
       if (ytId) {
+        var safeId = encodeURIComponent(ytId);
         videoBox.innerHTML =
-          '<button type="button" class="yt-lite" data-ytid="' + esc(ytId) + '" aria-label="Play ' + esc(mod.label) + ' video">' +
-            '<img src="https://i.ytimg.com/vi/' + encodeURIComponent(ytId) + '/maxresdefault.jpg" alt="' + esc(mod.label) + '" loading="eager" decoding="async">' +
+          '<button type="button" class="yt-lite" data-ytid="' + esc(ytId) + '" aria-label="Play ' + esc(mod.label) + ' video" style="background:var(--grad-blue)">' +
+            '<img id="yt-thumb" src="https://i.ytimg.com/vi/' + safeId + '/maxresdefault.jpg" alt="' + esc(mod.label) + '" loading="eager" decoding="async">' +
             '<span class="yt-play-circle">' + playIcon + '</span>' +
           '</button>';
+
+        var thumbImg = document.getElementById('yt-thumb');
+        var fallbacks = ['sddefault.jpg', 'hqdefault.jpg'];
+        var fbIdx = 0;
+        function tryNextThumb() {
+          if (fbIdx < fallbacks.length) {
+            thumbImg.src = 'https://i.ytimg.com/vi/' + safeId + '/' + fallbacks[fbIdx++];
+          } else {
+            thumbImg.style.display = 'none';
+          }
+        }
+        thumbImg.addEventListener('error', tryNextThumb);
+        thumbImg.addEventListener('load', function () {
+          if (thumbImg.naturalWidth <= 120) tryNextThumb();
+        });
 
         videoBox.addEventListener('click', function (e) {
           var b = e.target.closest('.yt-lite');
