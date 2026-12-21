@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-IN">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PNBGWV3L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Raise AI | Course Dashboard</title>
+  <link rel="icon" type="image/webp" href="/assets/images/logo/logo-dark.webp?v=3">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=4">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2035781653725728');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2035781653725728&ev=PageView&noscript=1" alt=""></noscript>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "y7w4qe8w9w");
+  </script>
+</head>
+
+<body>
+  <!-- Access Overlay -->
+  <div id="gate-overlay" class="gate-overlay" hidden>
+    <div class="gate-card">
+      <div class="gate-icon" aria-hidden="true">
+        <svg style="width:24px;height:24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+          <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+        </svg>
+      </div>
+      <h2>Course Access</h2>
+      <p>Please enter the access code to view this course.</p>
+      <input id="gate-input" class="gate-input" type="password" placeholder="Enter access code..." autocomplete="off">
+      <div id="gate-error" class="gate-error" hidden>Incorrect access code. Please try again.</div>
+      <button id="gate-submit" type="button" class="btn btn-blue" style="width:100%">Unlock Course</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="./" class="brand-crop" aria-label="Raise AI Course Dashboard">
+        <img src="/assets/images/logo/logo-light.webp" alt="Raise AI" width="256" height="170">
+      </a>
+      <div class="top-right">
+        <a href="https://wa.me/917356003301" target="_blank" rel="noopener" class="btn btn-white btn-sm">Help</a>
+        <div class="avatar-circle" aria-hidden="true">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="wrap">
+    <!-- Welcome Section -->
+    <div class="welcome">
+      <h1>Welcome to <span id="course-title">AI Architect Program</span></h1>
+      <p id="course-subtitle"></p>
+
+      <div class="progress-card">
+        <div class="progress-body">
+          <div class="progress-top">
+            <span>Your Progress</span>
+            <span class="pct" id="progress-text">0% (0/3 Modules)</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+        <a id="start-btn" href="./class.html?m=1" class="btn btn-lime">Start Module 1</a>
+      </div>
+    </div>
+
+    <!-- Course Modules Grid (5 clean cards, no thumbnails) -->
+    <div class="modules-grid" id="modules-grid"></div>
+  </main>
+
+  <footer>&copy; 2026 Raise AI LLP. All rights reserved.</footer>
+
+  <script src="./course-data.js?v=5"></script>
+  <script>
+    (function () {
+      var data = window.ARCHITECT_COURSE;
+      var AUTH_KEY = 'raiseai_arch_auth_v1';
+      var DONE_KEY = 'raiseai_arch_done_v1';
+
+      function esc(s) {
+        return String(s == null ? '' : s)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getYouTubeId(url) {
+        if (!url) return '';
+        var s = String(url).trim();
+        if (/^[a-zA-Z0-9_-]{11}$/.test(s)) return s;
+        var m = s.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?v=|embed\/|shorts\/|live\/))([a-zA-Z0-9_-]{11})/);
+        return m ? m[1] : '';
+      }
+
+      function getDone() {
+        try {
+          var v = JSON.parse(localStorage.getItem(DONE_KEY) || '[]');
+          return Array.isArray(v) ? v : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      // Access gate
+      if (data.requireAccessCode && sessionStorage.getItem(AUTH_KEY) !== 'true') {
+        var gate = document.getElementById('gate-overlay');
+        var input = document.getElementById('gate-input');
+        var err = document.getElementById('gate-error');
+        var btn = document.getElementById('gate-submit');
+        gate.hidden = false;
+        document.body.style.overflow = 'hidden';
+
+        function unlock() {
+          if (input.value.trim() === data.accessCode) {
+            sessionStorage.setItem(AUTH_KEY, 'true');
+            gate.hidden = true;
+            document.body.style.overflow = '';
+          } else {
+            err.hidden = false;
+            input.value = '';
+            input.focus();
+          }
+        }
+        btn.addEventListener('click', unlock);
+        input.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') unlock();
+        });
+      }
+
+      document.getElementById('course-title').textContent = data.courseTitle;
+      document.getElementById('course-subtitle').textContent = data.courseSubtitle;
+
+      var done = getDone();
+      var total = data.modules.length;
+      var pct = Math.round((done.length / total) * 100);
+      document.getElementById('progress-text').textContent = pct + '% (' + done.length + '/' + total + ' Modules)';
+      document.getElementById('progress-fill').style.width = pct + '%';
+
+      function isModuleActive(m) {
+        return Boolean(getYouTubeId(m.youtubeUrl)) || m.status === 'active';
+      }
+
+      var nextMod = data.modules.find(function (m) { return isModuleActive(m) && done.indexOf(m.number) === -1; })
+        || data.modules.find(function (m) { return done.indexOf(m.number) === -1; })
+        || data.modules[0];
+      var startBtn = document.getElementById('start-btn');
+      startBtn.href = './class.html?m=' + nextMod.number;
+      startBtn.textContent = done.length === 0 ? 'Start Module ' + nextMod.number : (done.length === total ? 'Review Module 1' : 'Continue ' + nextMod.label);
+
+      document.getElementById('modules-grid').innerHTML = data.modules.map(function (m) {
+        var isDone = done.indexOf(m.number) !== -1;
+        var active = isModuleActive(m);
+        var stateCls = isDone ? 'is-done' : (active ? 'is-active' : 'is-upcoming');
+        var pillLabel = isDone ? 'Completed' : (active ? 'Active' : 'Upcoming');
+        var actionText = isDone ? 'Review →' : (active ? 'Open →' : 'Preview →');
+        var assetCount = (m.assets || []).length;
+
+        return (
+          '<a href="./class.html?m=' + m.number + '" class="course-card ' + stateCls + '">' +
+            '<div>' +
+              '<div class="card-top">' +
+                '<span class="card-kicker">Module 0' + m.number + '</span>' +
+                '<span class="status-pill ' + stateCls + '">' + pillLabel + '</span>' +
+              '</div>' +
+              '<h3 class="card-title">' + esc(m.label) + '</h3>' +
+            '</div>' +
+            '<div class="card-foot">' +
+              '<span class="card-meta">' + assetCount + ' asset' + (assetCount === 1 ? '' : 's') + '</span>' +
+              '<span class="card-action">' + actionText + '</span>' +
+            '</div>' +
+          '</a>'
+        );
+      }).join('');
+    })();
+  </script>
+</body>
+
+</html>
