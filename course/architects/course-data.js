@@ -24,11 +24,11 @@ window.ARCHITECT_COURSE = {
       number: 1,
       label: "Module 1",
       status: "active", // Active by default
-      youtubeUrl: "",   // Paste full YouTube link or 11-char video ID here
+      youtubeUrl: "https://youtu.be/H0xS1HZL_6U",
       assets: [
         {
           label: "Prompts (Google Doc)",
-          url: "" // Paste your Google Doc link for Module 1 prompts here
+          url: "https://docs.google.com/document/d/1gvxWvMdjTqUT9r2-zUcGckRHr8a1_tmwXPhZRDy8p-g/edit?usp=sharing"
         },
         {
           label: "Zip File, Plugin & Flow Tool",
