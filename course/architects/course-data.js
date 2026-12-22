@@ -36,7 +36,14 @@ window.ARCHITECT_COURSE = {
           url: "https://wa.me/917356003301?text=Hi%21%20I%27m%20requesting%20the%20Module%201%20Zip%20File%2C%20Plugin%20%26%20Flow%20Tool.%20Please%20confirm%20my%20participation%20in%20the%20AI%20Architect%20Program."
         }
       ],
-      note: "In Module 1, we learn how to turn an empty plot photo into a realistic finished home concept that blends naturally with the real site, terrain, and surroundings. We cover setting camera angles, keeping horizon and scale consistent, planning natural landscaping (pathways, greenery, and driveways), and structuring clear prompts using ChatGPT, Gemini, and Google Flow. Use the Prompts Google Doc below while practicing, and tap the WhatsApp button to request the Zip File, Plugin & Flow Tool and confirm your participation."
+      note: [
+        "Turn an empty plot photo into a realistic finished home concept that blends with the real site and surroundings",
+        "Keep camera angles, horizon lines, and architectural scale natural and consistent",
+        "Plan realistic landscaping including entrance pathways, greenery, and driveways",
+        "Structure clear prompts using ChatGPT, Gemini, and Google Flow",
+        "Use the Prompts Google Doc below while practicing",
+        "Tap the WhatsApp button below to request the Zip File, Plugin & Flow Tool and confirm your participation"
+      ]
     },
     {
       number: 2,

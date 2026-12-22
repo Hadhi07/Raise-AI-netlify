@@ -571,6 +571,33 @@ img, svg, iframe {
   line-height: 1.65;
 }
 
+.note-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.note-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.note-list li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--blue);
+  flex-shrink: 0;
+  margin-top: 8px;
+}
+
 .asset-list {
   display: grid;
   gap: 10px;

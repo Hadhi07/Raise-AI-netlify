@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./styles.css?v=8">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -94,7 +94,7 @@
       <div>
         <div class="panel-card">
           <h2 class="panel-title">Lesson Overview</h2>
-          <p class="note-text" id="mod-note"></p>
+          <div id="mod-note"></div>
         </div>
 
         <div class="panel-card">
@@ -116,7 +116,7 @@
 
   <footer>&copy; 2026 Raise AI LLP. All rights reserved.</footer>
 
-  <script src="./course-data.js?v=7"></script>
+  <script src="./course-data.js?v=8"></script>
   <script>
     (function () {
       var data = window.ARCHITECT_COURSE;
@@ -184,7 +184,14 @@
       document.title = mod.label + ' | Raise AI Course';
       document.getElementById('lesson-kicker').textContent = 'Module 0' + mod.number;
       document.getElementById('lesson-title').textContent = mod.label;
-      document.getElementById('mod-note').textContent = mod.note;
+      var noteEl = document.getElementById('mod-note');
+      if (Array.isArray(mod.note)) {
+        noteEl.innerHTML = '<ul class="note-list">' + mod.note.map(function (item) {
+          return '<li><span>' + esc(item) + '</span></li>';
+        }).join('') + '</ul>';
+      } else {
+        noteEl.innerHTML = '<p class="note-text">' + esc(mod.note) + '</p>';
+      }
 
       // Video Player + Sidebar YouTube Button
       var ytId = getYouTubeId(mod.youtubeUrl);
