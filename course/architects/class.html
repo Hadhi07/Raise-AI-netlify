@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=8">
+  <link rel="stylesheet" href="./styles.css?v=9">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -101,6 +101,11 @@
           <h2 class="panel-title">Assets</h2>
           <div class="asset-list" id="asset-list"></div>
         </div>
+
+        <div class="panel-card" id="assignment-card">
+          <h2 class="panel-title">Assignment</h2>
+          <div id="assignment-slot"></div>
+        </div>
       </div>
 
       <aside class="sidebar-card" aria-label="Lesson actions">
@@ -116,7 +121,7 @@
 
   <footer>&copy; 2026 Raise AI LLP. All rights reserved.</footer>
 
-  <script src="./course-data.js?v=8"></script>
+  <script src="./course-data.js?v=9"></script>
   <script>
     (function () {
       var data = window.ARCHITECT_COURSE;
@@ -273,6 +278,16 @@
           '</span>'
         );
       }).join('');
+
+      // Assignment button (WhatsApp with pre-filled message)
+      var waBase = (data.supportWhatsApp || 'https://wa.me/917356003301').replace(/\?.*$/, '');
+      var assignMsg = mod.assignmentMessage || ('Here is my assignment for ' + mod.label);
+      var assignUrl = waBase + '?text=' + encodeURIComponent(assignMsg);
+      document.getElementById('assignment-slot').innerHTML =
+        '<a href="' + esc(assignUrl) + '" target="_blank" rel="noopener" class="btn btn-assignment btn-between">' +
+          '<span>Assignment</span>' +
+          '<span class="asset-meta">WhatsApp ↗</span>' +
+        '</a>';
 
       // Mark Complete toggle
       var doneBtn = document.getElementById('mark-done-btn');
