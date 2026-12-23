@@ -31,6 +31,22 @@ window.ARCHITECT_COURSE = {
           url: "https://docs.google.com/document/d/1gvxWvMdjTqUT9r2-zUcGckRHr8a1_tmwXPhZRDy8p-g/edit?usp=sharing"
         },
         {
+          label: "Flow Tool",
+          url: "https://flow.google.com/shared/tool/d9770237-089b-461d-ad1c-0327319675c8"
+        },
+        {
+          label: "Single Style",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-ai-style-transfer-director.tar.gz",
+          download: "raise-ai-style-transfer-director.tar.gz"
+        },
+        {
+          label: "Multi Style",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-ai-multi-reference-integration-director.zip",
+          download: "raise-ai-multi-reference-integration-director.zip"
+        },
+        {
           label: "Zip File, Plugin & Flow Tool",
           meta: "WhatsApp ↗",
           url: "https://wa.me/917356003301?text=Hi%21%20I%27m%20requesting%20the%20Module%201%20Zip%20File%2C%20Plugin%20%26%20Flow%20Tool.%20Please%20confirm%20my%20participation%20in%20the%20AI%20Architect%20Program."

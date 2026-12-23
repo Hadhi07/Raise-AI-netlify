@@ -15,6 +15,12 @@
 /course/architects/assets/*.skill
   Content-Disposition: attachment
   Content-Type: application/octet-stream
+/course/architects/assets/*.zip
+  Content-Disposition: attachment
+  Content-Type: application/zip
+/course/architects/assets/*.gz
+  Content-Disposition: attachment
+  Content-Type: application/gzip
 /replay/*
   X-Robots-Tag: noindex, nofollow
 /payment/*
