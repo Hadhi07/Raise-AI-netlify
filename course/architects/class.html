@@ -121,7 +121,7 @@
 
   <footer>&copy; 2026 Raise AI LLP. All rights reserved.</footer>
 
-  <script src="./course-data.js?v=9"></script>
+  <script src="./course-data.js?v=10"></script>
   <script>
     (function () {
       var data = window.ARCHITECT_COURSE;
@@ -263,9 +263,12 @@
       // Assets list
       document.getElementById('asset-list').innerHTML = (mod.assets || []).map(function (a) {
         if (a.url) {
-          var metaText = a.meta || 'Open ↗';
+          var metaText = a.meta || (a.download ? 'Download ↓' : 'Open ↗');
+          var linkAttrs = a.download
+            ? ' download="' + esc(a.download === true ? '' : a.download) + '"'
+            : ' target="_blank" rel="noopener"';
           return (
-            '<a href="' + esc(a.url) + '" target="_blank" rel="noopener" class="btn btn-asset btn-between">' +
+            '<a href="' + esc(a.url) + '"' + linkAttrs + ' class="btn btn-asset btn-between">' +
               '<span>' + esc(a.label) + '</span>' +
               '<span class="asset-meta">' + esc(metaText) + '</span>' +
             '</a>'

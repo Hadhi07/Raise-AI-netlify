@@ -48,13 +48,27 @@ window.ARCHITECT_COURSE = {
     {
       number: 2,
       label: "Module 2",
-      status: "upcoming",
-      youtubeUrl: "",
+      status: "active",
+      youtubeUrl: "https://youtu.be/UYzoKtl0Jso",
       assets: [
-        { label: "Interactive 3D Plan Demo", url: "https://claude.ai/artifact/5YqNqveQGjX1HKCQDiDpyz" },
-        { label: "Module 2 Asset", url: "" }
+        {
+          label: "MCP setup Skill",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-ai-architectural-mcp-setup.skill",
+          download: "raise-ai-architectural-mcp-setup.skill"
+        },
+        {
+          label: "Interactive 3D Plan Demo",
+          url: "https://claude.ai/artifact/5YqNqveQGjX1HKCQDiDpyz"
+        }
       ],
-      note: "Short note about what is taught in Module 2. Edit this text in course-data.js anytime."
+      note: [
+        "Download the MCP setup Skill below to connect Claude Desktop to your architectural software",
+        "Supports SketchUp, AutoCAD, Revit, Blender, Rhino, 3ds Max, and D5 on Windows or Mac",
+        "Step-by-step beginner setup guide (written for both Malayalam and simple English)",
+        "Explore the Interactive 3D Plan Demo link below for reference",
+        "Tap the Assignment button below to share your Module 2 work on WhatsApp"
+      ]
     },
     {
       number: 3,

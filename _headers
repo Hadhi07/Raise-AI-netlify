@@ -12,6 +12,9 @@
 # Private pages: keep out of search results
 /course/*
   X-Robots-Tag: noindex, nofollow
+/course/architects/assets/*.skill
+  Content-Disposition: attachment
+  Content-Type: application/octet-stream
 /replay/*
   X-Robots-Tag: noindex, nofollow
 /payment/*
