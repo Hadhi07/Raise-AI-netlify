@@ -217,7 +217,7 @@ Yes. Copy them, change them and share them with your team. They work on the free
 Remove anything that identifies the client or the plot, such as names, phone numbers, addresses and survey numbers, before you paste. Check your account's data settings, and follow any confidentiality terms in your agreement with the client.
 
 ### Where can architects in Kerala learn AI properly?
-Raise AI, an AI upskilling institute in Kozhikode, Kerala, runs a 10-day hands-on cohort for architects and interior designers: plot-to-project visuals, render-to-video walkthroughs, material control and studio marketing. There is a free recorded session to watch first on the [architects page](/architects/).
+Raise AI, an AI upskilling institute in Kozhikode, Kerala, runs a 10-day hands-on cohort for architects and interior designers: plot-to-project visuals, render-to-video walkthroughs, material control and studio marketing. See the [course page](/brochure/architects/) for details.
 :::
 
 :::sources

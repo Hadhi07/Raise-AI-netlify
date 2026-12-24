@@ -15,6 +15,7 @@ Raise AI is an AI upskilling company in Kerala, India. We teach working professi
 
 ## Blog posts
 
+- AI news for architects: Claude quick write, Gemini Helium and Skydive on Windows (21 Dec 2026): This week's verified AI news for architects and engineers: talk-to-type anywhere with Claude quick write, the faster Gemini Helium, and ChatGPT Skydive on Windows. URL: https://raiseai.in/blog/ai-news-architects-engineers-2026-12-21/
 - AI news for architects: Claude Plugins, SketchUp models from a chat and GPT-6.2 in ChatGPT (30 Nov 2026): This week's verified AI news for architects and engineers: Claude's new Plugins page, SketchUp models from a Claude chat, and GPT-6.2 in ChatGPT chat. URL: https://raiseai.in/blog/ai-news-architects-engineers-2026-11-30/
 - AI news for architects: ChatGPT Live Dictation, free Gemini Tasks in India and more (24 Nov 2026): This week's verified AI news for architects and civil engineers: ChatGPT Live Dictation, free Tasks in Gemini in India, Gemini Notebook sites and GPT-6.2. URL: https://raiseai.in/blog/ai-news-architects-engineers-2026-11-24/
 - Free AI virtual staging: furnish empty flat photos with Gemini or ChatGPT: Furnish photos of empty flats for free with Gemini or ChatGPT. 8 copy-paste staging prompts for builders, agents and interior designers, plus honest labelling. URL: https://raiseai.in/blog/ai-virtual-staging-free/
@@ -48,8 +49,7 @@ Raise AI is an AI upskilling company in Kerala, India. We teach working professi
 
 - Live AI workshop: Flow AI Fundamentals: A 2-hour online live class for beginners teaching how to make AI videos with free browser tools on Google Meet. URL: https://raiseai.in/webinar/
 - Live AI webinar: Snap With AI for Architects: A live 2-hour webinar on Google Meet every Saturday (9:00 to 11:00 PM IST) for architects, interior designers and civil engineers covering Google Flow, the Snap Method, and watermark-free export with free tools (recording available). URL: https://raiseai.in/webinar/architects/
-- AI Architect Accelerator Program (From Empty Site to Finished Space): A 10-day hands-on cohort for architects and interior designers in 5 modules (plot photo to finished project visuals, render to cinematic walkthrough video, Google Flow, Kling and Seedance, material and finish control, studio marketing films), with a free recorded session. URL: https://raiseai.in/architects/
-- AI Architect Accelerator Program brochure: Founding batch course brochure for architects, interior designers, and civil engineers covering all 5 modules (plot to dream project, floor plan to 3D walkthrough, Flow/Kling/Seedance video, snap & control, studio marketing), pricing, and ₹499 advance booking. URL: https://raiseai.in/brochure/architects/
+- AI Architect Accelerator Program: 10-day live course for architects and interior designers covering all 5 modules (plot to dream project, floor plan to 3D walkthrough, Flow/Kling/Seedance video, snap & control, studio marketing), and pricing. URL: https://raiseai.in/brochure/architects/
 - AI Ad Video Production Masterclass: A 14-day live AI bootcamp in 7 modules covering precision editing, scripting, character consistency, AI influencers, product B-roll, UGC ads, and 3D, cartoon and cinematic styles. URL: https://raiseai.in/brochure/
 
 ## Founder

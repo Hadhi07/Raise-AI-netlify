@@ -23,7 +23,9 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
      engineers no longer named). Live on Google Meet at 9 PM IST on days 1, 3, 5, 7, 9;
      practice days in between; 1 month of Google AI Pro paid by Raise AI; 7-day results
      refund guarantee (terms apply); batch dates and seat price change: never quote them.
-  3. `/architects/`: free recorded session plus the earlier module list.
+  3. `/architects/` was removed on 24 Dec 2026 and redirects to `/brochure/architects/`.
+     Course pages show no batch date or seat count (Hadhi, 24 Dec): never add one.
+     `/webinar/` (beginner workshop) is paused behind a popup since 24 Dec: do not promote it.
 - **Other offers:** `/webinar/` (2-hour beginner AI video workshop), AI Ad Video
   Production Masterclass for creators and editors.
 - **Proof:** homepage numbers (25+ course students, 500+ webinar attendees, ₹1,00,000+

@@ -246,7 +246,7 @@ A complete answer in 2 to 4 sentences.
 ```
 
 `:::cta` places the mid-post call to action once, about one third of the way down.
-`cta: aec` (free architects session on `/architects/`) is for architecture, interiors, civil and weekly news posts.
+`cta: aec` (live architects webinar on `/webinar/architects/`) is for architecture, interiors, civil and weekly news posts.
 `cta: webinar` (live workshop) is for AI video and general posts.
 
 ## Files
