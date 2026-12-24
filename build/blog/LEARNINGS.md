@@ -86,3 +86,10 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
   still nothing found, brand unknown: escalated indexing to Hadhi. News: 3 items passed
   (Claude quick write, Gemini Helium, Skydive on Windows); left out the unconfirmed
   "free Skydive hour for Plus", Meta Muse (errands), Kling 4.5 (anime), Claude widgets.
+- **25 Dec 2026** (Hadhi's request, outside the weekly run). Search Console verified and
+  sitemap accepted on 24 Dec, so "not indexed" above is out of date. First buyer-search
+  baseline: raiseai.in shows up for 7 of 11 (`performance/buyer-keywords.json`), mostly the
+  homepage. Absent for "best ai course in kerala", both India searches and Kozhikode.
+  Added three buyer pages (India, interior designers, Malayalam). A Thursday check now runs
+  from `SEO-CHECK.md`. The 10-day course is for architects and interior designers only; civil
+  engineers belong to the 2-hour webinar. Course pages carry no batch dates.

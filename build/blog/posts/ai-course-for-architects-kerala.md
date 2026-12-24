@@ -7,7 +7,7 @@ crumb: AI course for architects in Kerala
 slug: ai-course-for-architects-kerala
 category: ai-for-architects
 date: 2026-11-17
-updated: 2026-12-21
+updated: 2026-12-25
 keywords: ai course for architects in kerala | ai course for architects | ai course for interior designers | ai for civil engineers course | ai training for architects india | learn ai for architecture
 audience: Architects, interior designers and civil engineers in Kerala and India
 cta: aec
@@ -51,7 +51,7 @@ Use this checklist before you pay for any course, including ours.
 | Recordings | You get the recording of every class | No replay |
 | After class | A group or support channel for questions | Nothing after the last session |
 
-Two more questions are worth asking. First, does the course admit what AI cannot do? A trainer who says AI will produce your working drawings or structural design is selling, not teaching. Second, is it built for your field? An architect, an interior designer and a site engineer use the same tools for very different jobs.
+Interior designers have a separate guide: [AI course for interior designers](/blog/ai-course-for-interior-designers/). Two more questions are worth asking. First, does the course admit what AI cannot do? A trainer who says AI will produce your working drawings or structural design is selling, not teaching. Second, is it built for your field? An architect, an interior designer and a site engineer use the same tools for very different jobs.
 
 ## Can you learn AI for architecture for free?
 
@@ -81,7 +81,7 @@ Self-learning works for people who practise every week. A live course mainly buy
 
 Raise AI is an AI upskilling institute based at KINFRA Advanced Technology Park, Kozhikode, Kerala. It teaches working professionals to use AI in their own job, in live online classes.
 
-For architects and interior designers, Raise AI runs the **AI Architect Accelerator Program**, a 10-day hands-on course. According to the [course page](/brochure/architects/), the class meets live on Google Meet at 9 PM IST on days 1, 3, 5, 7 and 9, with the next day for practice and an assignment, and it includes one month of Google AI Pro paid by Raise AI. The next batch date and seat price are on that page. It has five modules:
+For architects and interior designers, Raise AI runs the **AI Architect Accelerator Program**, a 10-day hands-on course. According to the [course page](/brochure/architects/), the class meets live on Google Meet at 9 PM IST on days 1, 3, 5, 7 and 9, with the next day for practice and an assignment, and it includes one month of Google AI Pro paid by Raise AI. The seat price is on that page, and you can ask for the next batch date on WhatsApp. It has five modules:
 
 - **Module 1, pitch the dream:** take a photo of the client's empty plot and show their finished home standing on it, with one look across every angle.
 - **Module 2, plan to 3D:** turn a floor plan, a hand sketch or a described idea into a 3D house the client walks through from a link, with editable files for SketchUp, Revit or AutoCAD.
