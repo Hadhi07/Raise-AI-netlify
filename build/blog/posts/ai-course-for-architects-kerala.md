@@ -89,7 +89,7 @@ For architects and interior designers, Raise AI runs the **AI Architect Accelera
 - **Module 4, snap and control:** put your own designed interior into a real empty room, in a photo or a video, with the exact tile, glass or ceiling you chose.
 - **Module 5, studio marketing:** house films and reels that bring enquiries.
 
-The five modules, price and refund terms are on the [course page](/brochure/architects/), and you can message the team on WhatsApp with questions. New to AI and want a smaller first step? The 2-hour [live AI workshop](/webinar/) is a beginner class on making AI video with free tools.
+The five modules, price and refund terms are on the [course page](/brochure/architects/), and you can message the team on WhatsApp with questions. New to AI and want a smaller first step? The 2-hour [live webinar for architects](/webinar/architects/) teaches the Snap Method with free tools.
 
 ## What can AI not do for an architect?
 

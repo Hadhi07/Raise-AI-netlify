@@ -62,9 +62,9 @@ const CTAS = {
   webinar: {
     tag: 'Live webinar',
     text: 'Want to do this with us, live?',
-    button: 'Start with the live webinar',
-    bar: 'Register for live workshop',
-    href: '/webinar/',
+    button: 'Join the architects webinar',
+    bar: 'Join the architects webinar',
+    href: '/webinar/architects/',
     event: 'blog_to_webinar',
     pixel: 'BlogToWebinar',
     final: 'Reading is step one. <span class="key">Building is step two.</span>',

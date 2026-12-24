@@ -125,7 +125,7 @@ It is a good fit if you are a working professional who wants to use AI in your o
 
 Two ways to start:
 
-- **The 2-hour live AI workshop.** A beginner class where you make your first AI video with free tools. It is the low-risk way to see how Raise AI teaches. See the [live AI workshop](/webinar/).
+- **The 2-hour live webinar for architects.** Learn the Snap Method in Google Flow with free tools, live on Google Meet. See the [live architects webinar](/webinar/architects/).
 - **The AI Architect Accelerator Program.** For architects, interior designers and civil engineers. See [AI Architect Accelerator Program](/brochure/architects/), or read [how to choose an AI course for architects](/blog/ai-course-for-architects-kerala/).
 
 To see the kind of thing you will make, start with our free guide on [how to make an AI video ad](/blog/how-to-make-an-ai-video-ad-for-free/).
