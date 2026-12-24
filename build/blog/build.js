@@ -844,7 +844,7 @@ ${posts.map((p) => `    <item>
       <link>${p.url}</link>
       <guid isPermaLink="true">${p.url}</guid>
       <description>${xml(p.description)}</description>
-      <author>hadhi@raiseai.in (${xml(AUTHOR.name)})</author>
+      <author>support@raiseai.in (${xml(AUTHOR.name)})</author>
       <category>${xml(CATEGORIES[p.category])}</category>
       <pubDate>${rfc822(p.date)}</pubDate>
     </item>`).join('\n')}
