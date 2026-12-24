@@ -89,7 +89,7 @@ For architects and interior designers, Raise AI runs the **AI Architect Accelera
 - **Module 4, snap and control:** put your own designed interior into a real empty room, in a photo or a video, with the exact tile, glass or ceiling you chose.
 - **Module 5, studio marketing:** house films and reels that bring enquiries.
 
-The [architects page](/architects/) also has a free recorded session showing the workflow, so you can watch the teaching before you decide. Seats, price and the current offer are on the [architects page](/architects/), and you can message the team on WhatsApp with questions. New to AI and want a smaller first step? The 2-hour [live AI workshop](/webinar/) is a beginner class on making AI video with free tools.
+The five modules, price and refund terms are on the [course page](/brochure/architects/), and you can message the team on WhatsApp with questions. New to AI and want a smaller first step? The 2-hour [live AI workshop](/webinar/) is a beginner class on making AI video with free tools.
 
 ## What can AI not do for an architect?
 
@@ -108,7 +108,7 @@ The best AI course for an architect is one that is live, built for design practi
 No. Everything in this guide is done by typing plain instructions into tools such as ChatGPT, Gemini and Google Flow. If you can write a clear brief for a junior, you can prompt an AI.
 
 ### Is the AI Architect Accelerator Program online or offline?
-It is online, so you can join from anywhere in Kerala, the rest of India or the Gulf. The [architects page](/architects/) has a free recorded session, the five modules and the current batch details.
+It is online, so you can join from anywhere in Kerala, the rest of India or the Gulf. The [course page](/brochure/architects/) has the five modules, price and refund terms.
 
 ### How long does it take to learn AI for architecture?
 You can get useful results in the first week: a better brief, a render from a sketch, a client email. Being fast and consistent across all six skills usually takes a few weeks of practice on real projects.
