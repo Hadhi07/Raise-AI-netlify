@@ -880,7 +880,7 @@ function llms(posts) {
   let s = read(file);
   s = s.replace(/^- Guide: .*\n/gm, '');
   s = s.replace(/^- Blog: .*$/m, `- Blog: ${BLOG.description} URL: ${SITE}/blog/`);
-  s = s.replace(/## Blog posts\n[\s\S]*?(?=\n## )/, '').replace(/\n{3,}/g, '\n\n');
+  s = s.replace(/## Blog posts\n[\s\S]*?\n(?=## )/g, '').replace(/\n{3,}/g, '\n\n');
   const section = `## Blog posts\n\n${posts.map((p) => `- ${p.title}: ${p.description} URL: ${p.url}`).join('\n')}\n`;
   return s.replace('\n## Courses', `\n${section}\n## Courses`);
 }
