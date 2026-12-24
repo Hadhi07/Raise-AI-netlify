@@ -11,14 +11,14 @@ updated: 2026-12-21
 keywords: ai course for architects in kerala | ai course for architects | ai course for interior designers | ai for civil engineers course | ai training for architects india | learn ai for architecture
 audience: Architects, interior designers and civil engineers in Kerala and India
 cta: aec
-answer: A good AI course for architects in Kerala should teach six job skills: prompting for briefs and documents, sketch to render, room restyling and staging, walkthrough video, site and BOQ paperwork, and marketing your practice. Choose a course that is live, uses your own projects, and is taught by someone who shows real work. Raise AI in Kozhikode is building a live online cohort for architects, interior designers and civil engineers, taught in Malayalam with English terms.
+answer: A good AI course for architects in Kerala should teach six job skills: prompting for briefs and documents, sketch to render, room restyling and staging, walkthrough video, site and BOQ paperwork, and marketing your practice. Choose a course that is live, uses your own projects, and is taught by someone who shows real work. Raise AI in Kozhikode runs a 10-day live online course for architects and interior designers, taught in Malayalam with English terms.
 ---
 
 :::takeaways
 - You do not need coding. You need six practical skills that fit a design or construction practice.
 - Judge any course on seven points: live teaching, your own projects, real output, current tools, language, recordings and support after class.
 - You can start free today with ChatGPT and Gemini and the guides on this blog.
-- Raise AI's 10-day cohort for architects and interior designers covers plot-to-project visuals, walkthrough videos, material control and studio marketing, with a free session to watch first.
+- Raise AI's 10-day cohort for architects and interior designers covers plot-to-project visuals, walkthrough videos, material control and studio marketing.
 - AI does not replace your drawings, your engineer or your licence. It removes hours of repeat work around them.
 :::
 
