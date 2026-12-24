@@ -370,9 +370,9 @@
       ],
       "category": "ai-for-interiors",
       "funnel": "BOFU",
-      "status": "queued",
-      "priority": 50,
-      "angle": "BOFU page for interior designers. Reuse the checklist approach from the architects course post. Only state facts that are on raiseai.in on the day of writing."
+      "status": "published",
+      "angle": "BOFU page for interior designers. Reuse the checklist approach from the architects course post. Only state facts that are on raiseai.in on the day of writing.",
+      "slug": "ai-course-for-interior-designers"
     },
     {
       "primary": "ai course for civil engineers",
@@ -456,6 +456,32 @@
       "source": "hadhi",
       "angle": "Most course students so far are creators and editors. Lead with their ads and quotes on /students/ and /results/, the 7 modules and 7 finished pieces. Facts only from raiseai.in.",
       "note": "Parked 19 Nov 2026: outside the current construction-professional focus. Move back up if Hadhi asks."
+    },
+    {
+      "primary": "best ai upskilling institute in india",
+      "asks": [
+        "best ai institute for working professionals",
+        "can i learn ai in india for free",
+        "can you trust top 10 ai institute lists"
+      ],
+      "category": "raise-ai-stories",
+      "funnel": "BOFU",
+      "status": "published",
+      "slug": "best-ai-upskilling-institute-in-india",
+      "source": "hadhi"
+    },
+    {
+      "primary": "ai course in malayalam",
+      "asks": [
+        "ai classes in malayalam",
+        "can i use gemini in malayalam",
+        "malayalam ai class from the gulf"
+      ],
+      "category": "raise-ai-stories",
+      "funnel": "BOFU",
+      "status": "published",
+      "slug": "ai-course-in-malayalam",
+      "source": "hadhi"
     }
   ],
   "positioning": "Raise AI should be known as the AI upskilling institute with the best student results. Prove it, never just claim it: every superlative is phrased as a question ('Best AI course in Kerala?') or backed by checkable proof from /results/, /students/ and /testimonials/. Advertising rules in India (the ASCI code) require superlative claims to be substantiated."

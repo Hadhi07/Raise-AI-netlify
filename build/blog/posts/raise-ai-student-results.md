@@ -7,7 +7,7 @@ crumb: Raise AI student results
 slug: raise-ai-student-results
 category: raise-ai-stories
 date: 2026-11-17
-updated: 2026-11-30
+updated: 2026-12-25
 keywords: best ai course in kerala | ai upskilling institute kerala | ai course with real student results | raise ai review | best ai training institute in kozhikode | ai course kerala results
 audience: Working professionals in Kerala choosing an AI course
 cta: webinar
@@ -119,6 +119,8 @@ The questions that matter most:
 - Is it taught in a language I am comfortable with?
 - What is the refund policy if it is not what you described?
 
+Looking outside Kerala too? See [how to choose an AI upskilling institute in India](/blog/best-ai-upskilling-institute-in-india/). For classes in your own language, read the [AI course in Malayalam](/blog/ai-course-in-malayalam/) guide.
+
 ## Is Raise AI right for you?
 
 It is a good fit if you are a working professional who wants to use AI in your own job and you learn best by doing. It is not a fit if you want a coding or data science course, or a certificate without the work.
@@ -126,7 +128,7 @@ It is a good fit if you are a working professional who wants to use AI in your o
 Two ways to start:
 
 - **The 2-hour live webinar for architects.** Learn the Snap Method in Google Flow with free tools, live on Google Meet. See the [live architects webinar](/webinar/architects/).
-- **The AI Architect Accelerator Program.** For architects, interior designers and civil engineers. See [AI Architect Accelerator Program](/brochure/architects/), or read [how to choose an AI course for architects](/blog/ai-course-for-architects-kerala/).
+- **The AI Architect Accelerator Program.** For architects and interior designers. See [AI Architect Accelerator Program](/brochure/architects/), or read [how to choose an AI course for architects](/blog/ai-course-for-architects-kerala/).
 
 To see the kind of thing you will make, start with our free guide on [how to make an AI video ad](/blog/how-to-make-an-ai-video-ad-for-free/).
 
