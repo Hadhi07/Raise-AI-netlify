@@ -29,7 +29,7 @@ best, most successful student results. Every post supports that, honestly:
   Kerala?") or next to checkable evidence. Never write "No.1", "India's best" or
   "guaranteed". Indian advertising rules (the ASCI code) require superlative claims
   to be substantiated, and answer engines distrust pages that boast.
-- **Only real numbers.** The current numbers are the ones on the homepage (850+
+- **Only real numbers.** The current numbers are the ones on the homepage (1,000+
   webinar attendees, 25,000+ community, ₹1,00,000+ earned by students). Do not publish a
   student count (Hadhi, 26 Dec 2026). If the
   homepage changes, update `PROOF` in `build/blog/build.js` to match.

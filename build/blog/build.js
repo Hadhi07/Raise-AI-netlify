@@ -94,7 +94,7 @@ const CTAS = {
 
 // Proof line shown in the mid-post box on every post. Keep these numbers in sync
 // with the "Real numbers from real students" block on the homepage.
-const PROOF = '850+ live webinar attendees, a community of 25,000+ and ₹1,00,000+ earned by students. <a href="/results/">See what they made</a>';
+const PROOF = '1,000+ live webinar attendees, a community of 25,000+ and ₹1,00,000+ earned by students. <a href="/results/">See what they made</a>';
 
 const ARROW = '<i><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 

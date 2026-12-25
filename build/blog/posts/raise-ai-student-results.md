@@ -12,14 +12,14 @@ keywords: best ai course in kerala | ai upskilling institute kerala | ai course 
 audience: Working professionals in Kerala choosing an AI course
 cta: webinar
 featured: true
-answer: The best AI course in Kerala is the one whose students can show finished work: real ads, real clients and their own reviews. Judge any institute by named students, work you can watch and reviews in the students' own voices, not by certificates or promises. Raise AI in Kozhikode publishes all three: two finished batches of named students, 850+ live webinar attendees, and AI ads its students made for real businesses.
+answer: The best AI course in Kerala is the one whose students can show finished work: real ads, real clients and their own reviews. Judge any institute by named students, work you can watch and reviews in the students' own voices, not by certificates or promises. Raise AI in Kozhikode publishes all three: two finished batches of named students, 1,000+ live webinar attendees, and AI ads its students made for real businesses.
 ---
 
 :::takeaways
 - A certificate proves attendance. Finished work proves skill. Ask every institute to show the second.
 - Look for three kinds of proof: named students, work you can watch, and reviews in the students' own voices.
 - Raise AI publishes its students' names, their AI ads and their voice-note reviews on its website.
-- By Raise AI's own count: 850+ webinar attendees, a community of 25,000+ people and ₹1,00,000+ earned by students using what they learned.
+- By Raise AI's own count: 1,000+ webinar attendees, a community of 25,000+ people and ₹1,00,000+ earned by students using what they learned.
 - Start small: a 2-hour live workshop shows you the teaching style before you commit to a full course.
 :::
 
@@ -60,7 +60,7 @@ These are Raise AI's own published numbers and pages. Everything here can be che
 | Result | Where to check it |
 | --- | --- |
 | Two batches of the AI Ad Video Production course completed | [Students page](/students/) |
-| 850+ people joined the live AI webinar classes | [Homepage](/) and [reviews](/reviews/) |
+| 1,000+ people joined the live AI webinar classes | [Homepage](/) and [reviews](/reviews/) |
 | ₹1,00,000+ earned by students using the skills taught | [Homepage](/) |
 | 10 AI ads made by course students for businesses: a toothpaste brand, a dress shop, a jewellery shop, a kids' school, a second-hand car shop and more | [Student Results](/results/) |
 | Voice-note reviews from 6 course students and many webinar attendees | [Testimonials](/testimonials/) |

@@ -35,7 +35,7 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
   Q&A and feedback (Hadhi, 25 Dec 2026). Never write that every class is live. He calls the courses "hybrid".
   Webinars are completely live, and most people meet Raise AI there first.
 - **No GST wording:** Raise AI is not GST registered. Never write that prices include GST.
-- **Proof:** homepage numbers (850+ webinar attendees, 25,000+ community, ₹1,00,000+ earned; no
+- **Proof:** homepage numbers (1,000+ webinar attendees, 25,000+ community, ₹1,00,000+ earned; no
   student count, no "100% satisfied", no profit margin. Community = @hadhi_creates_ 18,950,
   @raise_ai 4,500, LinkedIn 1,000+, WhatsApp 2,000+, from Hadhi on 26 Dec 2026) match `PROOF` in `build.js`. The brochure adds Shafeeq's HiLite project result.
 - **Hadhi sometimes edits generated blog HTML directly** (15 Dec). He also updated the
