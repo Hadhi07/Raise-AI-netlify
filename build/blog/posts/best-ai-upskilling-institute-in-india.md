@@ -44,7 +44,7 @@ These details come from each provider's own page, checked on 25 December 2026. P
 | SWAYAM Plus, IIT Madras (2025 batch) | 25 to 45 hours per course | Online | Free, small fee for a certificate | Students, faculty and working professionals |
 | Google AI Essentials | Under 10 hours | Self-paced videos | 20 US dollars a month after a 7-day trial | Anyone, no experience needed |
 | IIM Kozhikode AI Officer Programme | 30 weeks, 4 to 6 hours a week | Mostly self-paced, some live | Not stated on the page | Graduates or diploma holders with 7 or more years of work |
-| Raise AI, AI Architect Accelerator Program | 10 days | Live on Google Meet, with recordings | See the [course page](/brochure/architects/) | Architects and interior designers |
+| Raise AI, AI Architect Accelerator Program | 10 days | Live on Google Meet, plus practical recordings | See the [course page](/brochure/architects/) | Architects and interior designers |
 
 ## How do you check any AI institute before paying?
 
@@ -93,7 +93,7 @@ We sell courses too. That is why this page does not give scores or put us at num
 
 ## When is Raise AI the right choice?
 
-Raise AI is an AI upskilling institute in Kozhikode, Kerala. It teaches working professionals to use AI in the job they already have, in live online classes.
+Raise AI is an AI upskilling institute in Kozhikode, Kerala. It teaches working professionals to use AI in the job they already have, online, with recorded lessons and live sessions.
 
 It fits you if:
 

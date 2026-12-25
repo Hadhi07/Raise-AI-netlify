@@ -1,6 +1,6 @@
 # Raise AI
 
-Raise AI is an AI upskilling institute in Kozhikode (Calicut), Kerala, India. We teach working professionals how to use AI in their own job, through live online AI courses, classes, workshops and training, in simple Malayalam with English technical terms.
+Raise AI is an AI upskilling institute in Kozhikode (Calicut), Kerala, India. We teach working professionals how to use AI in their own job, through online AI courses with recorded lessons and live Google Meet sessions, plus live workshops, in simple Malayalam with English technical terms.
 
 ## Pages
 
@@ -38,8 +38,8 @@ Raise AI is an AI upskilling institute in Kozhikode (Calicut), Kerala, India. We
 ## Courses
 
 - Live AI webinar: Snap With AI for Architects: A live 2-hour webinar on Google Meet every Saturday (9:00 to 11:00 PM IST) for architects, interior designers and civil engineers covering Google Flow, the Snap Method, and watermark-free export with free tools (recording available). URL: https://raiseai.in/webinar/architects/
-- AI Architect Accelerator Program: 10-day live course for architects and interior designers covering all 5 modules (plot to dream project, floor plan to 3D walkthrough, Flow/Kling/Seedance video, snap & control, studio marketing), and pricing. URL: https://raiseai.in/brochure/architects/
-- AI Ad Video Production Masterclass: A 14-day live AI bootcamp in 7 modules covering precision editing, scripting, character consistency, AI influencers, product B-roll, UGC ads, and 3D, cartoon and cinematic styles. URL: https://raiseai.in/brochure/
+- AI Architect Accelerator Program: 10-day online course (live sessions plus practical recordings) for architects and interior designers covering all 5 modules (plot to dream project, floor plan to 3D walkthrough, Flow/Kling/Seedance video, snap & control, studio marketing), and pricing. URL: https://raiseai.in/brochure/architects/
+- AI Ad Video Production Masterclass: A 14-day online AI course in 7 modules (recorded lessons plus live sessions) covering precision editing, scripting, character consistency, AI influencers, product B-roll, UGC ads, and 3D, cartoon and cinematic styles. URL: https://raiseai.in/brochure/
 
 ## Founder
 

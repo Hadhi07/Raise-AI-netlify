@@ -45,7 +45,7 @@ The courses below go from ₹59 for a two-hour starter to ₹21,000 for a 150-ho
 | Generative AI and Prompt Engineering, ASAP Kerala | 150 hours, about 15 weeks | Online | ₹21,000 with GST | Graduates and degree students with basic programming skills |
 | AI for Business Professionals, IIM Kozhikode | 6 months | Online, with 2 days on campus | Not stated in the brochure | Business professionals, no technical background needed |
 | AI for Chartered Accountants, Level 1, ICAI (2024 batch) | 3 days | Classroom in Kozhikode | ₹5,000 plus GST | Chartered accountants |
-| AI Architect Accelerator Program, Raise AI | 10 days | Live online in Malayalam, with recordings | See the [course page](/brochure/architects/) | Architects and interior designers |
+| AI Architect Accelerator Program, Raise AI | 10 days | Online in Malayalam, live sessions plus recordings | See the [course page](/brochure/architects/) | Architects and interior designers |
 
 The ICAI row shows a past batch from 2024. Fees and dates change, so message the institute and ask for the next date and the present fee before you plan.
 
@@ -97,13 +97,13 @@ The reply tells you a lot about the institute.
 
 ## What does Raise AI offer in Kozhikode?
 
-Raise AI is an AI upskilling institute with its office in Ramanattukara, Kozhikode. Every class is live online, taught in simple Malayalam with English technical terms, and recorded.
+Raise AI is an AI upskilling institute with its office in Ramanattukara, Kozhikode. Its courses are fully online and mix recorded lessons with live Google Meet sessions, in simple Malayalam with English technical terms.
 
 | Detail | Raise AI |
 | --- | --- |
 | Office | 4th Floor, KINFRA Advanced Technology Park, Ramanattukara, Kozhikode, Kerala 673633 |
 | Visiting hours | 10 AM to 7 PM, all seven days, for enquiries and student meetups |
-| Classes | Live on Google Meet. There are no classroom classes |
+| Classes | Recorded lessons plus live Google Meet sessions. There are no classroom classes |
 | For architects and interior designers | [AI Architect Accelerator Program](/brochure/architects/), 10 days |
 | For creators, editors and marketers | [AI Ad Video Production Masterclass](/brochure/), 14 days |
 | WhatsApp | [+91 73560 03301](https://wa.me/917356003301) |
@@ -123,7 +123,7 @@ Yes. Raise AI in Ramanattukara teaches live online in simple Malayalam with Engl
 Yes. You need coding only if you want to build AI systems or work in data science. IIM Kozhikode's programme for business professionals says it needs no technical background, and Raise AI's courses need no coding.
 
 ### Does Raise AI have classroom classes in Kozhikode?
-No. All Raise AI classes are live on Google Meet. The Ramanattukara office is open for enquiries and student meetups, from 10 AM to 7 PM on all seven days.
+No. Raise AI teaches online, with recorded lessons and live Google Meet sessions. The Ramanattukara office is open for enquiries and student meetups, from 10 AM to 7 PM on all seven days.
 
 ### Is an AI course in Kozhikode the same as an AI course in Calicut?
 Yes. Calicut is the older English name of Kozhikode, and institutes use both. Search both names, because some course pages use only one.

@@ -100,7 +100,7 @@ Our students page lists the people who finished a Raise AI course, with their ow
 
 These are two people's results, not an average. See all the [named students](/students/), their [finished work](/results/) and their [voice reviews](/testimonials/), then ask us anything on WhatsApp.
 
-Raise AI is an AI upskilling institute in Kozhikode, Kerala. Classes are live online in simple Malayalam. Right now there is a [10-day program for architects and interior designers](/brochure/architects/) and a [14-day course on AI ad videos](/brochure/).
+Raise AI is an AI upskilling institute in Kozhikode, Kerala. It teaches online in simple Malayalam, with recorded lessons and live sessions. Right now there is a [10-day program for architects and interior designers](/brochure/architects/) and a [14-day course on AI ad videos](/brochure/).
 
 If you decide that a course is worth it, these guides help you choose one: [best AI course in Kerala](/blog/raise-ai-student-results/), [AI course in Kozhikode](/blog/ai-course-in-kozhikode-calicut/) and [AI upskilling institutes in India](/blog/best-ai-upskilling-institute-in-india/).
 
@@ -112,7 +112,7 @@ It is worth it only if you are stuck on something specific, such as images, vide
 Choose one that uses examples from your job, teaches live, and shows work by named students. Raise AI in Kozhikode teaches architects, interior designers and creators live online in Malayalam. For general office skills, a short self-paced course is cheaper.
 
 ### Can I learn AI while working full time?
-Yes. Look for evening classes or recordings, and keep one hour a day for practice on your own work. Raise AI's live classes are at 9 PM India time, and every class is recorded.
+Yes. Look for evening classes or recordings, and keep one hour a day for practice on your own work. Raise AI's courses mix recorded lessons with live sessions at 9 PM India time, and the live sessions are recorded too.
 
 ### Does an AI course guarantee a job or a higher income?
 No. A course can give you a skill and finished work to show. Income depends on your clients, your effort and your market. Be careful with anyone who promises an amount.

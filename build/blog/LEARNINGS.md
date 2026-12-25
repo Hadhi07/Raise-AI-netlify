@@ -31,6 +31,8 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
 - **Address, the same everywhere:** 4th Floor, KINFRA Advanced Technology Park, Ramanattukara,
   Kozhikode, Kerala 673633. KINFRA's own site gives this PIN for the park; 673631 is Feroke.
   Visitors 10 AM to 7 PM, all seven days. All classes are online.
+- **Courses are a mix, not all live:** recorded lessons plus live Google Meet sessions for teaching,
+  Q&A and feedback (Hadhi, 25 Dec 2026). Never write that every class is live. The webinar is live.
 - **No GST wording:** Raise AI is not GST registered. Never write that prices include GST.
 - **Proof:** homepage numbers (25+ course students, 500+ webinar attendees, ₹1,00,000+
   earned) match `PROOF` in `build.js`. The brochure adds Shafeeq's HiLite project result.
