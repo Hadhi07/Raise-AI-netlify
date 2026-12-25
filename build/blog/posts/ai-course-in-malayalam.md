@@ -78,7 +78,7 @@ Ask for a short clip of a real class. In one minute you will know if you can fol
 
 ## Which Raise AI classes are in Malayalam?
 
-Raise AI is an AI upskilling institute in Kozhikode. Its classes are live on Google Meet, taught in simple Malayalam with English technical terms, and recorded.
+Raise AI is an AI upskilling institute in Kozhikode ([see all the AI course options there](/blog/ai-course-in-kozhikode-calicut/)). Its classes are live on Google Meet, taught in simple Malayalam with English technical terms, and recorded.
 
 | Class | Who it is for | Length |
 | --- | --- | --- |

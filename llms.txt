@@ -1,6 +1,6 @@
 # Raise AI
 
-Raise AI is an AI upskilling company in Kerala, India. We teach working professionals how to use AI in their own job, through online AI courses, AI classes, workshops and training.
+Raise AI is an AI upskilling institute in Kozhikode (Calicut), Kerala, India. We teach working professionals how to use AI in their own job, through live online AI courses, classes, workshops and training, in simple Malayalam with English technical terms.
 
 ## Pages
 
@@ -16,6 +16,7 @@ Raise AI is an AI upskilling company in Kerala, India. We teach working professi
 ## Blog posts
 
 - AI course for interior designers in Kerala and India: what to learn and how to choose: What an AI course for interior designers should teach, from room restyling to client videos, a test to try before you pay, and how the Raise AI course works. URL: https://raiseai.in/blog/ai-course-for-interior-designers/
+- AI course in Kozhikode (Calicut): which training fits your job?: Compare AI courses you can join from Kozhikode: NIELIT Calicut, IIM Kozhikode, ASAP Kerala and live Malayalam classes, with fees and questions to ask. URL: https://raiseai.in/blog/ai-course-in-kozhikode-calicut/
 - AI course in Malayalam: live classes, free ways to start and how to choose: How to learn AI in Malayalam: what to check in a course, how to use ChatGPT and Gemini in Malayalam, Manglish or English, and live classes from Raise AI. URL: https://raiseai.in/blog/ai-course-in-malayalam/
 - Best AI upskilling institute in India? How to choose the right one for your job: Compare the main types of AI upskilling in India, from free courses to executive programmes and live classes, and use 8 checks to pick the right one. URL: https://raiseai.in/blog/best-ai-upskilling-institute-in-india/
 - AI news for architects: Claude quick write, Gemini Helium and Skydive on Windows (21 Dec 2026): This week's verified AI news for architects and engineers: talk-to-type anywhere with Claude quick write, the faster Gemini Helium, and ChatGPT Skydive on Windows. URL: https://raiseai.in/blog/ai-news-architects-engineers-2026-12-21/
@@ -44,7 +45,11 @@ Hadhi Muhammed P. is the founder of Raise AI. He is an AI entrepreneur and mento
 
 ## Contact
 
-- Office: KINFRA Advanced Technology Park, Ramanattukara, Kozhikode, Kerala
+- Office: 4th Floor, KINFRA Advanced Technology Park, Ramanattukara, Kozhikode, Kerala 673633, India (10 AM to 7 PM, all seven days, for enquiries and student meetups; all classes are online)
 - WhatsApp: +91 73560 03301 (Every day, 9 AM to 10 PM IST)
 - Email: support@raiseai.in
 - Website: https://raiseai.in/
+- LinkedIn: https://www.linkedin.com/company/raiseai-in
+- YouTube: https://www.youtube.com/@Raise_withAI
+- Instagram: https://www.instagram.com/raise_ai
+- Facebook: https://www.facebook.com/raiseai.in

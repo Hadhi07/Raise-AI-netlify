@@ -110,7 +110,7 @@ To check us, look at the [student results](/results/), the [named students](/stu
 There is no single winner, because it depends on your job. Pick an institute that teaches live, uses examples from your profession and shows finished work by its students. Google AI Essentials suits general office work, and Raise AI suits Malayalam-speaking architects, designers and creators.
 
 ### Which is the best AI upskilling institute in Kerala?
-Compare institutes by student work, named students, live teaching and written refund terms. Raise AI in Kozhikode publishes its students, their work and their voice reviews. Our guide on the [best AI course in Kerala](/blog/raise-ai-student-results/) shows how to judge any institute this way.
+Compare institutes by student work, named students, live teaching and written refund terms. Raise AI in Kozhikode publishes its students, their work and their voice reviews. Our guide on the [best AI course in Kerala](/blog/raise-ai-student-results/) shows how to judge any institute this way, and there is a separate guide to an [AI course in Kozhikode](/blog/ai-course-in-kozhikode-calicut/).
 
 ### Can I learn AI in India for free?
 Yes. IIT Madras has offered free AI courses through SWAYAM Plus, with a small fee only for the certificate. You can also practise with the free plans of ChatGPT and Gemini. A paid live course mainly gives you feedback, speed and someone to ask.
