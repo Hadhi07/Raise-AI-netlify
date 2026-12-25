@@ -1,7 +1,7 @@
 ---
 title: AI course for architects in Kerala: what to learn and how to choose
 seoTitle: AI Course for Architects in Kerala: How to Choose
-description: What a good AI course for architects, interior designers and civil engineers should teach, a 7-point checklist, and how the Raise AI cohort in Kerala works.
+description: What a good AI course for architects and interior designers in Kerala should teach, a 7-point checklist, and how the live Raise AI program works.
 excerpt: The six AI skills that matter in a design practice, a checklist to judge any course, and how the Raise AI cohort works.
 crumb: AI course for architects in Kerala
 slug: ai-course-for-architects-kerala

@@ -102,7 +102,7 @@
   },
   {
    "keyword": "ai video ad making course kerala malayalam",
-   "target": "/brochure/",
+   "target": "/blog/ai-video-course-malayalam-kerala/",
    "checks": [
     {
      "date": "2026-12-25",
@@ -125,6 +125,16 @@
   {
    "keyword": "ai course in calicut",
    "target": "/blog/ai-course-in-kozhikode-calicut/",
+   "checks": []
+  },
+  {
+   "keyword": "ai video editing course in malayalam",
+   "target": "/blog/ai-video-course-malayalam-kerala/",
+   "checks": []
+  },
+  {
+   "keyword": "generative ai course for working professionals in kerala",
+   "target": "/blog/is-ai-course-worth-it/",
    "checks": []
   }
  ]

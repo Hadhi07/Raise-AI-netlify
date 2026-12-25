@@ -44,7 +44,7 @@ const AUTHOR = {
     'https://www.linkedin.com/in/hadhi-muhammed-p-71667b378/',
     'https://x.com/amHadhi',
   ],
-  bio: 'Founder of Raise AI in Kozhikode, Kerala. He makes AI video ads and teaches working professionals, including architects, interior designers and civil engineers, to use AI in their own job.',
+  bio: 'Founder of Raise AI in Kozhikode, Kerala. He makes AI video ads and teaches working professionals, including architects, interior designers, creators and editors, to use AI in their own job.',
 };
 
 // Order here is the order of the filter pills on /blog/.
@@ -78,6 +78,17 @@ const CTAS = {
     event: 'blog_to_aec',
     pixel: 'BlogToAEC',
     final: 'Prompts are step one. <span class="key">A real workflow is step two.</span>',
+  },
+  // For posts about AI video and ads: the AI Ad Video Production Masterclass page
+  advideo: {
+    tag: '14-day course',
+    text: 'Learn to make AI ad videos in Malayalam: 7 modules, and a finished piece in each one.',
+    button: 'See the AI Ad Video course',
+    bar: 'See the AI Ad Video course',
+    href: '/brochure/',
+    event: 'blog_to_advideo',
+    pixel: 'BlogToAdVideo',
+    final: 'Reading is step one. <span class="key">Making your first ad is step two.</span>',
   },
 };
 

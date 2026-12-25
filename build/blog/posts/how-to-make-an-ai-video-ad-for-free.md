@@ -7,10 +7,10 @@ crumb: How to make an AI video ad for free
 slug: how-to-make-an-ai-video-ad-for-free
 category: ai-video
 date: 2026-10-12
-updated: 2026-11-17
+updated: 2026-12-25
 keywords: ai video ad free | how to make an ai video ad | free ai video generator for ads | ai ad maker free | google flow ad video
 audience: Business owners, marketers and creators
-cta: webinar
+cta: advideo
 image: /assets/images/results/AI_advertisement_jpg.webp
 imageAlt: Frame from an AI product ad: a man in a suit speaking to the camera in an office
 imageSize: 480x853
@@ -99,6 +99,8 @@ Import your AI video clips and the ElevenLabs audio into CapCut. Then:
 - **Add sound:** put a soft whoosh on transitions and a royalty-free background track at about 15% volume.
 
 Want to see real ad videos made with this workflow? Browse our [Student Results page](/results/) to watch ads made without a camera or studio. If your work is buildings and not products, the same idea works for property: see [how to turn a render into an AI walkthrough video](/blog/ai-walkthrough-video-from-render/).
+
+Thinking of a paid course next? Our guide to an [AI video course in Malayalam](/blog/ai-video-course-malayalam-kerala/) lists what a good one should teach, and gives you a free test to do first.
 
 :::faq
 ### Can I really make an AI video ad completely for free?
