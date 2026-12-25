@@ -104,3 +104,7 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
   links the LinkedIn and Facebook pages. IndexNow key file added: after publishing, open
   `https://api.indexnow.org/indexnow?url=<page>&key=9c0181169d1d066dcb03c4b2f333cba0` in a browser to tell Bing (the cloud
   shell cannot reach it). New keyword to check: "ai course in calicut".
+  Also added: AI video course in Malayalam (Kerala), with its own button to `/brochure/` (new
+  `advideo` button in `build.js`, also used on the free video ad guide), and "Is an AI course
+  worth it?". The main buyer questions now each have one page. **Add no new buyer page for four
+  weeks.** Improve these from Search Console data instead.

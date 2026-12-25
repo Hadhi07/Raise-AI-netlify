@@ -110,7 +110,7 @@ Raise AI is an AI upskilling institute with its office in Ramanattukara, Kozhiko
 
 Before you decide, look at the [ads our students made](/results/), the [named students](/students/) and the [voice reviews](/testimonials/). Our guide on the [best AI course in Kerala](/blog/raise-ai-student-results/) shows how to judge any institute the same way.
 
-Choose someone else if you want a classroom, a coding career, a university certificate or classes fully in English.
+Choose someone else if you want a classroom, a coding career, a university certificate or classes fully in English. If you are still unsure about paying, do the [5-minute check on whether an AI course is worth it](/blog/is-ai-course-worth-it/).
 
 :::faq
 ### Which is the best AI training institute in Kozhikode?

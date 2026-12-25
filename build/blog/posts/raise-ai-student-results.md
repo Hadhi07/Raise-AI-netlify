@@ -133,7 +133,7 @@ The questions that matter most:
 - Is it taught in a language I am comfortable with?
 - What is the refund policy if it is not what you described?
 
-Looking outside Kerala too? See [how to choose an AI upskilling institute in India](/blog/best-ai-upskilling-institute-in-india/). For classes in your own language, read the [AI course in Malayalam](/blog/ai-course-in-malayalam/) guide.
+Not sure if you should pay at all? Do the [5-minute check on whether an AI course is worth it](/blog/is-ai-course-worth-it/). Want to make ads? Read how to choose an [AI video course in Malayalam](/blog/ai-video-course-malayalam-kerala/). Looking outside Kerala too? See [how to choose an AI upskilling institute in India](/blog/best-ai-upskilling-institute-in-india/). For classes in your own language, read the [AI course in Malayalam](/blog/ai-course-in-malayalam/) guide.
 
 ## Is Raise AI right for you?
 
