@@ -28,6 +28,10 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
      `/webinar/` (beginner workshop) is paused behind a popup since 24 Dec: do not promote it.
 - **Other offers:** `/webinar/` (2-hour beginner AI video workshop), AI Ad Video
   Production Masterclass for creators and editors.
+- **Address, the same everywhere:** 4th Floor, KINFRA Advanced Technology Park, Ramanattukara,
+  Kozhikode, Kerala 673633. KINFRA's own site gives this PIN for the park; 673631 is Feroke.
+  Visitors 10 AM to 7 PM, all seven days. All classes are online.
+- **No GST wording:** Raise AI is not GST registered. Never write that prices include GST.
 - **Proof:** homepage numbers (25+ course students, 500+ webinar attendees, ₹1,00,000+
   earned) match `PROOF` in `build.js`. The brochure adds Shafeeq's HiLite project result.
 - **Hadhi sometimes edits generated blog HTML directly** (15 Dec). He also updated the
@@ -93,3 +97,10 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
   Added three buyer pages (India, interior designers, Malayalam). A Thursday check now runs
   from `SEO-CHECK.md`. The 10-day course is for architects and interior designers only; civil
   engineers belong to the 2-hour webinar. Course pages carry no batch dates.
+- **25 Dec 2026, second round** (Hadhi asked for all buyer keywords). New guide for Kozhikode
+  and Calicut searches. "Best AI course in Kerala?" now has a table of the five course types,
+  with fees from official pages, because the pages that rank answer that. Home, About, Contact
+  and llms.txt now say Kozhikode (Calicut) and carry the full address; the organisation schema
+  links the LinkedIn and Facebook pages. IndexNow key file added: after publishing, open
+  `https://api.indexnow.org/indexnow?url=<page>&key=9c0181169d1d066dcb03c4b2f333cba0` in a browser to tell Bing (the cloud
+  shell cannot reach it). New keyword to check: "ai course in calicut".

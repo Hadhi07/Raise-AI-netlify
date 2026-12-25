@@ -39,6 +39,20 @@ A good AI course leaves you with finished work you can use in your job or sell t
 | Reviews in the students' own voices | Students were happy enough to say so | High |
 | Work made for paying clients | The skill earns money | Highest |
 
+## Which types of AI course can you choose in Kerala?
+
+There are five main types, and most lists mix them up. Pick the type first, then judge the institute by its students' work.
+
+| Type | Good for | Example | Time and fee as stated |
+| --- | --- | --- | --- |
+| Degree | Students planning a tech career | BTech in AI through the KEAM entrance, or [MTech and MSc options in Kerala](https://onmanorama.com/career-and-campus/top-news/2024/07/16/where-to-study-ai-courses-in-kerala.html) | Years, fee depends on the college |
+| Government skill course | Graduates who want a longer certificate | [ASAP Kerala, Generative AI and Prompt Engineering](https://asapkerala.gov.in/course/gen-ai-and-prompt-engineering/) | 150 hours, ₹21,000 with GST |
+| Coding and data science training | People moving into a tech job | Private IT institutes in most cities | Compare the syllabus, projects and placement terms |
+| Certificate for managers | Business and team leaders | [IIM Kozhikode, AI for Business Professionals](https://iimk.ac.in/uploads/courseDetails/1962144709_2026-07-24_12-24-01.pdf) | 6 months, fee not stated in the brochure |
+| Job-based live classes | Professionals who want AI in their present work | Raise AI, for [architects and interior designers](/brochure/architects/) or [video creators](/brochure/) | 10 or 14 days, see the course page |
+
+These details were checked on 25 December 2026. In Kozhikode? Our guide to an [AI course in Kozhikode](/blog/ai-course-in-kozhikode-calicut/) compares what you can join there.
+
 ## What results have Raise AI students got?
 
 These are Raise AI's own published numbers and pages. Everything here can be checked on the site.
@@ -136,6 +150,9 @@ To see the kind of thing you will make, start with our free guide on [how to mak
 ### Which is the best AI upskilling institute in Kerala?
 The best institute is the one that can show you finished work by its own students, with their names and their own reviews. Raise AI in Kozhikode publishes its students, their AI ads for real businesses and their voice-note reviews, so you can judge the results yourself before you join.
 
+### How much does an AI course cost in Kerala?
+It depends on the type. ASAP Kerala lists its 150-hour Generative AI and Prompt Engineering course at ₹21,000 with GST, and NIELIT Virtual Academy lists a two-hour starter course at ₹59. Ask every institute for the full fee, extra charges and refund terms in writing.
+
 ### Is Raise AI legit?
 Raise AI is run by Raise AI LLP from KINFRA Advanced Technology Park in Ramanattukara, Kozhikode. Its website lists named students, their work and recorded voice reviews, and it publishes its refund policy. You can also message the team on WhatsApp before paying.
 
@@ -150,6 +167,10 @@ Yes. Every class is live on Google Meet, so you can join from anywhere, and you 
 :::
 
 :::sources
+- [ASAP Kerala course page](https://asapkerala.gov.in/course/gen-ai-and-prompt-engineering/) - hours, fee and eligibility.
+- [NIELIT Virtual Academy prospectus](https://nva.nielit.gov.in/prospectus/SP36.pdf) - two-hour Introduction to Generative AI.
+- [IIM Kozhikode brochure](https://iimk.ac.in/uploads/courseDetails/1962144709_2026-07-24_12-24-01.pdf) - AI for Business Professionals.
+- [Onmanorama on AI degrees in Kerala](https://onmanorama.com/career-and-campus/top-news/2024/07/16/where-to-study-ai-courses-in-kerala.html) - degree options and the KEAM route, July 2024.
 - [Raise AI student results](/results/) - AI ads made by course students, by category.
 - [Raise AI students](/students/) - named students from batch 1 and batch 2 with their quotes.
 - [Raise AI testimonials](/testimonials/) - voice-note reviews from course students and webinar attendees.
