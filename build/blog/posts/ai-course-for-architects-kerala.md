@@ -79,7 +79,7 @@ Self-learning works for people who practise every week. A live course mainly buy
 
 ## How does the Raise AI cohort for architects work?
 
-Raise AI is an AI upskilling institute based at KINFRA Advanced Technology Park, Kozhikode, Kerala. It teaches working professionals to use AI in their own job, in live online classes.
+Raise AI is an AI upskilling institute based at KINFRA Advanced Technology Park, Kozhikode, Kerala. It teaches working professionals to use AI in their own job, online, with recorded lessons and live sessions.
 
 For architects and interior designers, Raise AI runs the **AI Architect Accelerator Program**, a 10-day hands-on course. According to the [course page](/brochure/architects/), the class meets live on Google Meet at 9 PM IST on days 1, 3, 5, 7 and 9, with the next day for practice and an assignment, and it includes one month of Google AI Pro paid by Raise AI. The seat price is on that page, and you can ask for the next batch date on WhatsApp. It has five modules:
 

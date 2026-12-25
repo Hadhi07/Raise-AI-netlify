@@ -78,7 +78,7 @@ Ask for a short clip of a real class. In one minute you will know if you can fol
 
 ## Which Raise AI classes are in Malayalam?
 
-Raise AI is an AI upskilling institute in Kozhikode ([see all the AI course options there](/blog/ai-course-in-kozhikode-calicut/)). Its classes are live on Google Meet, taught in simple Malayalam with English technical terms, and recorded.
+Raise AI is an AI upskilling institute in Kozhikode ([see all the AI course options there](/blog/ai-course-in-kozhikode-calicut/)). It teaches online with recorded lessons and live Google Meet sessions, in simple Malayalam with English technical terms.
 
 | Class | Who it is for | Length |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ You can see [work made by students](/results/) and listen to their [voice review
 
 :::faq
 ### Is there an AI course in Malayalam for beginners?
-Yes. Raise AI's courses start from setup and need no coding. Classes are live online, in simple Malayalam with English technical terms, and you get the recording.
+Yes. Raise AI's courses start from setup and need no coding. You learn from recorded lessons and live online sessions, in simple Malayalam with English technical terms.
 
 ### Can I use ChatGPT or Gemini in Malayalam?
 Google lists Malayalam as a supported language for the Gemini web app. ChatGPT can also reply in Malayalam. Read the answer carefully, and for important facts ask again in English and compare.
