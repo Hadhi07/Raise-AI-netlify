@@ -103,10 +103,6 @@ window.ARCHITECT_COURSE = {
           meta: "Download ↓",
           url: "/course/architects/assets/raise-render-to-real-film.skill",
           download: "raise-render-to-real-film.skill"
-        },
-        {
-          label: "Co-Director Prompt Bot",
-          url: "https://claude.ai/public/artifacts/ff4ab84e-c10f-4290-8373-fe10b1fb848c"
         }
       ],
       note: [
