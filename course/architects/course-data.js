@@ -89,13 +89,33 @@ window.ARCHITECT_COURSE = {
     {
       number: 3,
       label: "Module 3",
-      status: "upcoming",
-      youtubeUrl: "",
+      status: "active",
+      youtubeUrl: "https://youtu.be/FlnVEeISD7A",
       assets: [
-        { label: "Co-Director Prompt Bot", url: "https://claude.ai/public/artifacts/ff4ab84e-c10f-4290-8373-fe10b1fb848c" },
-        { label: "Module 3 Asset", url: "" }
+        {
+          label: "Model to Walkthrough Link Skill",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-ai-model-to-walkthrough-link.skill",
+          download: "raise-ai-model-to-walkthrough-link.skill"
+        },
+        {
+          label: "Render to Real Film Skill",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-render-to-real-film.skill",
+          download: "raise-render-to-real-film.skill"
+        },
+        {
+          label: "Co-Director Prompt Bot",
+          url: "https://claude.ai/public/artifacts/ff4ab84e-c10f-4290-8373-fe10b1fb848c"
+        }
       ],
-      note: "Short note about what is taught in Module 3. Edit this text in course-data.js anytime."
+      note: [
+        "Turn a finished 3D house or interior model (3ds Max, SketchUp, Blender, GLB, FBX, OBJ, or DAE) into one shareable client walkthrough link with floor plan, 360° view, renders, measuring, and day/evening lighting",
+        "Download the Model to Walkthrough Link Skill below to package your finished 3D model into an interactive link",
+        "Turn any 3D model or plain render (Blender, 3ds Max, D5, SketchUp, Revit, Lumion) into realistic images and cinematic films while keeping scale and structural details accurate",
+        "Download the Render to Real Film Skill below for guided workflows in English or Malayalam/English mix",
+        "Tap the Assignment button below to share your Module 3 work on WhatsApp"
+      ]
     },
     {
       number: 4,
