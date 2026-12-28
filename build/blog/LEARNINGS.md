@@ -112,3 +112,13 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
   `advideo` button in `build.js`, also used on the free video ad guide), and "Is an AI course
   worth it?". The main buyer questions now each have one page. **Add no new buyer page for four
   weeks.** Improve these from Search Console data instead.
+- **28 Dec 2026** (weekly run). Site scan: the other session's 24 to 26 Dec work is already
+  in the learnings above (Search Console verified, /architects/ removed, new proof numbers,
+  hybrid courses, six buyer pages); nothing new since. Rebuild on a clean checkout changed
+  nothing. Data: 19/19 live; post-keyword checks for "ai news for architects", "ai virtual
+  staging free" and "sketch to render ai" still absent (trade media and vendors lead);
+  buyer-keyword tracking is the Thursday SEO check's job. Hadhi's Notion X-news pull failed
+  on 25 and 28 Dec (backup scraper discontinued), so news came from web search. News: 2 items
+  passed (Claude Sonnet 5.6 free default, Claude 3D Builds); Nano Banana 3 and the Flow
+  image editor (8 Dec) left out as outside the window and named in the post.
+

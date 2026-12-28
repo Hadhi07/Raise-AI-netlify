@@ -15,6 +15,7 @@ Raise AI is an AI upskilling institute in Kozhikode (Calicut), Kerala, India. We
 
 ## Blog posts
 
+- AI news for architects: Claude Sonnet 5.6 on the free plan and Claude 3D Builds for designers (28 Dec 2026): Verified AI news for architects and interior designers: Claude Sonnet 5.6 is the free default, and Claude 3D Builds turns a description into a 3D model. URL: https://raiseai.in/blog/ai-news-architects-engineers-2026-12-28/
 - AI course for interior designers in Kerala and India: what to learn and how to choose: What an AI course for interior designers should teach, from room restyling to client videos, a test to try before you pay, and how the Raise AI course works. URL: https://raiseai.in/blog/ai-course-for-interior-designers/
 - AI course in Kozhikode (Calicut): which training fits your job?: Compare AI courses you can join from Kozhikode: NIELIT Calicut, IIM Kozhikode, ASAP Kerala and live Malayalam classes, with fees and questions to ask. URL: https://raiseai.in/blog/ai-course-in-kozhikode-calicut/
 - AI course in Malayalam: live classes, free ways to start and how to choose: How to learn AI in Malayalam: what to check in a course, how to use ChatGPT and Gemini in Malayalam, Manglish or English, and live classes from Raise AI. URL: https://raiseai.in/blog/ai-course-in-malayalam/
