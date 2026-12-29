@@ -119,10 +119,18 @@ window.ARCHITECT_COURSE = {
       status: "active",
       youtubeUrl: "https://youtu.be/I-2JESKlW_E",
       assets: [
-        { label: "Module 4 Asset", url: "" }
+        {
+          label: "Architectural Co-Director v2",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-ai-architectural-co-director-v2.zip",
+          download: "raise-ai-architectural-co-director-v2.zip"
+        }
       ],
       note: [
-        "Watch the Module 4 class video above",
+        "Download the Architectural Co-Director v2 zip below — works in both ChatGPT and Claude (instructions included in README.md)",
+        "Generate photoreal images from renders, sketches, model views, or site photos without needing prompting knowledge",
+        "Direct architectural videos including walkthroughs, push-ins, drone shots, empty-to-finished, day-to-night, and talking-head ads",
+        "Get Google Flow, Nano Banana, Veo, and Kling prompts plus client briefs, proposals, material lists, and scripts in Malayalam, Manglish, or English",
         "Tap the Assignment button below to share your Module 4 work on WhatsApp"
       ]
     },
