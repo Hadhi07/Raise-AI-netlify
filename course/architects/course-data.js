@@ -116,12 +116,15 @@ window.ARCHITECT_COURSE = {
     {
       number: 4,
       label: "Module 4",
-      status: "upcoming",
-      youtubeUrl: "",
+      status: "active",
+      youtubeUrl: "https://youtu.be/I-2JESKlW_E",
       assets: [
         { label: "Module 4 Asset", url: "" }
       ],
-      note: "Short note about what is taught in Module 4. Edit this text in course-data.js anytime."
+      note: [
+        "Watch the Module 4 class video above",
+        "Tap the Assignment button below to share your Module 4 work on WhatsApp"
+      ]
     },
     {
       number: 5,
