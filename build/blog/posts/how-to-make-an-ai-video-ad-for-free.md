@@ -7,7 +7,7 @@ crumb: How to make an AI video ad for free
 slug: how-to-make-an-ai-video-ad-for-free
 category: ai-video
 date: 2026-10-12
-updated: 2026-12-25
+updated: 2026-12-31
 keywords: ai video ad free | how to make an ai video ad | free ai video generator for ads | ai ad maker free | google flow ad video
 audience: Business owners, marketers and creators
 cta: advideo
@@ -113,7 +113,7 @@ This guide uses Google Flow and Luma Dream Machine. Both turn a text prompt into
 Once you understand the workflow, making and editing a 30-second ad takes about 45 to 60 minutes from prompt to export.
 
 ### Do I need video editing experience to join Raise AI?
-No prior editing experience is required. The Raise AI live workshop and masterclass guide working professionals from absolute zero to publishing finished video work.
+No prior editing experience is required. The AI Ad Video Production Masterclass starts from zero and ends each module with a finished piece.
 :::
 
 :::sources

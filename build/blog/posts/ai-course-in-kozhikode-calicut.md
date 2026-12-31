@@ -117,7 +117,7 @@ Choose someone else if you want a classroom, a coding career, a university certi
 There is no single best one, because it depends on your goal. NIELIT suits a low-cost start, IIM Kozhikode suits managers, and Raise AI suits architects, designers and creators who want live classes in Malayalam. Compare student work and written refund terms before you pay.
 
 ### Is there an AI course in Calicut in Malayalam?
-Yes. Raise AI in Ramanattukara teaches live online in simple Malayalam with English technical terms. Our guide to an [AI course in Malayalam](/blog/ai-course-in-malayalam/) explains what to check and how to start free.
+Yes. Raise AI in Ramanattukara teaches online in simple Malayalam with English technical terms, using recorded lessons and live sessions. Our guide to an [AI course in Malayalam](/blog/ai-course-in-malayalam/) explains what to check and how to start free.
 
 ### Can I learn AI in Kozhikode without coding?
 Yes. You need coding only if you want to build AI systems or work in data science. IIM Kozhikode's programme for business professionals says it needs no technical background, and Raise AI's courses need no coding.

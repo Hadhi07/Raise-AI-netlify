@@ -781,7 +781,25 @@ ${stickyBar(cta)}
 // every build, so new posts appear there automatically.
 const LATEST_PAGES = ['index.html', 'about/index.html'];
 
+// Buyer guides linked by name from the homepage and About page, so search engines
+// can tell which page answers which question (weekly SEO check, 31 Dec 2026).
+const BUYER_GUIDES = [
+  ['raise-ai-student-results', 'Best AI course in Kerala'],
+  ['ai-course-for-architects-kerala', 'AI course for architects'],
+  ['ai-course-for-interior-designers', 'AI course for interior designers'],
+  ['ai-course-in-malayalam', 'AI course in Malayalam'],
+  ['ai-video-course-malayalam-kerala', 'AI video course in Malayalam'],
+  ['ai-course-in-kozhikode-calicut', 'AI course in Kozhikode (Calicut)'],
+  ['best-ai-upskilling-institute-in-india', 'AI upskilling institutes in India'],
+  ['is-ai-course-worth-it', 'Is an AI course worth it?'],
+];
+
 function latestSection(posts) {
+  const guides = BUYER_GUIDES.map(([slug, label]) => {
+    const p = posts.find((x) => x.slug === slug);
+    if (!p) throw new Error(`BUYER_GUIDES: no post with slug ${slug}`);
+    return `<a href="${p.path}">${esc(label)}</a>`;
+  }).join('\n      ');
   const feat = posts.find((p) => p.featured);
   const picks = [...(feat ? [feat] : []), ...posts.filter((p) => p !== feat)].slice(0, 3);
   const card = (p) => {
@@ -807,6 +825,9 @@ function latestSection(posts) {
 .bl-latest .bl-in small{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--raise-blue)}
 .bl-latest .bl-in h3{font-size:20px;line-height:1.25}
 .bl-latest .bl-meta{margin-top:auto;font-size:14px;color:var(--ink-muted)}
+.bl-latest .bl-links{margin-top:28px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;font-size:16px}
+.bl-latest .bl-links strong{flex-basis:100%}
+.bl-latest .bl-links a{color:var(--raise-blue);padding:8px 0;text-decoration:underline;text-underline-offset:3px}
 @media (min-width:860px){.bl-latest .bl-grid{grid-template-columns:repeat(3,1fr);gap:20px}}
 @media (prefers-reduced-motion:reduce){.bl-latest .bl-card{transition:none}.bl-latest .bl-card:hover{transform:none}}
 </style>
@@ -818,6 +839,10 @@ function latestSection(posts) {
     <div class="bl-grid">
 ${picks.map(card).join('\n')}
     </div>
+    <nav class="bl-links" aria-label="Guides to choosing an AI course">
+      <strong>Choosing a course?</strong>
+      ${guides}
+    </nav>
     <a class="more" href="/blog/">See all guides &rarr;</a>
   </div>
 </section>

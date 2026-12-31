@@ -10,7 +10,7 @@ date: 2026-12-25
 keywords: ai course in malayalam | ai classes in malayalam | ai course malayalam online | learn ai in malayalam | malayalam ai course for beginners | ai training malayalam kerala
 audience: Malayalam-speaking working professionals in Kerala, India and the Gulf
 cta: aec
-answer: Yes, you can take an AI course in Malayalam. Look for live classes where you can ask questions, with the tool names and technical terms kept in English so you can use the real apps. Raise AI in Kozhikode teaches live online classes in simple Malayalam with English technical terms, for architects, interior designers, creators and other working professionals. You can also start free today, because Gemini supports Malayalam.
+answer: Yes, you can take an AI course in Malayalam. Look for live classes where you can ask questions, with the tool names and technical terms kept in English so you can use the real apps. Raise AI in Kozhikode teaches online in simple Malayalam with English technical terms, with recorded lessons and live sessions, for architects, interior designers, creators and other working professionals. You can also start free today, because Gemini supports Malayalam.
 ---
 
 :::takeaways
