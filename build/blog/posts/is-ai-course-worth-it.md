@@ -109,7 +109,7 @@ If you decide that a course is worth it, these guides help you choose one: [best
 It is worth it only if you are stuck on something specific, such as images, video or a full workflow for your job. If you mostly write emails and summaries, free guides and practice are enough.
 
 ### Which AI course is good for working professionals in Kerala?
-Choose one that uses examples from your job, teaches live, and shows work by named students. Raise AI in Kozhikode teaches architects, interior designers and creators live online in Malayalam. For general office skills, a short self-paced course is cheaper.
+Choose one that uses examples from your job, teaches live, and shows work by named students. Raise AI in Kozhikode teaches architects, interior designers and creators online in Malayalam, with recorded lessons and live sessions. For general office skills, a short self-paced course is cheaper.
 
 ### Can I learn AI while working full time?
 Yes. Look for evening classes or recordings, and keep one hour a day for practice on your own work. Raise AI's courses mix recorded lessons with live sessions at 9 PM India time, and the live sessions are recorded too.

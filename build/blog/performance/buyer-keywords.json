@@ -1,5 +1,5 @@
 {
- "_about": "Searches typed by people who may buy. Checked weekly by SEO-CHECK.md. 'position' is the place in the WebSearch tool's results, not Google's ranking.",
+ "_about": "Searches typed by people who may buy. Checked weekly by SEO-CHECK.md. 'position' is the place in the WebSearch tool's results, not Google's ranking. Always search with mode 'extended' (from 31 Dec 2026): 'standard' uses a different index that showed raiseai.in for none of the 14, so the two modes must not be compared. The mode of the 25 Dec check was not recorded.",
  "keywords": [
   {
    "keyword": "best ai upskilling institute in kerala for working professionals",
@@ -9,6 +9,12 @@
      "date": "2026-12-25",
      "position": 2,
      "url": "/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 2,
+     "url": "/about/",
+     "mode": "extended"
     }
    ]
   },
@@ -20,6 +26,12 @@
      "date": "2026-12-25",
      "position": null,
      "url": null
+    },
+    {
+     "date": "2026-12-31",
+     "position": null,
+     "url": null,
+     "mode": "extended"
     }
    ]
   },
@@ -31,6 +43,12 @@
      "date": "2026-12-25",
      "position": null,
      "url": null
+    },
+    {
+     "date": "2026-12-31",
+     "position": null,
+     "url": null,
+     "mode": "extended"
     }
    ]
   },
@@ -42,6 +60,12 @@
      "date": "2026-12-25",
      "position": null,
      "url": null
+    },
+    {
+     "date": "2026-12-31",
+     "position": null,
+     "url": null,
+     "mode": "extended"
     }
    ]
   },
@@ -53,6 +77,12 @@
      "date": "2026-12-25",
      "position": 3,
      "url": "/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 2,
+     "url": "/",
+     "mode": "extended"
     }
    ]
   },
@@ -64,6 +94,12 @@
      "date": "2026-12-25",
      "position": 2,
      "url": "/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 2,
+     "url": "/",
+     "mode": "extended"
     }
    ]
   },
@@ -75,6 +111,12 @@
      "date": "2026-12-25",
      "position": 6,
      "url": "/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 3,
+     "url": "/blog/",
+     "mode": "extended"
     }
    ]
   },
@@ -86,6 +128,12 @@
      "date": "2026-12-25",
      "position": 2,
      "url": "/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 3,
+     "url": "/",
+     "mode": "extended"
     }
    ]
   },
@@ -97,6 +145,12 @@
      "date": "2026-12-25",
      "position": null,
      "url": null
+    },
+    {
+     "date": "2026-12-31",
+     "position": 6,
+     "url": "/",
+     "mode": "extended"
     }
    ]
   },
@@ -108,6 +162,12 @@
      "date": "2026-12-25",
      "position": 5,
      "url": "/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 2,
+     "url": "/brochure/",
+     "mode": "extended"
     }
    ]
   },
@@ -119,23 +179,50 @@
      "date": "2026-12-25",
      "position": 3,
      "url": "/blog/ai-walkthrough-video-from-render/"
+    },
+    {
+     "date": "2026-12-31",
+     "position": 2,
+     "url": "/blog/",
+     "mode": "extended"
     }
    ]
   },
   {
    "keyword": "ai course in calicut",
    "target": "/blog/ai-course-in-kozhikode-calicut/",
-   "checks": []
+   "checks": [
+    {
+     "date": "2026-12-31",
+     "position": null,
+     "url": null,
+     "mode": "extended"
+    }
+   ]
   },
   {
    "keyword": "ai video editing course in malayalam",
    "target": "/blog/ai-video-course-malayalam-kerala/",
-   "checks": []
+   "checks": [
+    {
+     "date": "2026-12-31",
+     "position": null,
+     "url": null,
+     "mode": "extended"
+    }
+   ]
   },
   {
    "keyword": "generative ai course for working professionals in kerala",
    "target": "/blog/is-ai-course-worth-it/",
-   "checks": []
+   "checks": [
+    {
+     "date": "2026-12-31",
+     "position": null,
+     "url": null,
+     "mode": "extended"
+    }
+   ]
   }
  ]
 }

@@ -122,3 +122,13 @@ Last scan: 21 Dec 2026 (origin/main at 39b4b7b).
   passed (Claude Sonnet 5.6 free default, Claude 3D Builds); Nano Banana 3 and the Flow
   image editor (8 Dec) left out as outside the window and named in the post.
 
+- **31 Dec 2026** (Thursday SEO check). Search mode matters: WebSearch "standard" found raiseai.in
+  for 0 of 14 buyer searches, "extended" for 8 of 14. **Always use "extended"** and compare only
+  like with like (the 25 Dec mode was not recorded, but its results look like extended).
+  Same 11 searches: 7 to 8. New: Kozhikode professionals (6). Absent: best ai course in kerala, both
+  India searches, ai course in calicut, ai video editing in malayalam, generative ai in kerala.
+  Mostly the homepage, /about/ or /blog/ is shown, none of the 25 Dec guides yet (6 days old).
+  Changed: "Best AI course in Kerala" post got an eligibility table, 2 FAQs and a new search title;
+  homepage and About now link the 8 buyer guides by name (`BUYER_GUIDES` in `build.js`); four more posts
+  (and that one) no longer say or imply every class is live. raiseai.in is blocked for the cloud
+  shell, so `feedback.js` could not run its live check; pages were checked with WebFetch.

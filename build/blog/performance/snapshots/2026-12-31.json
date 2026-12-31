@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-31",
+  "posts": [
+    {
+      "slug": "ai-course-for-architects-kerala",
+      "primary": "ai course for architects in kerala",
+      "date": "2026-11-17",
+      "updated": "2026-12-25",
+      "category": "ai-for-architects"
+    },
+    {
+      "slug": "ai-course-for-interior-designers",
+      "primary": "ai course for interior designers",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "ai-for-interiors"
+    },
+    {
+      "slug": "ai-course-in-kozhikode-calicut",
+      "primary": "ai course in kozhikode",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "raise-ai-stories"
+    },
+    {
+      "slug": "ai-course-in-malayalam",
+      "primary": "ai course in malayalam",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "raise-ai-stories"
+    },
+    {
+      "slug": "ai-front-elevation-design",
+      "primary": "ai front elevation design",
+      "date": "2026-11-19",
+      "updated": "2026-11-19",
+      "category": "ai-for-architects"
+    },
+    {
+      "slug": "ai-news-architects-engineers-2026-11-24",
+      "primary": "ai news for architects",
+      "date": "2026-11-24",
+      "updated": "2026-11-24",
+      "category": "ai-news"
+    },
+    {
+      "slug": "ai-news-architects-engineers-2026-11-30",
+      "primary": "ai news for architects",
+      "date": "2026-11-30",
+      "updated": "2026-11-30",
+      "category": "ai-news"
+    },
+    {
+      "slug": "ai-news-architects-engineers-2026-12-21",
+      "primary": "ai news for architects",
+      "date": "2026-12-21",
+      "updated": "2026-12-21",
+      "category": "ai-news"
+    },
+    {
+      "slug": "ai-news-architects-engineers-2026-12-28",
+      "primary": "ai news for architects",
+      "date": "2026-12-28",
+      "updated": "2026-12-28",
+      "category": "ai-news"
+    },
+    {
+      "slug": "ai-video-course-malayalam-kerala",
+      "primary": "ai video course malayalam",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "ai-video"
+    },
+    {
+      "slug": "ai-virtual-staging-free",
+      "primary": "ai virtual staging free",
+      "date": "2026-11-20",
+      "updated": "2026-11-20",
+      "category": "ai-for-interiors"
+    },
+    {
+      "slug": "ai-walkthrough-video-from-render",
+      "primary": "ai walkthrough video from render",
+      "date": "2026-11-17",
+      "updated": "2026-11-17",
+      "category": "ai-for-architects"
+    },
+    {
+      "slug": "best-ai-upskilling-institute-in-india",
+      "primary": "best ai upskilling institute in india",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "raise-ai-stories"
+    },
+    {
+      "slug": "chatgpt-prompts-for-architects",
+      "primary": "chatgpt prompts for architects",
+      "date": "2026-11-17",
+      "updated": "2026-11-24",
+      "category": "ai-for-architects"
+    },
+    {
+      "slug": "chatgpt-prompts-for-civil-engineers",
+      "primary": "chatgpt prompts for civil engineers",
+      "date": "2026-11-17",
+      "updated": "2026-11-17",
+      "category": "ai-for-civil-engineers"
+    },
+    {
+      "slug": "gemini-prompts-for-interior-designers",
+      "primary": "gemini prompts for interior designers",
+      "date": "2026-11-17",
+      "updated": "2026-11-17",
+      "category": "ai-for-interiors"
+    },
+    {
+      "slug": "how-to-make-an-ai-video-ad-for-free",
+      "primary": "ai video ad free",
+      "date": "2026-10-12",
+      "updated": "2026-12-25",
+      "category": "ai-video"
+    },
+    {
+      "slug": "is-ai-course-worth-it",
+      "primary": "is ai course worth it",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "ai-at-work"
+    },
+    {
+      "slug": "raise-ai-student-results",
+      "primary": "best ai course in kerala",
+      "date": "2026-11-17",
+      "updated": "2026-12-25",
+      "category": "raise-ai-stories"
+    },
+    {
+      "slug": "sketch-to-render-ai",
+      "primary": "sketch to render ai",
+      "date": "2026-11-17",
+      "updated": "2026-11-17",
+      "category": "ai-for-architects"
+    }
+  ],
+  "live": {
+    "reachable": false,
+    "error": "Request was cancelled.",
+    "pages": []
+  },
+  "clarity": {
+    "connected": false,
+    "reason": "Request was cancelled."
+  },
+  "searchChecks": [
+    {
+      "date": "2026-11-24",
+      "keyword": "chatgpt prompts for architects",
+      "slug": "chatgpt-prompts-for-architects",
+      "found": false,
+      "position": null,
+      "top": [
+        "geeksforgeeks.org",
+        "architizer.com",
+        "dev.to",
+        "clickup.com",
+        "archgyan.com",
+        "myarchitectai.com"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "keyword": "sketch to render ai",
+      "slug": "sketch-to-render-ai",
+      "found": false,
+      "position": null,
+      "top": [
+        "dreamina.capcut.com",
+        "creativefabrica.com",
+        "runway.com",
+        "lumalabs.ai",
+        "architizer.com"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "keyword": "raiseai.in blog",
+      "slug": "(site)",
+      "found": false,
+      "position": null,
+      "top": [
+        "ftraiseai.onrender.com"
+      ],
+      "note": "Brand search does not return raiseai.in yet; a different 'FTRAISE AI' site ranks. Indexing, not content, is the first problem."
+    },
+    {
+      "date": "2026-11-30",
+      "keyword": "gemini prompts for interior designers",
+      "slug": "gemini-prompts-for-interior-designers",
+      "found": false,
+      "position": null,
+      "top": [
+        "clickup.com",
+        "livingetc.com",
+        "meltflexai.com",
+        "filmora.wondershare.com",
+        "godofprompt.ai"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "keyword": "ai walkthrough video from render",
+      "slug": "ai-walkthrough-video-from-render",
+      "found": false,
+      "position": null,
+      "top": [
+        "krea.ai",
+        "dreamina.capcut.com",
+        "rerenderai.com",
+        "zsky.ai",
+        "picsart.com"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "keyword": "chatgpt prompts for civil engineers",
+      "slug": "chatgpt-prompts-for-civil-engineers",
+      "found": false,
+      "position": null,
+      "top": [
+        "dev.to",
+        "clickup.com",
+        "producthunt.com",
+        "hogonext.com"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "keyword": "best ai course in kerala",
+      "slug": "raise-ai-student-results",
+      "found": false,
+      "position": null,
+      "top": [
+        "intellipaat.com",
+        "simplilearn.com",
+        "entri.app",
+        "iide.co",
+        "ipsr.org",
+        "careers360.com",
+        "indiaai.gov.in"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "keyword": "ai front elevation design",
+      "slug": "ai-front-elevation-design",
+      "found": false,
+      "position": null,
+      "top": [
+        "roomsgpt.io",
+        "pixelcut.ai",
+        "homestyler.com",
+        "meltflexai.com",
+        "spacely.ai",
+        "coohom.com"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "keyword": "\"Raise AI\" Kozhikode AI course",
+      "slug": "(brand)",
+      "found": false,
+      "position": null,
+      "top": [
+        "coursetakers.com",
+        "kerala.craigslist.org",
+        "iimk.ac.in",
+        "emeritus.org"
+      ],
+      "note": "The search tool does not know a 'Raise AI' institute at all. Directory listings (Coursetakers) list Kozhikode AI institutes; Raise AI is not on them."
+    },
+    {
+      "date": "2026-12-28",
+      "keyword": "ai news for architects",
+      "slug": "ai-news-architects-engineers-2026-12-28",
+      "found": false,
+      "position": null,
+      "top": [
+        "archdaily.com",
+        "autodesk.com",
+        "archinect.com",
+        "dezeen.com",
+        "ribaj.com"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "keyword": "ai virtual staging free",
+      "slug": "ai-virtual-staging-free",
+      "found": false,
+      "position": null,
+      "top": [
+        "imagen-ai.com",
+        "canva.com",
+        "planner5d.com",
+        "g2.com",
+        "har.com"
+      ]
+    }
+  ],
+  "ages": {
+    "ai-course-for-architects-kerala": 44,
+    "ai-course-for-interior-designers": 6,
+    "ai-course-in-kozhikode-calicut": 6,
+    "ai-course-in-malayalam": 6,
+    "ai-front-elevation-design": 42,
+    "ai-news-architects-engineers-2026-11-24": 37,
+    "ai-news-architects-engineers-2026-11-30": 31,
+    "ai-news-architects-engineers-2026-12-21": 10,
+    "ai-news-architects-engineers-2026-12-28": 3,
+    "ai-video-course-malayalam-kerala": 6,
+    "ai-virtual-staging-free": 41,
+    "ai-walkthrough-video-from-render": 44,
+    "best-ai-upskilling-institute-in-india": 6,
+    "chatgpt-prompts-for-architects": 44,
+    "chatgpt-prompts-for-civil-engineers": 44,
+    "gemini-prompts-for-interior-designers": 44,
+    "how-to-make-an-ai-video-ad-for-free": 80,
+    "is-ai-course-worth-it": 6,
+    "raise-ai-student-results": 44,
+    "sketch-to-render-ai": 44
+  }
+}
