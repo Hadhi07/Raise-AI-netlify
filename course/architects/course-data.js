@@ -192,12 +192,19 @@ window.ARCHITECT_COURSE = {
       status: "active",
       youtubeUrl: "https://youtu.be/3iEtW00TQYY",
       assets: [
-        { label: "Module 5 Asset", url: "" }
+        {
+          label: "Architectural Co-Director v10",
+          meta: "Download ↓",
+          url: "/course/architects/assets/raise-ai-architectural-co-director-v10.zip",
+          download: "raise-ai-architectural-co-director-v10.zip"
+        }
       ],
       // Add clickable timeline chapters once YouTube finishes processing captions:
       chapters: [],
       note: [
-        "Watch the Module 5 class video above",
+        "Download the Architectural Co-Director v10 (Jan 2027) zip below — works in both ChatGPT and Claude (setup steps inside README.md)",
+        "Includes updated SKILL.md, flow-prompting-playbook.md, prompt-recipes.md, and documents-and-improve.md references",
+        "Generate photoreal images, walkthrough/drone/day-to-night/talking-head videos, and client briefs, proposals, material lists, or scripts in Malayalam, Manglish, or English",
         "Tap the Assignment button below to share your Module 5 work on WhatsApp"
       ]
     }
