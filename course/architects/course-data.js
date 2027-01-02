@@ -137,12 +137,21 @@ window.ARCHITECT_COURSE = {
     {
       number: 5,
       label: "Module 5",
-      status: "upcoming",
-      youtubeUrl: "",
+      status: "active",
+      youtubeUrl: "https://youtu.be/3iEtW00TQYY",
       assets: [
         { label: "Module 5 Asset", url: "" }
       ],
-      note: "Short note about what is taught in Module 5. Edit this text in course-data.js anytime."
+      // Add clickable timeline chapters like:
+      // chapters: [
+      //   { time: "0:00", label: "Intro & session overview" },
+      //   { time: "12:30", label: "Main workflow demo" }
+      // ],
+      chapters: [],
+      note: [
+        "Watch the Module 5 class video above",
+        "Tap the Assignment button below to share your Module 5 work on WhatsApp"
+      ]
     }
   ]
 };

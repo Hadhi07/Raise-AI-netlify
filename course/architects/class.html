@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=9">
+  <link rel="stylesheet" href="./styles.css?v=16">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -97,6 +97,12 @@
           <div id="mod-note"></div>
         </div>
 
+        <div class="panel-card" id="timeline-card" hidden>
+          <h2 class="panel-title">Video Timeline</h2>
+          <p class="timeline-hint">Click any timestamp to jump directly to that part of the video.</p>
+          <div class="chapter-list" id="chapter-list"></div>
+        </div>
+
         <div class="panel-card">
           <h2 class="panel-title">Assets</h2>
           <div class="asset-list" id="asset-list"></div>
@@ -121,7 +127,7 @@
 
   <footer>&copy; 2026 Raise AI LLP. All rights reserved.</footer>
 
-  <script src="./course-data.js?v=15"></script>
+  <script src="./course-data.js?v=16"></script>
   <script>
     (function () {
       var data = window.ARCHITECT_COURSE;
@@ -208,6 +214,35 @@
 
       if (ytId) {
         var safeId = encodeURIComponent(ytId);
+        var activeIframe = null;
+
+        function mountPlayer(startSeconds, autoplay) {
+          var iframe = document.createElement('iframe');
+          iframe.title = mod.label + ' Video';
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen = true;
+          var params = 'rel=0&enablejsapi=1' + (autoplay ? '&autoplay=1' : '') + (startSeconds > 0 ? '&start=' + startSeconds : '');
+          iframe.src = 'https://www.youtube-nocookie.com/embed/' + safeId + '?' + params;
+          videoBox.innerHTML = '';
+          videoBox.appendChild(iframe);
+          activeIframe = iframe;
+        }
+
+        function seekTo(seconds) {
+          var sec = Math.max(0, Math.floor(seconds || 0));
+          if (!activeIframe) {
+            mountPlayer(sec, true);
+          } else {
+            try {
+              activeIframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [sec, true] }), '*');
+              activeIframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'playVideo', args: [] }), '*');
+            } catch (e) {
+              mountPlayer(sec, true);
+            }
+          }
+          videoBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
         videoBox.innerHTML =
           '<button type="button" class="yt-lite" data-ytid="' + esc(ytId) + '" aria-label="Play ' + esc(mod.label) + ' video" style="background:var(--grad-blue)">' +
             '<img id="yt-thumb" src="https://i.ytimg.com/vi/' + safeId + '/maxresdefault.jpg" alt="' + esc(mod.label) + '" loading="eager" decoding="async">' +
@@ -232,13 +267,43 @@
         videoBox.addEventListener('click', function (e) {
           var b = e.target.closest('.yt-lite');
           if (!b) return;
-          var iframe = document.createElement('iframe');
-          iframe.title = mod.label + ' Video';
-          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-          iframe.allowFullscreen = true;
-          iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
-          b.replaceWith(iframe);
+          mountPlayer(0, true);
         });
+
+        // Parse "MM:SS" or "HH:MM:SS" into seconds
+        function parseTimestamp(str) {
+          var parts = String(str || '').trim().split(':').map(Number);
+          if (parts.some(isNaN)) return 0;
+          if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+          if (parts.length === 2) return parts[0] * 60 + parts[1];
+          return parts[0] || 0;
+        }
+
+        // Clickable Video Timeline / Chapters
+        var chapters = Array.isArray(mod.chapters) ? mod.chapters : [];
+        if (chapters.length > 0) {
+          var timelineCard = document.getElementById('timeline-card');
+          var chapterList = document.getElementById('chapter-list');
+          timelineCard.hidden = false;
+          chapterList.innerHTML = chapters.map(function (ch, ci) {
+            var secs = typeof ch.seconds === 'number' ? ch.seconds : parseTimestamp(ch.time);
+            return (
+              '<button type="button" class="chapter-btn" data-sec="' + secs + '" data-idx="' + ci + '">' +
+                '<span class="chapter-time">' + esc(ch.time) + '</span>' +
+                '<span class="chapter-label">' + esc(ch.label) + '</span>' +
+                '<span class="chapter-jump">Play ↑</span>' +
+              '</button>'
+            );
+          }).join('');
+
+          chapterList.addEventListener('click', function (e) {
+            var btn = e.target.closest('.chapter-btn');
+            if (!btn) return;
+            chapterList.querySelectorAll('.chapter-btn').forEach(function (el) { el.classList.remove('is-active'); });
+            btn.classList.add('is-active');
+            seekTo(parseInt(btn.getAttribute('data-sec'), 10));
+          });
+        }
       } else {
         videoBox.innerHTML =
           '<div class="video-placeholder">' +

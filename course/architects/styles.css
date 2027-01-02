@@ -603,6 +603,88 @@ img, svg, iframe {
   margin-top: 8px;
 }
 
+/* Clickable Video Timeline / Chapters */
+.timeline-hint {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin: -6px 0 12px;
+}
+
+.chapter-list {
+  display: grid;
+  gap: 8px;
+}
+
+.chapter-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+}
+
+.chapter-btn:hover {
+  border-color: var(--blue-border);
+  background: var(--blue-tint);
+}
+
+.chapter-btn.is-active {
+  border-color: var(--blue);
+  background: var(--blue-tint);
+  color: var(--blue-lo);
+}
+
+.chapter-time {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--white);
+  border: 1px solid var(--blue-border);
+  color: var(--blue);
+  font-size: 12.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.chapter-btn.is-active .chapter-time {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--white);
+}
+
+.chapter-label {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.chapter-jump {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.timeline-empty {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
 .asset-list {
   display: grid;
   gap: 10px;
